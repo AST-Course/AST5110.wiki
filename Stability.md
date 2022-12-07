@@ -14,7 +14,7 @@ In the previous section, we classified the PDEs in different ways accordingly if
 
 Let's consider the following three terms on the right-hand side of this expression:
 
-$$\frac{\partial u}{\partial t} = - a\, u - b\,\frac{\partial u}{\partial x} - c\, \frac{\partial^2 u}{\partial x^2}  \tag{2}$$
+$$\frac{\partial u}{\partial t} = - a u - b \frac{\partial u}{\partial x} - c  \frac{\partial^2 u}{\partial x^2}  \tag{2}$$
 
 where $a$, $b$, and $c$ are constant. The first term on the righthand side is a source term, the second is the advective term and the last one is a diffusive term. We already deduced in [Ex 4a](https://github.com/AvijeetPrasad/AST5110/blob/main/ex_4a.ipynb) the CFL condition. Let's do the same for a source term or a diffusive term:
 
@@ -24,11 +24,11 @@ $$\frac{\partial u}{\partial t} = - S(u)  \tag{3}$$
 
 For a, for instance, 2nd order cell-centered scheme, the Courant condition is:
 
-$$dt\, S'(u) \leq 1 \tag{4}$$
+$$dt S'(u) \leq 1 \tag{4}$$
 
 i.e., the Courant condition for the source term in expression (2) is:
 
-$$dt\, a \leq 1 \tag{5}$$
+$$dt a \leq 1 \tag{5}$$
 
 ## 2. Advection term
 
@@ -40,11 +40,11 @@ $$\frac{\partial u}{\partial t} = - \frac{\partial ^2 G(u)}{\partial x^2} \tag{6
 
 For a, for instance, 2nd order cell-centered scheme, the Courant condition is:
 
-$$\frac{dt\, G'(u)}{dx^2} \leq 1 \tag{7}$$
+$$\frac{dt G'(u)}{dx^2} \leq 1 \tag{7}$$
 
 i.e., the Courant condition for the diffusive term in expression (2) is:
 
-$$\frac{dt\, c}{dx^2} \leq 1 \tag{8}$$
+$$\frac{dt c}{dx^2} \leq 1 \tag{8}$$
 
 ---
 
