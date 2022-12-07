@@ -63,7 +63,7 @@ One of the simplest _flux-conservative_ equations of the _Cauchy_ problems is th
 
 $$\frac{\partial u}{\partial t} + u \frac{\partial u}{\partial x} =  \nu \frac{\partial^2 u}{\partial x^2}$$
 
-When the diffusion term is absent (i.e., $`\nu=0`$), Burgers' equation becomes the inviscid Burgers' equation:
+When the diffusion term is absent (i.e., $\nu=0$), Burgers' equation becomes the inviscid Burgers' equation:
 
 $$\frac{\partial u}{\partial t} + u \frac{\partial u}{\partial x} = 0,$$
 
