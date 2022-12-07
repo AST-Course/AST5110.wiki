@@ -13,7 +13,7 @@ $$u^{n+1} = u^n_{j,l} + \frac{1}{2} \alpha \left(\delta_x^2 u^{n+1}_{j,l} + \del
 
 Here
 
-$$\alpha \equiv \frac{D \Delta t}{\Delta^2}`$  where $`\Delta \equiv \Delta x = \Delta y$$
+$$\alpha \equiv \frac{D \Delta t}{\Delta^2}$$  where $$\Delta \equiv \Delta x = \Delta y$$
 
 $$\delta^2_x u^n_{j,l} \equiv u^n_{j+1,l} - 2u^n_{j,l}+u^n_{j-1},l $$
 
