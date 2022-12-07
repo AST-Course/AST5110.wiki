@@ -1,6 +1,5 @@
 # Examples of hyperbolic numerical schemes
 
-
 The following are some well-known examples of finite-difference __explicit__ schemes for the scalar advection equation. C=center, F=forward, B=Backward, T=Time, S=Space, e.g., FTBS= _Forward-time backward-space_.
 
 | Name           | Difference equations| order (T/S) | Stability | Other Prop |
@@ -19,7 +18,6 @@ The following are some well-known examples of finite-difference __implicit__ sch
 | implicit Euler (BTCS) | $u^{n+1}_j = u^{n}_j - \frac{\Delta t}{2 \Delta x}\lambda(u^{n+1}_{j+1}-u^{n+1}_{j-1})$ | (1st/2nd)  |  yes  | has amplitude error but does not blow up |
 | Upwind (BTFS) | $u^{n+1}_j = u^{n}_j - \frac{\Delta t}{\Delta x}\lambda(u^{n+1}_{j+1}-u^{n+1}_{j})$ |  (1st/1st) | highly unstable | despite that its implicit  |
 | Downwind (BTBS) | $u^{n+1}_j = u^{n}_j - \frac{\Delta t}{\Delta x}\lambda(u^{n+1}_{j}-u^{n+1}_{j-1})$ |  (1st/1st)  | yes because its implicit |  extremely diffusive |
-
 
 The following are some well-known examples of finite-difference __central__ schemes for the scalar advection equation. Note that these are explicit methods and needs initial conditions and $u^0$ and $u^1$.
 
