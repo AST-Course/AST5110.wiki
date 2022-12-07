@@ -33,20 +33,20 @@ $x_{i+1/2} = \frac{1}{2}(x_i+x_{i+1})$
 where the $+1/2$ is just a notational trick to denote “in-between $i$ and $i + 1$”. Note that if we have a grid of $N$ cell centers we have $N − 1$ cell interfaces. But it is also important to note that the cells $i = 1$ (left boundary) and $i = N$ (right boundary) also have to have a cell wall at 
 $i = 1/2$ and $i = N + 1/2$. Eq. (4.1) does not clearly define the location of these boundary cell walls. We will take them to be at:
 
-$x_{1/2} = x_1 − \frac{1}{2}(x_2 − x_1)\, (2) $
+$$x_{1/2} = x_1 − \frac{1}{2}(x_2 − x_1)\, (3) $$
 
-$x_{N+1/2} = x_N + \frac{1}{2}(x_N − x_{N−1})\, (3)$
+$$x_{N+1/2} = x_N + \frac{1}{2}(x_N − x_{N−1})\, (4)$$
 
 This then makes a total of $N + 1$ cell interfaces. Let us define, as before, the cell spacing to be $\Delta x_{i+1/2} = x_{i+1} −x_i$ and $\Delta x_i = x_{i+1/2} −x_{i−1/2}$. For constant spacing we can write $\Delta x$ for both quantities.
 
 ## 4- A case with a higher order of approximation (analytical proof).
 
 The finite-difference formula used so far is simple and nice, but in many cases, it is too poor: having a quadratic convergence rate [i.e., with the error decreasing as $(\Delta x)^2$] is often not enough. In many numerical codes our days, high-order spatial differentiation
-is used: derivation (and interpolation) formula are used that approach the exact value with a convergence rate proportional to $`(\Delta x)^4`$ or even $(\Delta x)^6$.
+is used: derivation (and interpolation) formula are used that approach the exact value with a convergence rate proportional to $(\Delta x)^4$ or even $(\Delta x)^6$.
 
 In [ex_1b_v1.5](https://gitlab.com/ast5110_course/ast5110/-/blob/master/ex_1b_v1.5.ipynb) we would like to check one of those formula. Using the same grid and function discretization used so far, we wonder if we could find one such higher-order formula. Using Taylor expansion formula like Equations (3) and (4) not only for $f(x_i)$, $f(x_{i+1})$, but also for $f(x_{i+2})$, $f(x_{i−1})$, and keeping terms up to $O[(\Delta x)^5]$, conclude, through elimination of terms between them, that:
 
-$f'(x_{i}) = \frac{f(x_{i+2})-8f(x_{i+1})]+8f(x_{i-1})-f(x_{i-2})}{12 \Delta x} + O[(\Delta x)^4]  \, (5)$
+$$f'(x_{i}) = \frac{f(x_{i+2})-8f(x_{i+1})]+8f(x_{i-1})-f(x_{i-2})}{12 \Delta x} + O[(\Delta x)^4]  \, (5)$$
 
 Proceed to exercise, [ex_1b_v1.5](https://gitlab.com/ast5110_course/ast5110/-/blob/master/ex_1b_v1.5.ipynb).
 
@@ -57,7 +57,7 @@ Proceed to exercise, [ex_1b_v1.5](https://gitlab.com/ast5110_course/ast5110/-/bl
 
 Bifrost, Eysus, and other well-known MHD numerical codes in solar physics use a 6th order accurate method -- involving neighboring points in each side -- for determining partial derivatives. The result is returned at a point that is shifted a half gridpoint up or down relative to the input values. This is indeed often the point where the result is needed, and this circumstance is the main advantage with the staggered grid method in the first place (see Section [Staggered mesh](Staggered mesh)). The derivative operator is obtained through simple permutations of indices: 
 
-$\partial^{+}_x (F_{i,j,k}) = f'_{i+1/2,j,k} = \frac{a}{\Delta x}(f_{i,j,k} - f_{i+1,j,k}) + \frac{b}{\Delta x}(f_{i-1,j,k} - f_{i+2,j,k})  + \frac{c}{\Delta x}(f_{i-2,j,k} - f_{i+3,j,k})  $ 
+$$\partial^{+}_x (F_{i,j,k}) = f'_{i+1/2,j,k} = \frac{a}{\Delta x}(f_{i,j,k} - f_{i+1,j,k}) + \frac{b}{\Delta x}(f_{i-1,j,k} - f_{i+2,j,k})  + \frac{c}{\Delta x}(f_{i-2,j,k} - f_{i+3,j,k})  $$
 
 where $a=1-3b+5c$,  $b=\frac{1}{24}-3c$, and $c=\frac{3}{640}$. Note that if $c=0$ or $c=b=0$ produces a 4th or 2nd order accurate derivative. 
 
