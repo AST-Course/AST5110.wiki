@@ -1,6 +1,6 @@
 # Discretization
 
-When we _sample_ or _discretize_ a function of n variables we convert it into an n-dimensional array. It is then easy to operate on that array using the matrix calculus capabilities of various computer languages (e.g., C, Fortran, IDL, Matlab, Python, etc). For instance, a function of two variables $`f(x, y)`$ after discretization turns into a 2-dimensional array. Once a function has been sampled, finite differencing permits the calculation of derivatives with a high level of accuracy when the function is sufficiently smooth.
+When we _sample_ or _discretize_ a function of n variables we convert it into an n-dimensional array. It is then easy to operate on that array using the matrix calculus capabilities of various computer languages (e.g., C, Fortran, IDL, Matlab, Python, etc). For instance, a function of two variables $f(x, y)$ after discretization turns into a 2-dimensional array. Once a function has been sampled, finite differencing permits the calculation of derivatives with a high level of accuracy when the function is sufficiently smooth.
 
 Once a function has been sampled, _finite differencing_ permits the calculation of derivatives with a high level of accuracy when the function is sufficiently smooth.
 
@@ -10,17 +10,17 @@ Consider a function $h(x)$ which has been sampled at the points $(x_0, x_1, ...,
 
 ![fig_ex_1a](uploads/a8e3bdca387865687dbda9b85836d2fa/fig_ex_1a.png)
 
-The pairs of points in the sample are: $`(x_0, h_0), (x_1, h_1), ..., (x_i, h_i), ..., (x_{n−1}, h_{n−1})`$, where the symbol $`h_i`$ is meant to indicate $`h(x_i)`$. We store the values $x_i$ in an array that we shall call, e.g., $`xx`$. Similarly, the values $`h_i`$ will be stored in an array of arbitrary name, like $`hh`$.
+The pairs of points in the sample are: $(x_0, h_0), (x_1, h_1), ..., (x_i, h_i), ..., (x_{n−1}, h_{n−1})$, where the symbol $h_i$ is meant to indicate $h(x_i)$. We store the values $x_i$ in an array that we shall call, e.g., $xx$. Similarly, the values $h_i$ will be stored in an array of arbitrary name, like $hh$.
 
 ## 2- Calculation of the derivative through finite differences
 
-The simplest way to calculate a numerical approximation for the derivative of that function at the intermediate points $`x_{i+1/2} = (x_i+x_{i+1})/2`$ is through the quotients of _first differences_, i.e.:
+The simplest way to calculate a numerical approximation for the derivative of that function at the intermediate points $x_{i+1/2} = (x_i+x_{i+1})/2$ is through the quotients of _first differences_, i.e.:
 
-$`\frac{h_{i+1} − h_i}{x_{i+1} − x_i}\, (1)`$
+$$\frac{h_{i+1} − h_i}{x_{i+1} − x_i}\, (1)$$ 
 
-Let us call $`(\Delta x)_i = x_{i+1}−x_i`$ and $`(\Delta h)_i = h_{i+1}−h_i.`$ Through a Taylor expansion, it is easy to check that the derivative at $`x_{i+1/2}`$ equals the ratio (1) plus a rest term of order $`(\Delta x)^2_i`$. The rest tends to zero when the sampling becomes infinitely good:
+Let us call $(\Delta x)_i = x_{i+1}−x_i$ and $(\Delta h)_i = h_{i+1}−h_i.$ Through a Taylor expansion, it is easy to check that the derivative at $x_{i+1/2}$ equals the ratio (1) plus a rest term of order $(\Delta x)^2_i$. The rest tends to zero when the sampling becomes infinitely good:
 
-$\frac{(\Delta h)_i}{(\Delta x)_i} = h'(x_{i+1/2}) + O[(\Delta x)^2_i] \xrightarrow[(\Delta x)_i \rightarrow 0]{} h'(x_{1+1/2}) \, (2)$
+$$\frac{(\Delta h)_i}{(\Delta x)_i} = h'(x_{i+1/2}) + O[(\Delta x)^2_i] \xrightarrow[(\Delta x)_i \rightarrow 0]{} h'(x_{1+1/2}) \, (2)$$
 
 Because of the quadratic dependence on  x, we shall say that the ratio (1) is a _second-order_ approximation to the derivative of h at the intermediate points $x_{i+1/2}$. Programming the finite difference ratio (1) is very simple in computer languages like C, Fortran, IDL, Matlab, Python, Matlab. 
 
