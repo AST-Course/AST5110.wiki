@@ -1,5 +1,6 @@
 # Examples of hyperbolic numerical schemes
 
+
 The following are some well-known examples of finite-difference __explicit__ schemes for the scalar advection equation. C=center, F=forward, B=Backward, T=Time, S=Space, e.g., FTBS= _Forward-time backward-space_.
 
 | Name           | Difference equations| order (T/S) | Stability | Other Prop |
