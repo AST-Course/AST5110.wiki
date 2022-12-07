@@ -14,7 +14,7 @@ $$\frac{\partial^2 u}{\partial t^2} = v^2 \frac{\partial^2 u}{\partial x^2} \tag
 
 where $v = const$ is the velocity of wave propagation  
 
-### 1.2- Parabolic eq. (diffusion eq.)
+### 1.2 Parabolic eq. (diffusion eq.)
 
 The prototypical parabolic equation is the so-called diffusion equation:
 
@@ -22,7 +22,7 @@ $$\frac{\partial u}{\partial t} = \frac{\partial}{\partial x} \left(D \frac{\par
 
 where D is the diffusion coefficient.
 
-### 1.3- Elliptic eq. (Poisson eq.)
+### 1.3 Elliptic eq. (Poisson eq.)
 
 Finally, the prototypical elliptic eq. is the Poisson eq.
 
@@ -31,7 +31,7 @@ $$\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = \rho(x
 where $\rho$ is the source term. If the source term is equal to zero, the equation is
 _Laplace’s equation_.
 
-## 2- Computational Classification
+## 2. Computational Classification
 
 Computationally, the previous classification is not very meaningful. The best is to classify in propagating and static functions.
 
