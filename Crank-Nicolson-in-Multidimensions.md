@@ -1,15 +1,15 @@
-# 2 Crank-Nicolson in Multidimensions (ADI methods)
+# 2. Crank-Nicolson in Multidimensions (ADI methods)
 
 Let us consider the two-dimensional diffusion equation,
 
-$$\frac{\partial u}{\partial t} = D \left(\frac{\partial^2 u }{\partial x^2}+ \frac{\partial^2 u}{\partial x^2} \right)  \, (2.1)$$
+$$\frac{\partial u}{\partial t} = D \left(\frac{\partial^2 u }{\partial x^2}+ \frac{\partial^2 u}{\partial x^2} \right)  \tag{1}$$
 
 An explicit method can be generalized from the one-dimensional
 case in an obvious way. However, we have seen that diffusive problems are usually
 best treated implicitly. Suppose we try to implement the Crank-Nicolson scheme in
 two dimensions. This would give us:
 
-$$u^{n+1} = u^n_{j,l} + \frac{1}{2} \alpha \left(\delta_x^2 u^{n+1}_{j,l} + \delta_x^2 u^{n}_{j,l}+\delta_y^2 u^{n+1}_{j,l} + \delta_y^2 u^{n}_{j,l}\right) \, (2.2)$$
+$$u^{n+1} = u^n_{j,l} + \frac{1}{2} \alpha \left(\delta_x^2 u^{n+1}_{j,l} + \delta_x^2 u^{n}_{j,l}+\delta_y^2 u^{n+1}_{j,l} + \delta_y^2 u^{n}_{j,l}\right) \tag{2}$$
 
 Here
 
@@ -23,7 +23,7 @@ Another possibility is a slightly different way of generalizing the Crank-Nicols
 
 $$u^{n+1/2}_{j,l} = u^n_{j,l} + \frac{1}{2}\alpha\left(\delta^2_x u^{n+1/2}_{j,l} + \delta_y^2 u^n_{j,l}\right)$$
 
-$$u^{n+1}_{j,l} = u^{n+1/2}_{j,l} + \frac{1}{2}\alpha\left(\delta^2_x u^{n+1/2}_{j,l} + \delta_y^2 u^{n+1}_{j,l}\right) \, (2.3)$$
+$$u^{n+1}_{j,l} = u^{n+1/2}_{j,l} + \frac{1}{2}\alpha\left(\delta^2_x u^{n+1/2}_{j,l} + \delta_y^2 u^{n+1}_{j,l}\right) \tag{3}$$
 
 The advantage of this method is that each substep requires only the solution of a
 simple tridiagonal system.
