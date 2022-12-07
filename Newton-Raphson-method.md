@@ -1,6 +1,6 @@
 # 1- Newton-Raphson method
 
-In general in implicit methods, one is striving to solve a set of PDEs on a mesh covering $`N`$ points where $`{\bf f}`$ which are functions of the unknowns at timestep $`n + 1`$ (as well as the variables at timestep $`n`$ or earlier) such that
+In general in implicit methods, one is striving to solve a set of PDEs on a mesh covering $N$ points where ${\bf f}$ which are functions of the unknowns at timestep $n + 1$ (as well as the variables at timestep $n$ or earlier) such that
 
 $${\bf f} (...,\rho_{j-1}^{n+1},u_{j-1}^{n+1},\rho_j^{n+1},u_j^{n+1},\rho_{j+1}^{n+1},u_{j+1}^{n+1},...) = 0$$
 
