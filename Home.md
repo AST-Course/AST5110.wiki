@@ -1,3 +1,5 @@
+# Home
+
 This course covers essential numerical methods on PDEs through a set of exercises using **Python.** The exercises guide the students through developing their own numerical code. In this wiki, we cover some of the theories behind these exercises. For this course, we collected information from the following:
 
 * F. Moreno-Insertis (2018).<br>
@@ -23,11 +25,10 @@ Cambridge University Press.<br>
 Numerical Solution of Partial Differential Equations: An introduction<br>
 Cambridge University Press.<br>
 
-During this course, first, we describe how a function can be discretized and understand its convergence. In the following, we will use Burger's equation to investigate the stability using 1st order upwind, downwind, cell-centre derivatives, and higher-order derivatives. During these steps, we will introduce how to advance in time, the problem of the boundaries, as well as perform the first validation tests. This allows us to add the first CI pipeline, which will check that at least this test works for each new commit of your `nm_lib` repository. 
+During this course, first, we describe how a function can be discretized and understand its convergence. In the following, we will use Burger's equation to investigate the stability using 1st order upwind, downwind, cell-centre derivatives, and higher-order derivatives. During these steps, we will introduce how to advance in time, the problem of the boundaries, as well as perform the first validation tests. This allows us to add the first CI pipeline, which will check that at least this test works for each new commit of your `nm_lib` repository.
 
-To move on, we will introduce the CFL condition and its constraints for different PDE equations on the time derivative. Diffusive terms may require implicit methods or different techniques. We will cover a few implicit methods and other numerical, analytical techniques to tackle the CFL constraints. The students will have the opportunity to implement one of them in their code. 
+To move on, we will introduce the CFL condition and its constraints for different PDE equations on the time derivative. Diffusive terms may require implicit methods or different techniques. We will cover a few implicit methods and other numerical, analytical techniques to tackle the CFL constraints. The students will have the opportunity to implement one of them in their code.
 
-We will continue to expand the terms/variables and equations to solve the hydrodynamic equations. During this process, students will implement operator splitting and observer when this can or cannot be applied. 
+We will continue to expand the terms/variables and equations to solve the hydrodynamic equations. During this process, students will implement operator splitting and observer when this can or cannot be applied.
 
-Students will have the opportunity (optional) to expand their code (2D/3D) or add new physics and run and analyze different numerical experiments of interest. 
-
+Students will have the opportunity (optional) to expand their code (2D/3D) or add new physics and run and analyze different numerical experiments of interest.
