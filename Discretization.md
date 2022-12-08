@@ -8,7 +8,7 @@ Once a function has been sampled, _finite differencing_ permits the calculation 
 
 Consider a function $h(x)$ which has been sampled at the points $(x_0, x_1, ..., x_i, ..., x_{n−1})$, as shown in the figure:
 
-<img src="figures/fig_ex_1a.png"  width="360" >
+![fig_ex_1a](figures/fig_ex_1a.png)
 
 The pairs of points in the sample are: $(x_0, h_0), (x_1, h_1), ..., (x_i, h_i), ..., (x_{n−1}, h_{n−1})$, where the symbol $h_i$ is meant to indicate $h(x_i)$. We store the values $x_i$ in an array that we shall call, e.g., $xx$. Similarly, the values $h_i$ will be stored in an array of arbitrary name, like $hh$.
 
