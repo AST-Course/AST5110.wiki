@@ -1,10 +1,10 @@
 # Conservative
 
-The way to handle discontinuous solutions properly and to converge to the physical solution is to use a numerical scheme written in a conservative form.
+The way to handle properly discontinuous solutions and to converge to the physical solution is to use a numerical scheme written in conservative form.
 
 $$u^{n+1}_j = u^n_j - \frac{\Delta t}{\Delta x}\left(f_{j+1/2}-f_{j-1/2}\right)$$
 
-Let's consider Burger's equation with discontinuous initial data.
+Let's consider Burger's equation with discontinuous initial data
 
 $$\frac{\partial u}{\partial t} = \frac{\partial (u^2/2)}{\partial x} = 0$$
 
