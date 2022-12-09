@@ -19,7 +19,7 @@ The following are some well-known examples of finite-difference __implicit__ sch
 | Upwind (BTFS) | $u^{n+1}_j = u^{n}_j - \frac{\Delta t}{\Delta x}\lambda(u^{n+1}_{j+1}-u^{n+1}_{j})$ |  (1st/1st) | highly unstable | despite that its implicit  |
 | Downwind (BTBS) | $u^{n+1}_j = u^{n}_j - \frac{\Delta t}{\Delta x}\lambda(u^{n+1}_{j}-u^{n+1}_{j-1})$ |  (1st/1st)  | yes because its implicit |  extremely diffusive |
 
-The following are some well-known examples of finite-difference __central__ schemes for the scalar advection equation. Note that these are explicit methods and needs initial conditions and $u^0$ and $u^1$.
+The following are some well-known examples of finite-difference __central__ schemes for the scalar advection equation. Note that these are explicit methods and need initial conditions and $u^0$ and $u^1$.
 
 | Name           | Difference equations| order | Stability | Other Prop |
 | ---            | ---                 | ---   | ---       |  ---       |
