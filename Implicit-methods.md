@@ -71,7 +71,7 @@ It is also common to variably center the timestep; instead of exactly at $n + 1/
 
 ## Content
 
-- [Newton-Raphson method](Newton-Raphson method)
-- [Crank-Nicolson in Multidimensions](Crank-Nicolson in Multidimensions)
-- [Super time stepping](Super time stepping)
-- [Self similar solution for parabolic eq.](Self similar solution for parabolic eq.)
+- [Newton-Raphson method](Newton-Raphson-method)
+- [Crank-Nicolson in Multidimensions](Crank-Nicolson-in-Multidimensions)
+- [Super time stepping](Super-time-stepping)
+- [Self similar solution for parabolic eq.](Self-similar-solution-for-parabolic-eq)
