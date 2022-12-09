@@ -6,6 +6,7 @@
 - [Von Neumann analysis, CFL condition and stability](Stability)  
 - [Numerical schemes](Examples-of-hyperbolic-numerical-schemes)
   - [Hyper Diffusive](Hyper-diffusive)
+  - [Flux limiter](Flux-limiter)
   - [Staggered mesh](Staggered-mesh)
 - [Implicit methods](Implicit-methods)  
   - [Newton-Raphson method](Newton-Raphson-method)
