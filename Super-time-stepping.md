@@ -6,7 +6,7 @@ $$\Delta t_{STS} = \frac{n}{2\sqrt{\nu}}\left[\frac{(1+\sqrt{\nu})^{2n}-(1-\sqrt
 
 and is divided into $n$ sub-timesteps $\tau_i$ as
 
-$\Delta t_{STS} = \sum_{i=1}^n \tau_i$
+$\Delta t_{STS} = \sum_{i=1}^n (\tau_i)$
 
 with
 
