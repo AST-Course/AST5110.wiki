@@ -1,6 +1,6 @@
 # Errors
 
-Exercises [ex_1b](https://gitlab.com/ast5110_course/ast5110/-/blob/master/ex_1b_v1.5.ipynb), and [ex_3](https://gitlab.com/ast5110_course/ast5110/-/blob/master/ex_3a.ipynb) summarizes the most common errors we can find in any numerical code. Here we classified those types of errors with a brief description of each.
+Exercises [ex_1b](https://github.com/jumasy/AST5110/blob/main/ex_1b_v1.5.ipynb), and [ex_3](https://github.com/jumasy/AST5110/blob/main/ex_3a.ipynb) summarizes the most common errors we can find in any numerical code. Here we classified those types of errors with a brief description of each.
 
 These errors come from the fact that: 1) space and time are discretized, 2) the information in each grid point has a fixed (and limited) number of bits (floating number), and 3) the methods can be unstable, 4) or non-conservatives.
 
