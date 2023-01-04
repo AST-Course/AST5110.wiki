@@ -80,7 +80,7 @@ $$\frac{\partial {\bf u}}{\partial t} = - \frac{\partial \bf {F(u)}}{\partial x}
 
 where ${\bf u}$ and ${\bf F}$ are vectors, and where ${\bf F}$ may depend on ${\bf u}$ and/or also on spatial derivatives of $u$. The vector ${\bf F}$ is called the _conserved flux_.
 
-One of the simplest _flux-conservative_ equations of the _Cauchy_ problems is Burger's eq. Proceed to exercise [ex_2a_analytical](https://gitlab.com/ast5110_course/ast5110/-/blob/master/ex_2a_analytical.ipynb) to further understand Burger's eq:
+One of the simplest _flux-conservative_ equations of the _Cauchy_ problems is Burger's eq. Proceed to exercise [ex_2a_analytical](https://github.com/jumasy/AST5110/blob/main/ex_2a_analytical.ipynb) to further understand Burger's eq:
 
 $$\frac{\partial u}{\partial t} + u \frac{\partial u}{\partial x} =  \nu \frac{\partial^2 u}{\partial x^2}$$
 
