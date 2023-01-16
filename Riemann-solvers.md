@@ -2,7 +2,7 @@ Rieman problem is of great interest for several reasons. Its analytical solution
 
 The exact solutions of Riemann solvers are too expensive for many applications. Therefore, the non-linear flux functions are replaced by locally linearized approximate flux functions. There are many options, and here we provide a single example. 
 
-# Roe method: 
+# Approximate method: 
 
 The two most popular linear approximations for a non-linear scalar function $f(u)$ are tangent and secant line approximations. The tangent line about $u_L$ is: 
 
@@ -18,7 +18,11 @@ $f(u) \approx a(u_RL) (u-u_R) + f(u_R),$
 
 where 
 
-$a(u_RL) = \frac{f(u_R)-f(u_L)}{u_R-u_L}
+$a(u_RL) = \frac{f(u_R)-f(u_L)}{u_R-u_L}$
+
+Roe's method finds a linear solution of the above in the Euler eq.
+
+
 
 
 
