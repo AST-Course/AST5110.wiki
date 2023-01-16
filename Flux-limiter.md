@@ -12,7 +12,7 @@ where
 
 $$\hat{f}^{n}_{i+1/2} = \hat{f}^{(1)}_{i+1/2} + \phi^{n}_{i+1/2}(\hat{f}^{(2)}_{i+1/2}-\hat{f}^{(1)}_{i+1/2})$$
 
-and $f^{(1)}_{i+1/2}}$ and $f^{(2)}_{i+1/2}}$ are the conservative numerical fluxes of two different first-generation methods with complementary properties, e.g., Roe's first order method and Lax-Wendroff method. $\phi^n_{i+1/2}$ is the adaptive parameter controlling the linear combination of the flux limiter. Normally, the adaptive parameter jumps the spatial index up or down by $1/2$ depending on the wind direction. For instance, if $a>0$: 
+and $f^{(1)}_{i+1/2}$ and $f^{(2)}_{i+1/2}$ are the conservative numerical fluxes of two different first-generation methods with complementary properties, e.g., Roe's first order method and Lax-Wendroff method. $\phi^n_{i+1/2}$ is the adaptive parameter controlling the linear combination of the flux limiter. Normally, the adaptive parameter jumps the spatial index up or down by $1/2$ depending on the wind direction. For instance, if $a>0$: 
 
 $$\hat{f}^{n}_{i+1/2} = \hat{f}^{(1)}_{i+1/2} + \phi^n_{i}(\hat{f}^{(2)}_{i+1/2}-\hat{f}^{(1)}_{i+1/2})$$
 
