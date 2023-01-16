@@ -2,4 +2,6 @@ TVD schemes are immense, and here we will give only a very short sample to give 
 
 For linear systems of equations, flux averaging is the same as solution averaging. In other words, if $f(u) = a\, u$ where $a$ is a constant, averaging to find $u$ and then finding $f(u)$ is the same as averaging to find $f(u)$ directly. However, this is usually not the same for non-linear equations with non-linear fluxes. 
 
+*Flux limited methods. 
+
 
