@@ -2,7 +2,7 @@ Rieman problem is of great interest for several reasons. Its analytical solution
 
 The exact solutions of Riemann solvers are too expensive for many applications. Therefore, the non-linear flux functions are replaced by locally linearized approximate flux functions. There are many options, and here we provide a single example. 
 
-# Approximate method: 
+## Three-wave approximate method (secant and tangent lines): 
 
 The two most popular linear approximations for a non-linear scalar function $f(u)$ are tangent and secant line approximations. The tangent line about $u_L$ is: 
 
@@ -21,6 +21,35 @@ where
 $a(u_RL) = \frac{f(u_R)-f(u_L)}{u_R-u_L}$
 
 Roe's method finds a linear solution of the above in the Euler eq.
+
+## One-wave approximate method: 
+
+Roe's may still be too expensive. Consider the following linear flux function: 
+
+$\bf{ f(u)} = r_{RL} \bf{u} + \bf{b_{RL}}$
+
+where $r_{RL}$ is any constant scalar and $b_{RL}$ is a any constant vector. Then an approximate linear Rieman problem is: 
+
+$\frac{\partial \bf{u}}{\partial t} + \frac{\partial}{\partial x}(r_{RL} \bf{u} + \bf{b_{RL}}) = \frac{\partial \bf{u}}{\partial t} + r_{RL} \frac{\partial \bf{u}}{\partial x} = 0$
+
+Rankine-Hugoniot relations says: 
+
+$\bf{f}(\bf{u_R}) - \bf{f}(\bf{u_L}) = S(\bf{u}_L-\bf{u}_R)$
+
+so, 
+
+$r_{RL} = S$
+
+Unfortunately, for a single right running shock, a single left running shock, and a single contact, S will follow: 
+
+$S = u_{RL} + a_{RL},$ 
+$S = u_{RL} - a_{RL},$ 
+
+and 
+
+$S = u_{R} = u_L = u_{RL}$ 
+
+And there is no simple way to choose between the three speeds. So we usually define $r_{RL}$ as the largest characteristic value of  $|A_{RL}|$. 
 
 
 
