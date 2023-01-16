@@ -14,11 +14,11 @@ $f(u) \approx a(u_R) (u-u_R) + f(u_R),$
 
 It is desired to find a linear approximation that clings to the function in the entire interval $u_L$ and $u_R$. In particular, 
 
-$f(u) \approx a(u_RL) (u-u_R) + f(u_R),$
+$f(u) \approx a(u_{RL}) (u-u_R) + f(u_R),$
 
 where 
 
-$a(u_RL) = \frac{f(u_R)-f(u_L)}{u_R-u_L}$
+$a(u_{RL}) = \frac{f(u_R)-f(u_L)}{u_R-u_L}$
 
 Roe's method finds a linear solution of the above in the Euler eq.
 
