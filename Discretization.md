@@ -1,10 +1,10 @@
 # Discretization
 
-When we _sample_ or _discretize_ a function of $n$ variables, we convert it into an $n$-dimensional array. It is then easy to operate on that array using the matrix calculus capabilities of various computer languages (e.g., C, Fortran, IDL, Matlab, Python, etc.). For instance, a function of two variables $f(x, y)$ after discretization turns into a 2-dimensional array. Once a function has been sampled, finite differencing permits the calculation of derivatives with a high level of accuracy when the function is sufficiently smooth.
+When we _sample_, or _discretize_ a function of $n$ variables, we convert it into an $n$-dimensional array. It is then easy to operate on that array using the matrix calculus capabilities of various computer languages (e.g., C, Fortran, IDL, Matlab, Python, etc.). For instance, a function of two variables $f(x, y)$ after discretization turns into a 2-dimensional array. Once a function has been sampled, finite differencing permits the calculation of derivatives with a high level of accuracy when the function is sufficiently smooth.
 
 Once a function has been sampled, _finite differencing_ permits the calculation of derivatives with a high level of accuracy when the function is sufficiently smooth.
 
-## 1. Sampling of a function of a single variable
+## 1. A sampling of a function of a single variable
 
 Consider a function $h(x)$ which has been sampled at the points $(x_0, x_1, ..., x_i, ..., x_{n−1})$, as shown in the figure:
 
@@ -31,19 +31,19 @@ Note that the grid points now become cell centers located at $x_i$, and we cell 
 $$x_{i+1/2} = \frac{1}{2}(x_i+x_{i+1})$$
 
 where the $+1/2$ is just a notational trick to denote “in-between $i$ and $i + 1$”. Note that if we have a grid of $N$ cell centers, we have $N − 1$ cell interfaces. But it is also important to note that the cells $i = 1$ (left boundary) and $i = N$ (right boundary) also have to have a cell wall at $i = 1/2$ and $i = N + 1/2$. Eq. (4.1) does not clearly define the location of these boundary cell walls. We will take them to be at:
-<!-- AP: Does Eq. (4.1) in the previous line referes to Eq. (1)?  -->
+<!-- AP: Does Eq. (4.1) in the previous line refer to Eq. (1)?  -->
 
 $$x_{1/2} = x_1 − \frac{1}{2}(x_2 − x_1) \tag{3} $$
 
 $$x_{N+1/2} = x_N + \frac{1}{2}(x_N − x_{N−1}) \tag{4} $$
 
-This then makes a total of $N + 1$ cell interfaces. Let us define, as before, the cell spacing to be $\Delta x_{i+1/2} = x_{i+1} −x_i$ and $\Delta x_i = x_{i+1/2} −x_{i−1/2}$. We can write $\Delta x$ for both quantities for constant spacing.
+This then makes a total of $N + 1$ cell interfaces. Let us define, as before, the cell spacing to be $\Delta x_{i+1/2} = x_{i+1} −x_i$ and $\Delta x_i = x_{i+1/2} −x_{i−1/2}$. Then, we can write $\Delta x$ for both quantities for constant spacing.
 
 ## 3. A case with a higher order of approximation (analytical proof)
 
-The finite-difference formula used so far is simple and nice. Still, it is too poor in many cases: having a quadratic convergence rate [i.e., with the error decreasing as $(\Delta x)^2$] is often not enough. In many numerical codes, high-order spatial differentiation is used: derivation (and interpolation) formulas have been used that approach the exact value with a convergence rate proportional to $(\Delta x)^4$ or even $(\Delta x)^6$.
+The finite-difference formula used so far is simple and friendly. Still, it is too poor in many cases: having a quadratic convergence rate (i.e., with the error decreasing as $(\Delta x)^2$) is often insufficient. Therefore, in many numerical codes, high-order spatial differentiation is used: derivation (and interpolation) formulas have been used that approach the exact value with a convergence rate proportional to $(\Delta x)^4$ or even $(\Delta x)^6$.
 
-In [ex_1b_v1.5](https://github.com/jumasy/AST5110/blob/main/ex_1b_v1.5.ipynb), we would like to check one of those formulae. Using the same grid and function discretization used so far, we wonder if we could find one such higher-order formula. Then, using Taylor expansion formulas like Equations (3) and (4) not only for $f(x_i)$, $f(x_{i+1})$, but also for $f(x_{i+2})$, $f(x_{i−1})$, and keeping terms up to $O[(\Delta x)^5]$, conclude, through the elimination of terms between them, that:
+In [ex_1b_v1.5](https://github.com/jumasy/AST5110/blob/main/ex_1b_v1.5.ipynb), we would like to check one of those formulae. Using the same grid and function discretization used so far, we would like to find one such higher-order formula. Then, using Taylor expansion formulas like Equations (3) and (4) not only for $f(x_i)$, $f(x_{i+1})$, but also for $f(x_{i+2})$, $f(x_{i−1})$, and keeping terms up to $O[(\Delta x)^5]$, conclude, through the elimination of terms between them, that:
 
 $$f'(x_{i}) = \frac{f(x_{i+2})-8f(x_{i+1})]+8f(x_{i-1})-f(x_{i-2})}{12 \Delta x} + O[(\Delta x)^4]  \tag{5} $$
 
@@ -59,4 +59,4 @@ $$\partial^{+}_x (F_{i,j,k}) = f'_{i+1/2,j,k} = \frac{a}{\Delta x}(f_{i,j,k} - f
 
 where $a=1-3b+5c$,  $b=\frac{1}{24}-3c$, and $c=\frac{3}{640}$. Note if $c=0$ or $c=b=0$ produces a 4th or 2nd-order accurate derivative.
 
-The choice of a 6th-order derivative algorithm (instead of methods with the lower order and less communication) was based on tests that showed an enhanced noise level at wavenumbers close to the Nyquist wavenumber with a lower-order operator. Suppressing this noise requires higher diffusion coefficients, resulting in an effectively lower resolution (see section [Hyper diffusive](Hyper Diffusive)). On balance, using the higher order expressions is more efficient in terms of computer time, memory, and disc space.
+The choice of a 6th-order derivative algorithm (instead of methods with the lower order and less communication) was based on tests that showed an enhanced noise level at wavenumbers close to the Nyquist wavenumber with a lower-order operator. Suppressing this noise requires higher diffusion coefficients, resulting in an effectively lower resolution (see section [Hyper diffusive](Hyper Diffusive)). On balance, using the higher order expressions is more efficient regarding computer time, memory, and disc space.
