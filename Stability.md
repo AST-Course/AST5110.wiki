@@ -8,7 +8,7 @@ $$ u^n_j = \xi^n e^{ikj \Delta x}, \tag{1} $$
 
 where $k$ is a real spatial wavenumber (which can have any value) and $\xi = \xi(k)$ is a complex number that depends on $k$. The key fact is that the time dependence of a single eigenmode is nothing more than successive integer powers of the complex number $\xi$. Therefore, the difference equations are unstable (have exponentially growing modes) if $|\xi(k)| > 1$ for _some_ $k$. The number is called the amplification _factor_ at a given wavenumber $k$.
 
-Exercise [Ex 4a](https://github.com/jumasy/AST5110/blob/main/ex_4a.ipynb) is meant to deduce the Courant-Friedrichs-Lewy (CFL) condition stability for the FTCS method.
+Exercise [Ex 4a](https://github.com/AST-Course/AST5110/blob/main/ex_4a.ipynb) is meant to deduce the Courant-Friedrichs-Lewy (CFL) condition stability for the FTCS method.
 
 In the previous section, we classified the PDEs in different ways accordingly, if it is a numerical or mathematical approach. Here we will subclassify the Cauchy problems of PDEs according to their result from applying von Neumann's stability analysis.
 
@@ -32,7 +32,7 @@ $$dt\, a \leq 1 \tag{5}$$
 
 ## 2. Advection term
 
-See [Ex 4a](https://github.com/jumasy/AST5110/blob/main/ex_4a.ipynb)
+See [Ex 4a](https://github.com/AST-Course/AST5110/blob/main/ex_4a.ipynb)
 
 ### 3. Diffusion term
 
@@ -52,4 +52,4 @@ Important: to solve the full eq. (2), it is required to perform the von Neumann 
 
 ---
 
-Note that the stability criteria depend differently on the grid size ($dx$) in these three terms. Consequently, the maximum time-step size in which the method is stable is invariant with $dx$ for a source term. On the contrary, the maximum time-step will decrease linearly with $dx$ for the advection term and quadratically with a diffusive term. As a result, a diffusive term is highly stiff, and increasing the spatial resolution largely decreases the step size. See the exercise [Ex 5a](https://github.com/jumasy/AST5110/blob/main/ex_5a.ipynb) for further details.
+Note that the stability criteria depend differently on the grid size ($dx$) in these three terms. Consequently, the maximum time-step size in which the method is stable is invariant with $dx$ for a source term. On the contrary, the maximum time-step will decrease linearly with $dx$ for the advection term and quadratically with a diffusive term. As a result, a diffusive term is highly stiff and increasing the spatial resolution largely decreases the step size. For more details, please look at the exercise [Ex 5a](https://github.com/AST-Course/AST5110/blob/main/ex_5a.ipynb).
