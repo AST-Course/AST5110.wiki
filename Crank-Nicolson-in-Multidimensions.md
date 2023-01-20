@@ -16,7 +16,7 @@ $\delta^2_x u^n_{j,l} \equiv u^n_{j+1,l} - 2u^n_{j,l}+u^n_{j-1},l $
 
 and similarly for $\delta^2_y u^n_{j,l}$. This is certainly a viable scheme; the problem arises in solving the coupled linear equations. Whereas in one space dimension, the system was tridiagonal, that is no longer true, though the matrix is still very sparse.
 
-Another possibility is a slightly different way of generalizing the Crank-Nicolson algorithm. It is still second-order accurate in time and space and unconditionally stable, but the equations are easier to solve than (2.2). Called the _alternating-direction implicit method_ (ADI), this embodies the powerful concept of _[operator splitting](Operator splitting)_ or _time splitting_, about which we will say more below. Here, the idea is to divide each timestep into two steps of size $\Delta t/2$. Then, in each substep, a different dimension is treated implicitly:
+Another possibility is a slightly different way of generalizing the Crank-Nicolson algorithm. It is still second-order accurate in time and space and unconditionally stable, but the equations are easier to solve than (2.2). Called the _alternating-direction implicit method_ (ADI), this embodies the powerful concept of _[operator splitting](Operator-splitting)_ or _time splitting_, about which we will say more below. Here, the idea is to divide each timestep into two steps of size $\Delta t/2$. Then, in each substep, a different dimension is treated implicitly:
 
 $$u^{n+1/2}_{j,l} = u^n_{j,l} + \frac{1}{2}\alpha\left(\delta^2_x u^{n+1/2}_{j,l} + \delta_y^2 u^n_{j,l}\right)$$
 
