@@ -6,7 +6,7 @@ Partial Differential Equations (PDEs) are part of many continuous physical syste
 
 These can be classified as complete PDEs EQs or by the different terms in the PDEs.
 
-### 1.1 Mathematical Classification on PDEs
+### 1.1 Mathematical Classification of PDEs
 
 The PDEs can be classified into three big categories, _hyperbolic, parabolic_, and _elliptic_. These three categories differ in their _characteristics_, i.e., propagation curves.
 
@@ -16,7 +16,7 @@ The following is the typical example of a 1D hyperbolic eq., i.e., wave eq.
 
 $$\frac{\partial^2 u}{\partial t^2} = v^2 \frac{\partial^2 u}{\partial x^2} \tag{1}$$
 
-where $v = const$ is the velocity of wave propagation  
+Where $v = const$ is the velocity of wave propagation  
 
 #### 1.1.2 Parabolic eq. (diffusion eq.)
 
@@ -24,7 +24,7 @@ The prototypical parabolic equation is the so-called diffusion equation:
 
 $$\frac{\partial u}{\partial t} = \frac{\partial}{\partial x} \left(D \frac{\partial u}{\partial x} \right) \tag{2}$$
 
-where $D$ is the diffusion coefficient.
+Where $D$ is the diffusion coefficient.
 
 #### 1.1.3 Elliptic eq. (Poisson eq.)
 
@@ -32,9 +32,9 @@ Finally, the prototypical elliptic eq. is the Poisson eq.
 
 $$\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = \rho(x,y) \tag{3}$$
 
-where $\rho$ is the source term. If the source term equals zero, the equation is _Laplace’s equation_.
+Where $\rho$ is the source term, if the source term equals zero, the equation is _Laplace's equation_.
 
-### 1.2 Mathematical Classification on the various terms in the PDEs
+### 1.2 Mathematical Classification of the various terms in the PDEs
 
 One can also separate individual terms in the PDEs. These terms can be treated with different numerical techniques since they typically have very different properties and stiffness.
 
@@ -50,7 +50,7 @@ Advection or convection terms are single derivatives ($\frac{\partial u}{\partia
 
 Diffusive terms are single derivatives ($\frac{\partial D \partial u}{\partial x^2}$), where $D$ is the diffusive coefficient). Some examples are thermal conduction or ohmic diffusion. Often solved explicitly, and the CFL condition originally comes from this term.
 
-Sometimes, some terms are very hard to put in this classification and are a combination or mix of several. For instance, the Hall term and ambipolar diffusion  (also known as Pedersen resistivity).
+Sometimes, some terms are tough to put in this classification and are a combination or mix of several. For instance, the Hall term and ambipolar diffusion  (also known as Pedersen resistivity).
 
 ## 2 Computational Classification
 
@@ -62,7 +62,7 @@ The equations describe how the information $u(x,t)$ propagates forward in time. 
 
 ![cauchy_init](figures/cauchy_init.png)
 
-In the figure, initial values are given on a one-time slice, and it is desired to advance the solution in time, successive computing rows of open dots in the direction shown by the arrows. Boundary conditions at the left and right edges of each row ($\bigotimes$) must also be supplied, but only one row at a time. Only one, or a few, previous rows need to be maintained in memory. Note Eq. 1 and 2 are part of this classification.
+In the figure, initial values are given on a one-time slice, and it is desired to advance the solution in time, successive computing rows of open dots in the direction shown by the arrows. Boundary conditions at each row's left and right edges ($\bigotimes$) must also be supplied, but only one row at a time. Only one, or a few, previous rows need to be maintained in memory. Note Eq. 1 and 2 are part of this classification.
 
 ### 2.2 Boundary problems  
 
@@ -80,7 +80,7 @@ $$\frac{\partial {\bf u}}{\partial t} = - \frac{\partial \bf {F(u)}}{\partial x}
 
 where ${\bf u}$ and ${\bf F}$ are vectors, and where ${\bf F}$ may depend on ${\bf u}$ and/or also on spatial derivatives of $u$. The vector ${\bf F}$ is called the _conserved flux_.
 
-One of the simplest _flux-conservative_ equations of the _Cauchy_ problems is Burger's eq. Proceed to exercise [ex_2a_analytical](https://github.com/jumasy/AST5110/blob/main/ex_2a_analytical.ipynb) to further understand Burger's eq:
+One of the simplest _flux-conservative_ equations of the _Cauchy_ problems is Burger's eq. Proceed to exercise [ex_2a_analytical](https://github.com/AST-Course/AST5110/blob/main/ex_2a_analytical.ipynb) to further understand Burger's eq:
 
 $$\frac{\partial u}{\partial t} + u \frac{\partial u}{\partial x} =  \nu \frac{\partial^2 u}{\partial x^2}$$
 
