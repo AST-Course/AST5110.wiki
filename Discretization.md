@@ -24,7 +24,7 @@ $$\frac{(\Delta h)_i}{(\Delta x)_i} = h'(x_{i+1/2}) + O[(\Delta x)^2_i] \xrighta
 
 Because of the quadratic dependence on x, we shall say that the ratio (1) is a _second-order_ approximation to the derivative of h at the intermediate points $x_{i+1/2}$. Programming the finite difference ratio (1) is very simple in computer languages like C, Fortran, IDL, Matlab, Python, or Matlab.
 
-Proceed to exercise, [ex_1a_v0.5](https://github.com/jumasy/AST5110/blob/main/ex_1a_v0.5.ipynb).
+Proceed to exercise, [ex_1a_v0.5](https://github.com/AST-Course/AST5110/blob/main/ex_1a_v0.5.ipynb).
 
 Note that the grid points now become cell centers located at $x_i$, and we cell interfaces or cell walls located at:
 
@@ -43,13 +43,13 @@ This then makes a total of $N + 1$ cell interfaces. Let us define, as before, th
 
 The finite-difference formula used so far is simple and friendly. Still, it is too poor in many cases: having a quadratic convergence rate (i.e., with the error decreasing as $(\Delta x)^2$) is often insufficient. Therefore, in many numerical codes, high-order spatial differentiation is used: derivation (and interpolation) formulas have been used that approach the exact value with a convergence rate proportional to $(\Delta x)^4$ or even $(\Delta x)^6$.
 
-In [ex_1b_v1.5](https://github.com/jumasy/AST5110/blob/main/ex_1b_v1.5.ipynb), we would like to check one of those formulae. Using the same grid and function discretization used so far, we would like to find one such higher-order formula. Then, using Taylor expansion formulas like Equations (3) and (4) not only for $f(x_i)$, $f(x_{i+1})$, but also for $f(x_{i+2})$, $f(x_{i−1})$, and keeping terms up to $O[(\Delta x)^5]$, conclude, through the elimination of terms between them, that:
+In [ex_1b_v1.5](https://github.com/AST-Course/AST5110/blob/main/ex_1b_v1.5.ipynb), we would like to check one of those formulae. Using the same grid and function discretization used so far, we would like to find one such higher-order formula. Then, using Taylor expansion formulas like Equations (3) and (4) not only for $f(x_i)$, $f(x_{i+1})$, but also for $f(x_{i+2})$, $f(x_{i−1})$, and keeping terms up to $O[(\Delta x)^5]$, conclude, through the elimination of terms between them, that:
 
 $$f'(x_{i}) = \frac{f(x_{i+2})-8f(x_{i+1})]+8f(x_{i-1})-f(x_{i-2})}{12 \Delta x} + O[(\Delta x)^4]  \tag{5} $$
 
-Proceed to exercise, [ex_1b_v1.5](https://github.com/jumasy/AST5110/blob/main/ex_1b_v1.5.ipynb).
+Proceed to exercise, [ex_1b_v1.5](https://github.com/AST-Course/AST5110/blob/main/ex_1b_v1.5.ipynb).
 
-**To determine the order of any function numerically, we refer to the exercise [ex_1b_ext](https://github.com/jumasy/AST5110/blob/main/ex_1b_ext.ipynb).**
+**To determine the order of any function numerically, we refer to the exercise [ex_1b_ext](https://github.com/AST-Course/AST5110/blob/main/ex_1b_ext.ipynb).**
 
 ## 5. 6th order derivative (Bifrost)
 
