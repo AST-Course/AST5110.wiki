@@ -45,7 +45,7 @@ The finite-difference formula used so far is simple and friendly. Still, it is t
 
 In [ex_1b_v1.5](https://github.com/AST-Course/AST5110/blob/main/ex_1b_v1.5.ipynb), we would like to check one of those formulae. Using the same grid and function discretization used so far, we would like to find one such higher-order formula. Then, using Taylor expansion formulas like Equations (3) and (4) not only for $f(x_i)$, $f(x_{i+1})$, but also for $f(x_{i+2})$, $f(x_{i−1})$, and keeping terms up to $O[(\Delta x)^5]$, conclude, through the elimination of terms between them, that:
 
-$$f'(x_{i}) = \frac{f(x_{i+2})-8f(x_{i+1})]+8f(x_{i-1})-f(x_{i-2})}{12 \Delta x} + O[(\Delta x)^4]  \tag{5} $$
+$$f'(x_{i}) = \frac{f(x_{i-2})-8f(x_{i-1})+8f(x_{i+1})-f(x_{i+2})}{12 \Delta x} + O[(\Delta x)^4]  \tag{5} $$
 
 Proceed to exercise, [ex_1b_v1.5](https://github.com/AST-Course/AST5110/blob/main/ex_1b_v1.5.ipynb).
 
