@@ -37,11 +37,11 @@ Both Flux methods are very similar to that end. In (exercise 4)[https://github.c
 
 ## Self-adjusting hybrid methods.
 
-Combines two complementary methods and is as follows: 
+It combines two complementary methods and is as follows: 
 
-$$\hat{f}^{n}_{i+1/2} = \Thetha^n_{i+1/2}\hat{f}^{(1)}_{i+1/2} + (1-\Thetha^n_{i+1/2})\hat{f}^{(2)}_{i+1/2}$$
+$$\hat{f}^{n}_{i+1/2} = \Theta^n_{i+1/2}\hat{f}^{(1)}_{i+1/2} + (1-\Theta^n_{i+1/2})\hat{f}^{(2)}_{i+1/2}$$
 
-where $\Thetha^n_{i+1/2}$ is known as schock switch. This term should be near 1 at shocks and 0 in smooth regions, so this term will distinguish the two regions. Be aware that it is impossible to design a perfect shock switch. 
+where $\Theta^n_{i+1/2}$ is known as schock switch. This term should be near 1 at shocks and 0 in smooth regions so that this term will distinguish the two regions. Just to let you know, it is impossible to design a perfect shock switch. 
 
 ## Reconstruction-evolution methods. 
 
