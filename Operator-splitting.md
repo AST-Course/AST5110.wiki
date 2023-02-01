@@ -80,7 +80,7 @@ $$u^{n+1}_{sp} = u(t^{n+1}) + v(t^{n+1}) - u^n_{sp}$$
 
 ## Alternating-direction implicit (ADI) method
 
-Equation (2.3) in Section [Implicit methods](Implicit methods) is an example of operator splitting with a slightly different twist. Let us reinterpret (4) to have a different meaning: Let $U_1$ now denote an updating method that includes all the pieces of the total operator $F$ algebraically, but which is desirably stable only for the $F_1$ piece; likewise $U_2, ..., U_m$. Then a method of getting from $u^n$ to $u^{n+1}$ is
+Equation (2.3) in Section [Implicit methods](Implicit-methods) is an example of operator splitting with a slightly different twist. Let us reinterpret (4) to have a different meaning: Let $U_1$ now denote an updating method that includes all the pieces of the total operator $F$ algebraically, but which is desirably stable only for the $F_1$ piece; likewise $U_2, ..., U_m$. Then a method of getting from $u^n$ to $u^{n+1}$ is
 
 $$u^{n+(1/m)} = U_1(u^n,\Delta t/m)$$
 
