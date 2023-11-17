@@ -1,11 +1,11 @@
 [Home](Home)
 
 **Getting Started**
-- [Create a Private Fork](Setup-private-fork)
-- [Environment Setup](Setup-python-environment)
-- [Course Familiarization](Notebooks-and-concepts)
-- [Exercise Instructions](Exercise-instructions)
-- [Jupyter Book Setup](Setup-GitHub-pages-for-private-fork)
+  - [Create a Private Fork](Setup-private-fork)
+  - [Environment Setup](Setup-python-environment)
+  - [Course Familiarization](Notebooks-and-concepts)
+  - [Exercise Instructions](Exercise-instructions)
+  - [Jupyter Book Setup](Setup-GitHub-pages-for-private-fork)
   
 **Topics**
 - [Discretization](Discretization)  
@@ -23,5 +23,3 @@
   - [Super Time Stepping](Super-time-stepping)
   - [Self-similar Solution for Parabolic Eq.](Self-similar-solution-for-parabolic-eq)
 - [Operator Splitting](Operator-splitting)  
-
-[More Pages](pages)
