@@ -1,5 +1,7 @@
 # Notebooks and concepts covered in the course
 
+** To be updated **
+
 The following table lists the notebooks and concepts covered in the course. The notebooks are located in the `notebooks/` directory. The `nm_lib.py` file in the `nm_lib/` directory contains template functions which you are required to complete and then use within your Jupyter Notebooks.
 
 | Jupyter Notebook | Related Wiki Topics | nm_lib.py Functions|

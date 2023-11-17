@@ -3,7 +3,7 @@
 **Getting Started**
   - [Create a Private Fork](Setup-private-fork)
   - [Environment Setup](Setup-python-environment)
-  - [Course Familiarization](Notebooks-and-concepts)
+  - [Notebooks and concepts](Notebooks-and-concepts)
   - [Exercise Instructions](Exercise-instructions)
   - [Jupyter Book Setup](Setup-GitHub-pages-for-private-fork)
   
