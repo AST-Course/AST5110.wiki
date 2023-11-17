@@ -1,34 +1,67 @@
-# Home
+# AST5110: Numerical Modeling
 
-This course covers essential numerical methods on PDEs through a set of exercises using **Python.** The exercises guide the students through developing their numerical code. In this wiki, we cover some of the theories behind these exercises. For this course, we collected information from the following:
+Welcome to AST5110, a course dedicated to exploring numerical techniques in astrophysical research. The course begins with the discretization of functions and an understanding of their convergence. Utilizing Burger's equation, we explore stability using first-order upwind, downwind, cell-center derivatives, and higher-order derivatives. Key elements such as time advancement, boundary condition handling, and initial validation tests are integral to this phase. These tests also facilitate the integration of a Continuous Integration (CI) pipeline, ensuring code reliability for each new commit in the _nm_lib_ library.
 
-* F. Moreno-Insertis (2018).<br>
-Course on numerical simulation techniques for fluid dynamics.
-<br>Universidad de La Laguna (Tenerife, Spain).
-* V. H. Hansteen (2018).<br>
-AST 5110 Numerical modeling.<br>
-University of Oslo (Oslo, Norway).
-* Å. Nordlund & K. Galsgaard (1995).<br>
-A 3D MHD code for Parallel Computers.
-* B. Gudiksen et al. (2011).<br>
-The stellar atmosphere simulation code Bifrost: <br>
-Code description and validation.<br>
-[A&A 531, A154](https://www.aanda.org/articles/aa/pdf/2011/07/aa16520-11.pdf)
-* W. H. Press et al..<br>
-Numerical recipes.<br>
-Cambridge University Press.<br>
-[http://numerical.recipes](http://numerical.recipes)
-* Culbert B. Laney <br>
-Computational Gasdynamics<br>
-Cambridge University Press.<br>
-* K. W. Morton and D.F. Mayers <br>
-Numerical Solution of Partial Differential Equations: An introduction<br>
-Cambridge University Press.<br>
+We then delve into the Courant-Friedrichs-Lewy (CFL) condition, examining its impact on time derivatives in various Partial Differential Equations (PDEs). The course covers several implicit methods and numerical analytical techniques to address diffusive term challenges and CFL constraints. Students will have the opportunity to implement these methods in their code.
 
-During this course, first, we describe how a function can be discretized and understand its convergence. Then, in the following, using Burger's equation, we will investigate the stability using 1st order upwind, downwind, cell-center derivatives, and higher-order derivatives. During these steps, we will introduce how to advance in time, the problem of the boundaries, as well as perform the first validation tests. These tests will allow us to add the CI pipeline, which will check that at least this test works for each new commit of your _nm\_lib_ repository.
+The curriculum further expands to include a broader range of terms, variables, and equations necessary for solving hydrodynamic equations. During this segment, students will implement operator splitting, gaining insights into its applicability and limitations.
 
-To move on, we will introduce the CFL condition and its constraints for different PDE equations on the time derivative. Diffusive terms may require implicit methods or different techniques. We will cover a few implicit methods and other numerical analytical techniques to tackle the CFL constraints. The students will have the opportunity to implement one of them in their code.
+Optionally, students can enhance their skills by extending their code to 2D or 3D models, incorporating new physical phenomena, or conducting and analyzing various numerical experiments tailored to their interests.
 
-We will continue to expand the terms/variables and equations to solve the hydrodynamic equations. Students will implement operator splitting during this process and understand when this can or cannot be applied.
+## Course Structure
 
-Students will have the opportunity (optional) to expand their code (2D/3D), add new physics, or/and run and analyze different numerical experiments of interest.
+- [**Discretization**](https://github.com/AST-Course/AST5110/wiki/Discretization): Delve into discretizing continuous models.
+- [**Introduction to PDEs and Classifications**](https://github.com/AST-Course/AST5110/wiki/Introduction-to-PDEs-and-classifications): Fundamentals of Partial Differential Equations and their classifications.
+- [**Errors**](https://github.com/AST-Course/AST5110/wiki/Errors): Insight into various computational error types.
+- [**Stability**](https://github.com/AST-Course/AST5110/wiki/Stability): Explore Von Neumann analysis, the CFL condition, and stability principles.
+- [**Numerical Schemes**](https://github.com/AST-Course/AST5110/wiki/Examples-of-hyperbolic-numerical-schemes): 
+  - [Hyper Diffusive methods](https://github.com/AST-Course/AST5110/wiki/Hyper-diffusive)
+  - [Riemann Solvers](https://github.com/AST-Course/AST5110/wiki/Riemann-solvers)
+  - [Flux Limiters](https://github.com/AST-Course/AST5110/wiki/Flux-limiter)
+  - [Staggered Mesh techniques](https://github.com/AST-Course/AST5110/wiki/Staggered-mesh)
+- [**Implicit Methods**](https://github.com/AST-Course/AST5110/wiki/Implicit-methods): 
+  - [The Newton-Raphson Method](https://github.com/AST-Course/AST5110/wiki/Newton-Raphson-method)
+  - [Crank-Nicolson in Multidimensions](https://github.com/AST-Course/AST5110/wiki/Crank-Nicolson-in-Multidimensions)
+  - [Super Time Stepping](https://github.com/AST-Course/AST5110/wiki/Super-time-stepping)
+  - [Self-similar Solutions for Parabolic Equations](https://github.com/AST-Course/AST5110/wiki/Self-similar-solution-for-parabolic-eq)
+- [**Operator Splitting**](https://github.com/AST-Course/AST5110/wiki/Operator-splitting): Techniques and applications.
+
+## Repository Structure
+
+Our repository is organized into:
+
+- `nm_lib/`: A library of essential functions used throughout the course.
+- `notebooks/`: Jupyter Notebooks containing exercises, examples, and projects.
+- `AST5110.wiki/`: Extensive wiki pages detailing each covered topic.
+- `setup.py`, `requirements.txt`: Setup files to configure the course environment.
+
+## Getting Started
+
+1. **Create a Private Fork**: Start your journey by establishing a private fork of the course repository. Follow the detailed [instructions for setting up a private fork](https://github.com/AST-Course/AST5110/wiki/Setup-private-fork) to get started.
+
+2. **Environment Setup**: Prepare your Python environment in line with the course requirements. The [Python environment setup guide](https://github.com/AST-Course/AST5110/wiki/Setup-python-environment) will walk you through the necessary steps.
+
+3. **Course Familiarization**: Familiarize yourself with the overall structure of the course, including the repository layout and the wiki. Explore the course [concepts and notebooks](https://github.com/AST-Course/AST5110/wiki/Notebooks-and-concepts) to understand the core components.
+
+4. **Exercise Instructions**: Engage with the course exercises located in the `notebooks/` directory. You can find all the necessary guidelines in the [exercise instructions](https://github.com/AST-Course/AST5110/wiki/Exercise-instructions).
+
+5. **Jupyter Book**: To access a compiled notebook that combines both exercises and the wiki, follow the [guide to setting up GitHub Pages](https://github.com/AST-Course/AST5110/wiki/Setup-GitHub-pages-for-private-fork). This will help you configure GitHub Pages for viewing the course content in a structured, book-like format.
+
+## Important Links
+
+- [Course Overview](https://www.uio.no/studier/emner/matnat/astro/AST5110/index-eng.html)
+- [Course Wiki](https://github.com/AST-Course/AST5110/wiki)
+- [Course Repository](https://github.com/AST-Course/AST5110)
+
+
+## Further Reading
+
+The course material is compiled from diverse resources, including:
+
+- F. Moreno-Insertis (2018): Numerical simulation techniques for fluid dynamics, Universidad de La Laguna.
+- V. H. Hansteen (2018): AST 5110 Numerical modeling, University of Oslo.
+- W. H. Press et al.: Numerical Recipes, [Cambridge University Press](http://numerical.recipes).
+- Culbert B. Laney: Computational Gasdynamics, Cambridge University Press.
+- K. W. Morton and D. F. Mayers: Numerical Solution of Partial Differential Equations, Cambridge University Press.
+- Å. Nordlund & K. Galsgaard (1995): A 3D MHD code for Parallel Computers.
+- B. Gudiksen et al. (2011): The stellar atmosphere simulation code Bifrost: Code description and validation, [A&A 531, A154](https://www.aanda.org/articles/aa/pdf/2011/07/aa16520-11.pdf).
