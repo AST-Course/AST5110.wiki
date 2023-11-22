@@ -4,13 +4,33 @@ Welcome to AST5110. This guide will help you to engage with the course exercises
 
 ## Step 1: Setting Up a Private Fork
 - **Create a Private Fork of the Course Repository:**
-  1. Clone the [AST5110 Repository](https://github.com/AST-Course/AST5110/): `git clone https://github.com/AST-Course/AST5110.git`
-  2. Change into the repository directory: `cd AST5110`
-  3. Remove the existing origin remote: `git remote remove origin`
-  4. Create a new private repository on GitHub using the `gh` tool: `gh repo create yourusername/AST5110-private --private`
-  5. Manually add your new private repository as the origin remote: `git remote add origin https://github.com/yourusername/AST5110-private.git`
-  6. Push your local repository to the new private repository: `git push -u origin main`
-  7. (Optional) Set up the upstream remote to stay synchronized with the public repository: `git remote add upstream https://github.com/AST-Course/AST5110.git`
+  1. Clone the [AST5110 Repository](https://github.com/AST-Course/AST5110/): 
+  ```bash
+  git clone https://github.com/AST-Course/AST5110.git
+  ```
+  2. Change into the repository directory:
+  ```bash
+  cd AST5110
+  ```
+  3. Remove the existing origin remote: 
+  ```bash 
+  git remote remove origin
+  ```
+  4. Create a new private repository on GitHub using the `gh` tool: 
+  ```bash
+  gh repo create yourusername/AST5110-private --private
+  ```
+  5. Manually add your new private repository as the origin remote: 
+  ```bash 
+  git remote add origin https://github.com/yourusername/AST5110-private.git
+  ```
+  6. Push your local repository to the new private repository: 
+  ```bash git push -u origin main
+  ```
+  7. (Optional) Set up the upstream remote to stay synchronized with the public repository: 
+  ```bash
+  git remote add upstream https://github.com/AST-Course/AST5110.git
+  ```
 
 ## Step 2: Adding Collaborators
 - **Grant Access to Instructors:**
