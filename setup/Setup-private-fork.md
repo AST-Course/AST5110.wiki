@@ -1,11 +1,30 @@
-# Setting Up a Private Fork of a Public GitHub Repository
+# Setting Up a Private Fork of a Public GitHub Repository Using SSH
 
-**Objective**: To create a private fork of the public GitHub repository `AST5110` and maintain synchronization with the original repository.
+**Objective**: Create a private fork of the public GitHub repository `AST5110` and maintain synchronization with the original repository using SSH.
 
-**Steps**:
+## Prerequisites: Set up SSH keys for GitHub.
 
-1. **Clone the Public Repository**:  
-   `git clone https://github.com/AST-Course/AST5110.git`
+**Setting Up SSH Keys on GitHub**:
+1. **Generate a New SSH Key (if you don't already have one)**:
+   - Open Terminal and run: `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
+   - Press `Enter` to accept the default file location and name.
+   - Enter a secure passphrase when prompted.
+
+2. **Add Your SSH Key to the SSH Agent**:
+   - Start the ssh-agent in the background: `eval "$(ssh-agent -s)"`
+   - Add your SSH private key to the ssh-agent: `ssh-add -K ~/.ssh/id_rsa`
+
+3. **Add Your SSH Key to Your GitHub Account**:
+   - Copy your SSH key to the clipboard: `pbcopy < ~/.ssh/id_rsa.pub`
+   - Go to GitHub, navigate to "Settings" > "SSH and GPG keys".
+   - Click "New SSH Key", paste your key into the field, and save.
+
+For more information, see [Adding a new SSH key to your GitHub account].(https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+
+## Setting Up a Private Fork of a Public GitHub Repository Using SSH
+
+1. **Clone the Public Repository via SSH**:  
+   `git clone git@github.com:AST-Course/AST5110.git`
 
 2. **Navigate to the Repository Directory**:  
    `cd AST5110`
@@ -13,26 +32,29 @@
 3. **Remove the Existing Origin Remote**:  
    `git remote remove origin`
 
-4. **Create a New Private Repository on GitHub**:  
+4. **Create a New Private Repository on GitHub (using GitHub CLI)**:  
    `gh repo create <yourusername>/<yourrepositoryname> --private`
 
-5. **Manually Add Your New Private Repository as the Origin Remote**:  
-   `git remote add origin https://github.com/<yourusername>/<yourrepositoryname>.git`
+5. **Manually Add Your New Private Repository as the Origin Remote (via SSH)**:  
+   `git remote add origin git@github.com:<yourusername>/<yourrepositoryname>.git`
 
 6. **Push the Local Repository to Your New Private Repository**:  
    `git push -u origin main`
 
 7. **Set Up the Upstream Remote (Optional)**:  
-   `git remote add upstream https://github.com/AST-Course/AST5110.git`
+   `git remote add upstream git@github.com:AST-Course/AST5110.git`
 
 8. **Update Your Private Fork (Optional)**:  
-   Fetch (`git fetch upstream`), merge (`git merge upstream/main main`), and push (`git push origin main`) updates regularly to keep the fork synchronized.
+   - Fetch updates: `git fetch upstream`
+   - Merge updates: `git merge upstream/main main`
+   - Push updates: `git push origin main`
 
-**Note**: Replace `<yourusername>` and `<yourrepositoryname>` with your actual GitHub username and the chosen name for your private repository.
+**Note**: Replace `<yourusername>` and `<yourrepositoryname>` with your actual GitHub username and the chosen name for your private repository. The SSH protocol provides a more secure connection than HTTPS and is preferred for frequent interactions with GitHub.
 
-## Setting up the wiki submodule
-The AST5110 wiki is added here as a git submodule. To clone the wiki, run:
+## Setting up the Wiki Submodule via SSH
+The wiki submodule is not downloaded by default when cloning the repository. To download the files for the wiki, run the following commands:
 ```
 git submodule init
-git submodule update
+git submodule update --remote
 ```
+For more information on submodules, see [Git Tools - Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
