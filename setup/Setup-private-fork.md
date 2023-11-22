@@ -6,16 +6,16 @@
 
 **Setting Up SSH Keys on GitHub**:
 1. **Generate a New SSH Key (if you don't already have one)**:
-   - Open Terminal and run: `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
+   - Open Terminal and run: `ssh-keygen -t ed25519 -C "your_email@example.com"`
    - Press `Enter` to accept the default file location and name.
    - Enter a secure passphrase when prompted.
 
 2. **Add Your SSH Key to the SSH Agent**:
    - Start the ssh-agent in the background: `eval "$(ssh-agent -s)"`
-   - Add your SSH private key to the ssh-agent: `ssh-add -K ~/.ssh/id_rsa`
+   - Add your Ed25519 SSH private key to the ssh-agent: `ssh-add -K ~/.ssh/id_ed25519`
 
 3. **Add Your SSH Key to Your GitHub Account**:
-   - Copy your SSH key to the clipboard: `pbcopy < ~/.ssh/id_rsa.pub`
+   - Copy your Ed25519 SSH key to the clipboard: `pbcopy < ~/.ssh/id_ed25519.pub`
    - Go to GitHub, navigate to "Settings" > "SSH and GPG keys".
    - Click "New SSH Key", paste your key into the field, and save.
 
