@@ -38,8 +38,8 @@ git remote add origin https://github.com/yourusername/AST5110-private.git
 
 6. Push your local repository to the new private repository:
 
-```bash git push -u origin main
-
+```bash 
+git push -u origin main
 ```
 
 7. (Optional) Set up the upstream remote to stay synchronized with the public repository:
