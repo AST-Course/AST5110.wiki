@@ -6,7 +6,7 @@ Welcome to AST5110. This guide will help you to engage with the course exercises
 
 **Create a Private Fork of the Course Repository:**
 
-Clone the [AST5110 Repository](https://github.com/AST-Course/AST5110/) and setup your private fork following the instructions given in [creating a private fork](https://github.com/AST-Course/AST5110/wiki/Setup-private-fork)
+Clone the [AST5110 Repository](https://github.com/AST-Course/AST5110/) by setting up your private fork following the instructions given in [creating a private fork](https://github.com/AST-Course/AST5110/wiki/Setup-private-fork)
 
 
 ## Step 2: Adding Collaborators
