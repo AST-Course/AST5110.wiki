@@ -19,7 +19,7 @@
    - Go to GitHub, navigate to "Settings" > "SSH and GPG keys".
    - Click "New SSH Key", paste your key into the field, and save.
 
-For more information, see [Adding a new SSH key to your GitHub account].(https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+For more information, see [Adding a new SSH key to your GitHub account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
 
 ## Setting Up a Private Fork of a Public GitHub Repository Using SSH
 
