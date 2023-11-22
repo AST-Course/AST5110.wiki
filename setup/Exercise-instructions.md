@@ -6,19 +6,19 @@ Welcome to AST5110. This guide will help you to engage with the course exercises
 
 **Create a Private Fork of the Course Repository:**
 
-Clone the [AST5110 Repository](https://github.com/AST-Course/AST5110/) by setting up your private fork following the instructions given in [creating a private fork](https://github.com/AST-Course/AST5110/wiki/Setup-private-fork)
+Clone the [AST5110 Repository](https://github.com/AST-Course/AST5110/) by setting up your private fork following the instructions given in [creating a private fork](https://github.com/AST-Course/AST5110/wiki/Setup-private-fork).
 
 
 ## Step 2: Adding Collaborators
 
-- **Grant Access to Instructors:**
+**Grant Access to Instructors:**
   1. Navigate to your private forked repository.
   2. Select "Settings" and then "Manage access."
   3. Click "Invite a collaborator" and enter your instructors' GitHub usernames.
 
 ## Step 3: Protecting the Main Branch
 
-- **Implement Branch Protection:**
+**Implement Branch Protection:**
   1. In "Settings," select "Branches."
   2. Add a new rule under "Branch protection rules."
   3. Enter `main` in "Branch name pattern."
@@ -28,7 +28,7 @@ Clone the [AST5110 Repository](https://github.com/AST-Course/AST5110/) by settin
 
 ## Step 4: Conducting Exercises
 
-- **Engage with Exercises in a Structured Manner:**
+**Engage with Exercises in a Structured Manner:**
   1. **Issue Creation for Each Exercise:**
      - Create a new issue for every exercise, providing its title and brief description.
   2. **Branch Creation Linked to Issues:**
@@ -40,7 +40,7 @@ Clone the [AST5110 Repository](https://github.com/AST-Course/AST5110/) by settin
 
 ## Step 5: Preparing for Submission
 
-- **Clean Up and Pull Request:**
+**Clean Up and Pull Request:**
   1. **Jupyter Notebook Output Clearance:**
      - Prior to committing, clear all output from the Jupyter Notebooks via "Kernel" > "Restart & Clear Output."
   2. **Pull Request Initiation:**
@@ -50,7 +50,7 @@ Clone the [AST5110 Repository](https://github.com/AST-Course/AST5110/) by settin
 
 ## Step 6: Finalizing Exercises
 
-- **Exercise Completion upon Review:**
+**Exercise Completion upon Review:**
   - Address any feedback provided by the instructors.
   - Merge your branch into `main` post-approval.
   - This marks the completion of the exercise.
