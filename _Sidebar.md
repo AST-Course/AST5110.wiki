@@ -15,7 +15,6 @@
 - [Numerical Schemes](Examples-of-hyperbolic-numerical-schemes)
   - [Hyper Diffusive](Hyper-diffusive)
   - [Riemann Solvers](Riemann-solvers)
-  - [Flux Limiter](Flux-limiter)
   - [Staggered Mesh](Staggered-mesh)
 - [Implicit Methods](Implicit-methods)  
   - [Newton-Raphson Method](Newton-Raphson-method)
