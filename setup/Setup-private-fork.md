@@ -59,6 +59,12 @@ if by any chance you don't have GitHub CLI, you can install it by:
    brew install gh
    ```
 
+Then run 
+   ```bash
+   gh auth login
+   ```
+and follow the prompt. 
+
 5. **Manually Add Your New Private Repository as the Origin Remote (via SSH)**:  
    ```bash
    git remote add origin git@github.com:<yourusername>/<yourrepositoryname>.git
