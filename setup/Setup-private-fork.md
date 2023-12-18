@@ -54,6 +54,11 @@ For more information, see [Adding a new SSH key to your GitHub account](https://
    gh repo create <yourusername>/<yourrepositoryname> --private
    ```
 
+if by any chance you don't have GitHub CLI, you can install it by: 
+   ```bash
+   brew install gh
+   ```
+
 5. **Manually Add Your New Private Repository as the Origin Remote (via SSH)**:  
    ```bash
    git remote add origin git@github.com:<yourusername>/<yourrepositoryname>.git
