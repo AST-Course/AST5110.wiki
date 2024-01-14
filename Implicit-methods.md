@@ -8,11 +8,11 @@ Equation (1) can be formulated as a conservative flux equation by setting the fl
 
 $$F = -D \frac{\partial u}{\partial x}$$
 
-but as we shall see, the appearance of the second derivative makes a significant difference in the behavior of this equation and in the numerical methods that are used to solve it. Let us first assume that we have $D > 0$. If not, the equation is physically unstable, and all small perturbations in $u$ will grow without bounds. It is never possible to stably model a problem for which the governing equations are unstable.
+but as we shall see, the appearance of the second derivative makes a significant difference in the behavior of this equation and in the numerical methods used to solve it. Let us first assume that we have $D > 0$. If not, the equation is physically unstable, and all small perturbations in $u$ will grow without bounds. It is never possible to stably model a problem for which the governing equations are unstable.
 
 Let us first discretize equation 1 using the FTCS scheme and, for simplicity, that $D$ is constant. We then get
 
-$$\frac{u^{n+1}_j - u^n_j}{\Delta t} = D \left[ \frac{u^n_{j+1}-2u^n_j-u^n_{j-1}}{\Delta x^2} \right]$$
+$$\frac{u^{n+1}_j - u^n_j}{\Delta t} = D [ \frac{u^n_{j+1}-2\,u^n_j-u^n_{j-1}}{\Delta x^2} ]$$
 
 If we carry out von Neumann stability analysis on this equation, we find
 
