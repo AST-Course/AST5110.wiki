@@ -18,7 +18,7 @@ The simplest way to calculate a numerical approximation for the derivative of th
 
 $$\frac{h_{i+1} − h_i}{x_{i+1} − x_i}  \tag{1}$$
 
-Let us call $(\Delta x)_i = x_{i+1}−x_i$ and $(\Delta h)_i = h_{i+1}−h_i.$ Through a Taylor expansion, it is easy to check that the derivative at $x_{i+1/2}$ equals the ratio (1) plus a rest term of order $(\Delta x)^2_i$. The rest tends to zero when the sampling becomes infinitely good:
+Let us call $(\Delta x_i) = x_{i+1}−x_i$ and $(\Delta h)_i = h_{i+1}−h_i.$ Through a Taylor expansion, it is easy to check that the derivative at $x_{i+1/2}$ equals the ratio (1) plus a rest term of order $(\Delta x)^2_i$. The rest tends to zero when the sampling becomes infinitely good:
 
 $$\frac{(\Delta h)_i}{(\Delta x)_i} = h'(x_{i+1/2}) + O[(\Delta x)^2_i] \xrightarrow[(\Delta x)_i \rightarrow 0] h'(x_{1+1/2}) \tag{2}$$
 
