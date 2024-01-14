@@ -24,7 +24,7 @@ $$Q  = \left\{ \begin{array}{rcl}
     0 \, \mathrm{for} \, \frac{\partial u}{\partial x} \ge 0
        \end{array}\right.$$
 
-Since $\nu$ had dimensions [$g/cm^3$][$cm^2/s$]. $g/cm^3$ , $l$ must have dimensions of length. Typically $l$ is chosen to be some small multiple of the grid spacing $\Delta x$.
+Since $\nu$ had dimensions [ $g/cm^3$ ][ $cm^2/s$ ]. $g/cm^3$ , $l$ must have dimensions of length. Typically $l$ is chosen to be some small multiple of the grid spacing $\Delta x$.
 
 The artificial viscosity, as given by this method, only occurs when the gas is compressed and is zero or very small in regions away from shocks. A large body of computational work has demonstrated that the von Neumann-Richtmyer method gives good results as long as the resulting shock thickness, say 3 to 4 $\Delta x$, is not too coarse to permit an accurate representation of other physical processes of interest (_e.g._ radiation transport).
 
