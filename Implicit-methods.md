@@ -12,8 +12,6 @@ but as we shall see, the appearance of the second derivative makes a significant
 
 Let us first discretize equation 1 using the FTCS scheme and, for simplicity, that $D$ is constant. We then get
 
-$$\frac{u^{n+1}_{j} - u^n_j}{\Delta t} = \frac{u^{n+1}_{j} - u^n_j}{\Delta t}$$
-
 $$\frac{u^{n+1}_j - u^n_j}{\Delta t} = D \left[ \frac{u^n_{j+1}-2\,u^n_j-u^n_{j-1}}{\Delta x^2} \right]$$
 
 If we carry out von Neumann stability analysis on this equation, we find
@@ -53,7 +51,7 @@ Now turn to the problem of solving for $u^{n+1}_j$; moving all the unknowns in e
 <!-- AP: Equation 17 mentioned in the previous line is unclear -->
 $$-\alpha u^{n+1}_{j-1} + (1 + 2 \alpha)u^{n+1}_j - \alpha u^{n+1}_j = u_j^n \, \, j = 1,.... J-1$$
 
-Supplemented with appropriate boundary conditions, this is a tridiagonal system that is readily inverted by standard methods. We can use the BTCS method to derive the equilibrium solution
+Supplemented with appropriate boundary conditions, this tridiagonal system is readily inverted by standard methods. We can use the BTCS method to derive the equilibrium solution
 
 $$\frac{\partial^2 u}{\partial x^2} = 0$$
 
@@ -63,17 +61,17 @@ Of course, solving the diffusion equation with a very long $\Delta t$ will not n
 
 $$\frac{u^{n+1}_j - u^n_j}{\Delta t} = \frac{D}{2} \left[ \frac{u^{n+1}_{j+1}-2u^{n+1}_j-u^{n+1}_{j-1} + u^n_{j+1} - 2u^n_j - u^n_{j-1}}{\Delta x^2} \right] \tag{3}$$
 
-Both left, and right-hand sides are centered at timestep $n+ 1/2$, so the method is second-order accurate in time. The amplification factor is
+Both left and right-hand sides are centered at timestep $n+ 1/2$, so the method is second-order accurate in time. The amplification factor is
 
 $$\xi(k) = \frac{1-2\alpha \sin^2\left(\frac{k\Delta x}{2}\right)}{1+2\alpha \sin^2\left(\frac{k\Delta x}{2}\right)}$$
 
 so this method called _Crank-Nicolson_ is also unconditionally stable for any $\Delta t$.
 
-It is also common to variably center the timestep; instead of exactly at $n + 1/2$, rather at $n + \theta$, where $0 \leq \theta \leq 1$, in which case the method goes under the name of the $\theta$-method.
+It is also common to variably center the timestep instead of exactly at $n + 1/2$, rather at $n + \theta$, where $0 \leq \theta \leq 1$, in which case the method goes under the name of the $\theta$-method.
 
 ## Content
 
 - [Newton-Raphson method](Newton-Raphson-method)
 - [Crank-Nicolson in Multidimensions](Crank-Nicolson-in-Multidimensions)
 - [Super time stepping](Super-time-stepping)
-- [Self similar solution for parabolic eq.](Self-similar-solution-for-parabolic-eq)
+- [Self-similar solution for parabolic eq.](Self-similar-solution-for-parabolic-eq)
