@@ -20,10 +20,10 @@ Note how the density and energy are centered, velocities, magnetic field and mom
 
 ## Staggered mesh in Bifrost
 
-As shown in the last subsection of [Discretization](Discretization), the derivative operations return the value half grid shifted. Sometimes, the variables are needed to be shifted half grid. Bifrost uses a 5th-order accurate interpolation method involving the same six neighboring points as the 6th-order spatial derivatives. The 5th-order interpolation operator is obtained through simple permutations of indices:
+As shown in the last subsection of [Discretization](Discretization), the derivative operations return the value half grid shifted. Sometimes, the variables need to be shifted half grid. Bifrost uses a 5th-order accurate interpolation method involving the same six neighboring points as the 6th-order spatial derivatives. The 5th-order interpolation operator is obtained through simple permutations of indices:
 
-$$T^{+}_x (f_{i,j,k}) = f_{i+1/2,j,k} = a(f_{i,j,k} + f_{i+1,j,k}) + b(f_{i-1,j,k} + f_{i+2,j,k})  + c(f_{i-2,j,k} + f_{i+3,j,k}) $$
+$$T_x (f_{i,j,k}) = f_{i+1/2,j,k} = a(f_{i,j,k} + f_{i+1,j,k}) + b(f_{i-1,j,k} + f_{i+2,j,k})  + c(f_{i-2,j,k} + f_{i+3,j,k}) $$
 
 where $a=1-3b+5c$,  $b=\frac{1}{24}-3c$, and $c=\frac{3}{640}$. Note if $c=0$ or $c=b=0$ produces a 3rd or 1st-order accurate interpolation.
 
-The choice of the 5th-order interpolation was based on tests that showed an enhanced noise level at a wavenumber close o the Nyquist wavenumber with lower-order operators.
+The choice of the 5th-order interpolation was based on tests that showed an enhanced noise level at a wavenumber close to the Nyquist wavenumber with lower-order operators.
