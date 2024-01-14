@@ -1,7 +1,7 @@
 # Hyper diffusive
 
 In any flow, layers move at different velocities, and a fluid's viscosity arises from the shear stress between the layers that ultimately oppose any applied force. These shear stresses are communicated via collisions between the particles comprising the fluid, and the typical scale of viscosity is, therefore, of order the mean free collisional length $\lambda$.
-This scale is usually much smaller than the scales that can be represented on a numerical grid,  $\lambda$ $<< \Delta x$ if one desires to model an astrophysical phenomenon of macroscopic size, and an understanding of this limitation is therefore vital to understanding the limitations of numerical modeling.
+This scale is usually much smaller than the scales that can be represented on a numerical grid, $\lambda$ $<< \Delta x$ if one desires to model an astrophysical phenomenon of macroscopic size, and an understanding of this limitation is therefore vital to understanding the limitations of numerical modeling.
 
 ## 1. von Neumann-Richtmyer artificial viscosity
 
@@ -24,11 +24,11 @@ $$Q  = \left\{ \begin{array}{rcl}
     0 \, \mathrm{for} \, \frac{\partial u}{\partial x} \ge 0
        \end{array}\right.$$
 
-Since $\nu$ had dimensions [ $g/cm^3$ ][ $cm^2/s$ ]. $g/cm^3$ , $l$ must have dimensions of length. Typically $l$ is chosen to be some small multiple of the grid spacing $\Delta x$.
+Since $\nu$ had dimensions [ $g/cm^3$ ][ $cm^2/s$ ], $l$ must have dimensions of length. Typically, $l$ is chosen to be some small multiple of the grid spacing $\Delta x$.
 
 The artificial viscosity, as given by this method, only occurs when the gas is compressed and is zero or very small in regions away from shocks. A large body of computational work has demonstrated that the von Neumann-Richtmyer method gives good results as long as the resulting shock thickness, say 3 to 4 $\Delta x$, is not too coarse to permit an accurate representation of other physical processes of interest (_e.g._ radiation transport).
 
-Note that the Navier Stokes PDEs are conservative, which needs to be addressed in the numerical scheme, including the artificial diffusion. A constant and large enough diffusion coefficient can keep the conservation but a very high cost of purely resolving the shocks. The numerical scheme above is such that undesirable numerical behavior is prevented only where it is needed.
+Note that the Navier Stokes PDEs are conservative, which needs to be addressed in the numerical scheme, including the artificial diffusion. A constant and large enough diffusion coefficient can keep the conservation but a very high cost of purely resolving the shocks. The numerical scheme above is such that undesirable numerical behavior is prevented only where needed.
 
 ## 2. Bifrost Artificial diffusion
 
@@ -46,7 +46,7 @@ and $\nabla^1_x$ is the first-order gradient in the $x$ direction. Note the hype
 
 ### 2.1 Sound waves
 
-One type of artifact that we want to eliminate comes from wave speed (phase speed) error which may come from small variations coming from the discretization, which could lead to small-amplitude wave changes. In Bifrost, first of all, the staggered mesh warrants an accuracy at half-grid integer points. However, the truncation error can lead to growth for wavenumbers close to the Nyquist wavenumber. This First term on the right-hand introduces a 4th-order diffusion term that will dampen the wave perturbation. Note that the diffusion coefficient is dimensional.
+One type of artifact we want to eliminate comes from wave speed (phase speed) error, which may come from small variations from the discretization and could lead to small-amplitude wave changes. In Bifrost, first of all, the staggered mesh warrants an accuracy at half-grid integer points. However, the truncation error can lead to growth for wavenumbers close to the Nyquist wavenumber. This First term on the right-hand introduces a 4th-order diffusion term that will dampen the wave perturbation. Note that the diffusion coefficient is dimensional.
 
 As shown by [Nordlund & Gaslgard 1995](missing doc), the hyper-diffusion will effectively damp shorter waves than $2 \pi \Delta x$.
 
