@@ -20,7 +20,7 @@ $$\frac{h_{i+1} − h_i}{x_{i+1} − x_i}  \tag{1}$$
 
 Let us call $(\Delta x)_i = x_{i+1}−x_i$ and $(\Delta h)_i = h_{i+1}−h_i.$ Through a Taylor expansion, it is easy to check that the derivative at $x_{i+1/2}$ equals the ratio (1) plus a rest term of order $(\Delta x)^2_i$. The rest tends to zero when the sampling becomes infinitely good:
 
-$$\frac{(\Delta h)_i}{(\Delta x)_i} = h'(x_{i+1/2}) + O[(\Delta x)^2_i] \xrightarrow[(\Delta x)_i \rightarrow 0]{} h'(x_{1+1/2}) \tag{2}$$
+$$\frac{(\Delta h)_i}{(\Delta x)_i} = h'(x_{i+1/2}) + O[(\Delta x)^2_i] \xrightarrow[(\Delta x)_i \rightarrow 0] h'(x_{1+1/2}) \tag{2}$$
 
 Because of the quadratic dependence on x, we shall say that the ratio (1) is a _second-order_ approximation to the derivative of h at the intermediate points $x_{i+1/2}$. Programming the finite difference ratio (1) is very simple in computer languages like C, Fortran, IDL, Matlab, Python, or Matlab.
 
