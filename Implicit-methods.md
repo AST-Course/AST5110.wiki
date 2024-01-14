@@ -12,7 +12,7 @@ but as we shall see, the appearance of the second derivative makes a significant
 
 Let us first discretize equation 1 using the FTCS scheme and, for simplicity, that $D$ is constant. We then get
 
-$$(u^{n+1}_{j} - u^n_j)/\Delta t = D \left[ \frac{u_{j+1}-2\,u_j-u_{j-1}}{\Delta x^2} \right]$$
+$$(u^{n+1}_{j} - u^n_j)/\Delta t = D [ (u_{j+1}-2\,u_j-u_{j-1})/(\Delta x^2) ]$$
 
 $$\frac{u^{n+1}_j - u^n_j}{\Delta t} = D \left[ \frac{u^n_{j+1}-2\,u^n_j-u^n_{j-1}}{\Delta x^2} \right]$$
 
@@ -28,7 +28,7 @@ Assuming that the typical scale we are studying is given by $\lambda$ then the d
 
 $$\frac{\lambda^2}{D}\sim \tau$$
 
-but since we have that $\lambda > \Delta x$, it follows that we will have to run of order $\lambda^2 / (\Delta x)^2$ timesteps before we see the evolution on the scales we are interested in. Note we _should_ be studying phenomena that are (much) larger than the grid scale ($\Delta x$ ). I.e. running this problem explicitly is prohibited by the large number of timesteps needed to solve the problem.
+but since we have that $\lambda > \Delta x$, it follows that we will have to run of order $\lambda^2 / (\Delta x)^2$ timesteps before we see the evolution on the scales we are interested in. Note we _should_ be studying phenomena that are (much) larger than the grid scale ($\Delta x$ ). I.e., running this problem explicitly is prohibited by the large number of timesteps needed to solve the problem.
 
 So, let us reformulate the problem using a Backward time, centered space (BCTS) method. The difference
 equation then becomes
@@ -50,7 +50,7 @@ $$|\xi(k)|<1 \, \forall k$$
 and that, therefore, this algorithm is unconditionally stable, no matter the wavenumber $k$ or the length of the timestep  $\Delta t$.
 
 Now turn to the problem of solving for $u^{n+1}_j$; moving all the unknowns in equation 17 to the left-hand side gives
-<!-- AP: Equation 17 mentioned in previous line is unclear -->
+<!-- AP: Equation 17 mentioned in the previous line is unclear -->
 $$-\alpha u^{n+1}_{j-1} + (1 + 2 \alpha)u^{n+1}_j - \alpha u^{n+1}_j = u_j^n \, \, j = 1,.... J-1$$
 
 Supplemented with appropriate boundary conditions, this is a tridiagonal system that is readily inverted by standard methods. We can use the BTCS method to derive the equilibrium solution
