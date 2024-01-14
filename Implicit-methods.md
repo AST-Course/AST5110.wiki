@@ -12,7 +12,7 @@ but as we shall see, the appearance of the second derivative makes a significant
 
 Let us first discretize equation 1 using the FTCS scheme and, for simplicity, that $D$ is constant. We then get
 
-$$(u^{n+1}_{j} - u^n_j)/\Delta t = D [ (u_{j+1}-2\,u_j-u_{j-1})/(\Delta x^2) ]$$
+$$u^{n+1}_{j} - u^n_j$$
 
 $$\frac{u^{n+1}_j - u^n_j}{\Delta t} = D \left[ \frac{u^n_{j+1}-2\,u^n_j-u^n_{j-1}}{\Delta x^2} \right]$$
 
