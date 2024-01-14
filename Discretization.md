@@ -18,9 +18,9 @@ The simplest way to calculate a numerical approximation for the derivative of th
 
 $$\frac{h_{i+1} − h_i}{x_{i+1} − x_i}  \tag{1}$$
 
-Let us call $(\Delta x_i) = x_{i+1}−x_i$ and $(\Delta h_i) = h_{i+1}−h_i.$ Through a Taylor expansion, it is easy to check that the derivative at $x_{i+1/2}$ equals the ratio (1) plus a rest term of order $(\Delta x)^2_i$. The rest tends to zero when the sampling becomes infinitely good:
+Let us call $(\Delta x_i) = x_{i+1}−x_i$ and $(\Delta h_i) = h_{i+1}−h_i.$ Through a Taylor expansion, it is easy to check that the derivative at $x_{i+1/2}$ equals the ratio (1) plus a rest term of order $(\Delta x_i)^2$. The rest tends to zero when the sampling becomes infinitely good:
 
-$$\frac{\Delta h_i}{\Delta x_i} = h'(x_{i+1/2}) + O[(\Delta x_i)^2] \xrightarrow[(\Delta x_i) \rightarrow 0] h'(x_{1+1/2}) \tag{2}$$
+$$\frac{\Delta h_i}{\Delta x_i} = h'(x_{i+1/2}) + O[(\Delta x_i)^2] \xrightarrow[(\Delta x_i) \rightarrow 0]{} h'(x_{1+1/2}) \tag{2}$$
 
 Because of the quadratic dependence on x, we shall say that the ratio (1) is a _second-order_ approximation to the derivative of h at the intermediate points $x_{i+1/2}$. Programming the finite difference ratio (1) is very simple in computer languages like C, Fortran, IDL, Matlab, Python, or Matlab.
 
