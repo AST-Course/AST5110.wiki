@@ -58,6 +58,7 @@ if by any chance you don't have GitHub CLI, you can install it by:
    ```bash
    brew install gh
    ```
+See more instructions on https://cli.github.com/.
 
 Then run 
    ```bash
