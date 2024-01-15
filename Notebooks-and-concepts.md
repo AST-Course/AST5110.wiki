@@ -7,7 +7,7 @@ The following table lists the notebooks and concepts covered in the course. The 
 | Jupyter Notebook | Related Wiki Topics | nm_lib.py Functions|
 |---|---|---|
 | ex_1.ipynb | Discretization | deriv_dnw, order_conv |
-| ex_1_ext.ipynb | numerical order | None |
+| ex_1_ext.ipynb | Numerical order | None |
 | ex_2a_analytical.ipynb | Characteristics | None |
 | ex_2b.ipynb | Discretization | None |
 | ex_3.ipynb | Staggered mesh, Stability | step_adv_burgers, cfl_adv_burger, evolv_adv_burgers, deriv_upw, deriv_cent |
