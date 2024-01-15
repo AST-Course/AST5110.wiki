@@ -14,4 +14,4 @@ $$R^2(t) \rightarrow \frac{3}{2} \left[4 \pi \eta t \left(\frac{\phi}{\pi}\right
 
 Here $\phi$ is the flux of $u$. From these expressions it is clear that $u \propto t^{-1/3}$ and $R \propto t^{1/6}$. The problem has the additional feature that any single-lobed initial condition with total flux $\phi$ is expected to then, asymptotically in time, to the shape given in Eq. 2 and 3 (Zel'dovich & Raizer 1967). This is a robust multidimensional test to check whether the code's STS or implicit methods were properly implemented.
 
-In 1D, the coefficients are different. The 1D case can be used to test the implementation in [ex_5a](https://github.com/AST-Course/AST5110/blob/main/ex_5a.ipynb). In that case, the peak of the function follows $t^{-1/2}$ and $R \propto t^{1/2}$
+In 1D, the coefficients are different. The 1D case can be used to test the implementation in [ex_5](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_5.ipynb). In that case, the peak of the function follows $t^{-1/2}$ and $R \propto t^{1/2}$
