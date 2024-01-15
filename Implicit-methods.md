@@ -12,7 +12,9 @@ but as we shall see, the appearance of the second derivative makes a significant
 
 Let us first discretize equation 1 using the FTCS scheme and, for simplicity, that $D$ is constant. We then get
 
-$$\frac{u^{n+1}_j - u^n_j}{\Delta t} = D \left[ \frac{u^n_{j+1}-2\,u^n_j-u^n_{j-1}}{\Delta x^2} \right]$$
+```math
+\frac{u^{n+1}_j - u^n_j}{\Delta t} = D \left[ \frac{u^n_{j+1}-2u^n_j-u^n_{j-1}}{\Delta x^2} \right]
+```
 
 If we carry out von Neumann stability analysis on this equation, we find
 
@@ -30,8 +32,9 @@ but since we have that $\lambda > \Delta x$, it follows that we will have to run
 
 So, let us reformulate the problem using a Backward time, centered space (BCTS) method. The difference
 equation then becomes
-
-$$\frac{u^{n+1}_j - u^n_j}{\Delta t} = D \left[ \frac{u^{n+1}_{j+1}-2u^{n+1}_j-u^{n+1}_{j-1}}{\Delta x^2} \right]\, \tag{2}$$
+```math
+\frac{u^{n+1}_j - u^n_j}{\Delta t} = D \left[ \frac{u^{n+1}_{j+1}-2u^{n+1}_j-u^{n+1}_{j-1}}{\Delta x^2} \right]\, \tag{2}
+```
 
 Ignoring for a moment the question of how to solve this equation, define
 
@@ -58,9 +61,9 @@ $$\frac{\partial^2 u}{\partial x^2} = 0$$
 of this equation via relaxation with a very long  t since the system is unconditionally stable. This is a characteristic feature of implicit methods.
 
 Of course, solving the diffusion equation with a very long $\Delta t$ will not necessarily give a very _accurate_ time-dependent solution. If we want additional accuracy, we can combine the stability of an implicit method with a method that is second order in space and time by forming the average of the BTCS and FTCS schemes:
-
-$$\frac{u^{n+1}_j - u^n_j}{\Delta t} = \frac{D}{2} \left[ \frac{u^{n+1}_{j+1}-2u^{n+1}_j-u^{n+1}_{j-1} + u^n_{j+1} - 2u^n_j - u^n_{j-1}}{\Delta x^2} \right] \tag{3}$$
-
+```math
+\frac{u^{n+1}_j - u^n_j}{\Delta t} = \frac{D}{2} \left[ \frac{u^{n+1}_{j+1}-2u^{n+1}_j-u^{n+1}_{j-1} + u^n_{j+1} - 2u^n_j - u^n_{j-1}}{\Delta x^2} \right] \tag{3}
+```
 Both left and right-hand sides are centered at timestep $n+ 1/2$, so the method is second-order accurate in time. The amplification factor is
 
 $$\xi(k) = \frac{1-2\alpha \sin^2\left(\frac{k\Delta x}{2}\right)}{1+2\alpha \sin^2\left(\frac{k\Delta x}{2}\right)}$$
