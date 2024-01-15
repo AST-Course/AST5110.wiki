@@ -49,7 +49,7 @@ $$f'(x_{i}) = \frac{f(x_{i-2})-8f(x_{i-1})+8f(x_{i+1})-f(x_{i+2})}{12 \Delta x} 
 
 Proceed to exercise, [ex_1](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_1.ipynb).
 
-**To determine the order of any function numerically, we refer to the exercise [ex_1b_ext](https://github.com/AST-Course/AST5110/blob/main/ex_1b_ext.ipynb).**
+**To determine the order of any function numerically, we refer to the exercise [ex_1b_ext](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_1_ext.ipynb).**
 
 ## 5. 6th order derivative (Bifrost)
 
