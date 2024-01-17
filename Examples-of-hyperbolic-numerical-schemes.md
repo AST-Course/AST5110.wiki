@@ -5,8 +5,8 @@ The following are some well-known examples of finite-difference __explicit__ sch
 | Name           | Difference equations| order (T/S) | Stability | Other Prop |
 | ---            | ---                 | ---         | ---       |  ---       |
 | explicit Euler (FTCS) | $u^{n+1}\_j = u^{n}\_j - \frac{\Delta t}{2 \Delta x}\lambda(u^{n}\_{j+1}-u^{n}\_{j-1})$ | (1st/2nd)  | No | |
-| Upwind (FTFS) | $u^{n+1}\_j = u^{n}\_j - \frac{\Delta t}{\Delta x}\lambda(u^{n}\_{j+1}-u^{n}\_{j})$ |  (1st/1st)  | only for upwind prop | |
-| Downwind (FTBS) | $u^{n+1}\_j = u^{n}\_j - \frac{\Delta t}{\Delta x}\lambda(u^{n}\_{j}-u^{n}\_{j-1})$ |  (1st/1st)  |  only for downwind prop | |
+| FTFS | $u^{n+1}\_j = u^{n}\_j - \frac{\Delta t}{\Delta x}\lambda(u^{n}\_{j+1}-u^{n}\_{j})$ |  (1st/1st)  | only for upwind, $\lambda > 0$  | |
+| FTBS | $u^{n+1}\_j = u^{n}\_j - \frac{\Delta t}{\Delta x}\lambda(u^{n}\_{j}-u^{n}\_{j-1})$ |  (1st/1st)  |  only for upwind, $\lambda < 0$  | |
 | Lax-Friedrichs | $u^{n+1}\_j = \frac{1}{2}(u^{n}\_{j-1}+u^{n}\_{j+1}) - \frac{\Delta t}{2\Delta x}\lambda(u^{n}\_{j+1}-u^{n}\_{j-1})$ |  (1st/2nd)  | Yes | extremely diffusive |
 | Lax-Wendroff | $u^{n+1}\_j = u^{n} - \frac{\Delta t}{2\Delta x}\lambda(u^{n}\_{j+1}-u^{n}\_{j-1}) + \frac{(\Delta t)^2}{2(\Delta x)^2} \lambda^2 (u^{n}\_{j+1}-2 u^{n}\_{j}+u^{n}\_{j-1})$ | (1st/2nd)  |   yes | diffusive at $k\Delta x$ |
 | Beam-Warming | $u^{n+1}\_j = u^{n} - \frac{\Delta t}{2\Delta x}\lambda(3 u^{n}\_{j}-4u^{n}\_{j-1}+u^n_{j-2}) + \frac{(\Delta t)^2}{2(\Delta x)^2} \lambda^2 (u^{n}\_{j}-2 u^{n}_{j-1}+u^{n}\_{j-2})$ | (1st/2nd)  | yes | conservative, and upwind |
