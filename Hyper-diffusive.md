@@ -17,7 +17,7 @@ and
 
 $$\left(\frac{De}{Dt}\right) + (p+Q)\left[ \frac{D(1/\rho)}{Dt}\right] = q$$
 
-where $q$ is the energy input per unit mass from "external" sources (_e.g._ from radiation, conduction, or joule heating) and $Q$ is the equivalent viscous pressure given by
+where $q$ is the energy input per unit mass from "external" sources (_e.g._, from radiation, conduction, or joule heating) and $Q$ is the equivalent viscous pressure given by
 
 $$Q = - \frac{4}{3}\nu'\left(\frac{\partial^2 u}{\partial x^2}\right)$$
 
