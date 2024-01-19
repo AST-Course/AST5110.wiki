@@ -48,7 +48,7 @@ $$\frac{dt\, c}{dx^2} \leq 1 \tag{8}$$
 
 ---
 
-Important: to solve the full eq. (2), it is required to perform the von Neumann instability of the entire expression unless each term is solved using an [operation splitting](Operator splitting).
+Important: to solve the full eq. (2), it is required to perform the von Neumann instability of the entire expression unless each term is solved using an [operation splitting](https://github.com/AST-Course/AST5110/wiki/Operator-splitting).
 
 ---
 
