@@ -10,7 +10,7 @@ where $k$ is a real spatial wavenumber (which can have any value) and $\xi = \xi
 
 Exercise [Ex 4](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_4.ipynb) is meant to deduce the Courant-Friedrichs-Lewy (CFL) condition stability for the FTCS method.
 
-In the previous section, we classified the PDEs in different ways accordingly, if it is a numerical or mathematical approach. Here, we will subclassify the Cauchy problems of PDEs according to their result from applying von Neumann's stability analysis.
+In section [PDE classification](https://github.com/AST-Course/AST5110/wiki/Introduction-to-PDEs-and-classifications), we classified the PDEs in different ways accordingly, if it is a numerical or mathematical approach. Here, we will subclassify the Cauchy problems of PDEs according to their result from applying von Neumann's stability analysis.
 
 Let's consider the following three terms on the right-hand side of this expression:
 
