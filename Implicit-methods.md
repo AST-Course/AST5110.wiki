@@ -30,7 +30,7 @@ $$\frac{\lambda^2}{D}\sim \tau$$
 
 but since we have that $\lambda > \Delta x$, it follows that we will have to run of order $\lambda^2 / (\Delta x)^2$ timesteps before we see the evolution on the scales we are interested in. Note we _should_ be studying phenomena that are (much) larger than the grid scale ($\Delta x$ ). I.e., running this problem explicitly is prohibited by the large number of timesteps needed to solve the problem.
 
-So, let us reformulate the problem using a Backward time, centered space (BCTS) method. The difference
+So, let us reformulate the problem using a Backward time, centered space (BTCS) method. The difference
 equation then becomes
 ```math
 \frac{u^{n+1}_j - u^n_j}{\Delta t} = D \left[ \frac{u^{n+1}_{j+1}-2u^{n+1}_j-u^{n+1}_{j-1}}{\Delta x^2} \right]\, \tag{2}
