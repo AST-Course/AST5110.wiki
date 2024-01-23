@@ -1,6 +1,6 @@
 # 3 Other methods that can relax the stiffness (Super-time stepping or wave methods)
 
-Super time stepping (STS; [Alexiades et al. 1996](https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0887(199601)12:1%3C31::AID-CNM950%3E3.0.CO;2-5)) is a technique that can be used to accelerate explicit [parabolic calculations](Introduction to PDEs and clarifications.). It is based on the stability properties of the Chebyshev polynomials, which allow us to relax the CFL condition and take a larger timestep,  $\Delta t_{STS}$. The method uses two input parameters, n, a positive integer, and $\nu \in (0, 1)$, which is a damping factor. The timestep allowed by the STS method is then given by
+Super time stepping (STS; [Alexiades et al. 1996](https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0887(199601)12:1%3C31::AID-CNM950%3E3.0.CO;2-5)) is a technique that can be used to accelerate explicit [parabolic calculations](Introduction to PDEs and clasifications.). It is based on the stability properties of the Chebyshev polynomials, which allow us to relax the CFL condition and take a larger timestep,  $\Delta t_{STS}$. The method uses two input parameters, n, a positive integer, and $\nu \in (0, 1)$, which is a damping factor. The timestep allowed by the STS method is then given by
 
 $$\Delta t_{STS} = \frac{n}{2\sqrt{\nu}}\left[\frac{(1+\sqrt{\nu})^{2n}-(1-\sqrt{\nu})^{2n}}{(1+\sqrt{\nu})^{2n}+(1-\sqrt{\nu})^{2n}}\right] \Delta t_{CFL}$$
 
