@@ -2,7 +2,7 @@
 
 Let us consider the two-dimensional diffusion equation,
 
-$$\frac{\partial u}{\partial t} = D \left(\frac{\partial^2 u }{\partial x^2}+ \frac{\partial^2 u}{\partial x^2} \right)  \tag{2.1}$$
+$$\frac{\partial u}{\partial t} = D \left(\frac{\partial^2 u }{\partial x^2}+ \frac{\partial^2 u}{\partial y^2} \right)  \tag{2.1}$$
 
 An explicit method can be generalized from the one-dimensional case in an obvious way. However, we have seen that diffusive problems are usually best treated implicitly. Suppose we implement the Crank-Nicolson scheme in two dimensions. This would give us
 
