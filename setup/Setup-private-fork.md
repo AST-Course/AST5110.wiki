@@ -1,10 +1,12 @@
 # Setting Up a Private Fork of a Public GitHub Repository Using SSH
 
-**Objective**: Create a private fork of the public GitHub repository `AST5110` and maintain synchronization with the original repository using SSH.
+**Objective**: Create a private fork of the public GitHub repository `AST5110` and maintain synchronization with the original repository using [SSH](https://en.wikipedia.org/wiki/Secure_Shell).
 
 ## Prerequisites: Set up SSH keys for GitHub.
 
 1. **Generate a New SSH Key (if you don't already have one)**:
+
+   Note: SSH key is usually in ~/.ssh/ directory on Unix-based systems.
    - Open Terminal and run: 
      ```bash
      ssh-keygen -t ed25519 -C "your_email@example.com"
@@ -21,7 +23,8 @@
      ```bash
      ssh-add -K ~/.ssh/id_ed25519
      ```
-
+   Note: an alternative, e.g., RSA, is possible to replace the Ed25519 key. For more details, see [Generating a new SSH key and adding it to the ssh-agent](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
+   
 3. **Add Your SSH Key to Your GitHub Account**:
    - Copy your Ed25519 SSH key to the clipboard: 
      ```bash
@@ -32,7 +35,10 @@
 
 For more information, see [Adding a new SSH key to your GitHub account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
 
-## Setting Up a Private Fork of a Public GitHub Repository Using SSH
+## Setting Up a Private Fork of the public GitHub repositories Using SSH
+
+There are two repositories under [AST-Course](https://github.com/AST-Course), i.e., [AST5110](https://github.com/AST-Course/AST5110) and [nm_lib](https://github.com/AST-Course/nm_lib). `AST5110` includes the course materials and exercises, and `nm_lib` is the lib that would be used during exercises. Note that for PhD students, all the optional exercises are to be done.
+Below an example is given for setting up private forks of these two repositories. 
 
 1. **Clone the Public Repository via SSH**:  
    ```bash
@@ -54,17 +60,23 @@ For more information, see [Adding a new SSH key to your GitHub account](https://
    gh repo create <yourusername>/<yourrepositoryname> --private
    ```
 
-if by any chance you don't have GitHub CLI, you can install it by: 
+
+ Note: Without GitHub CLI you can still create a private repository, but may need a few more steps. However, you may not have GitHub CLI. To install it, you can use command 
    ```bash
    brew install gh
    ```
-See more instructions on https://cli.github.com/.
+See more instructions from [here](https://cli.github.com/).
 
-Then run 
-   ```bash
-   gh auth login
+Yet again, you may not have `Homebrew` to use the command, and thus you can use the command below to install `Homebrew`:
+   ```bash  
+   /bin/bash -c "\$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
    ```
-and follow the prompt. 
+
+Note that you may need to add the path of `Homebrew` to your `$PATH`. Then you can run 
+   ```bash  
+   gh auth login
+   ```  
+and follow the prompt, installing GitHub CLI.
 
 5. **Manually Add Your New Private Repository as the Origin Remote (via SSH)**:  
    ```bash
@@ -75,6 +87,7 @@ and follow the prompt.
    ```bash
    git push -u origin main
    ```
+   Note: the branch name can be different (other than \texttt{main}).
 
 7. **Set Up the Upstream Remote (Optional)**:  
    ```bash
@@ -95,6 +108,8 @@ and follow the prompt.
      git push origin main
      ```
 **Note**: Replace `<yourusername>` and `<yourrepositoryname>` with your actual GitHub username and the chosen name for your private repository. The SSH protocol provides a more secure connection than HTTPS and is preferred for frequent interactions with GitHub.
+
+After having set `AST5110` up, `nm_lib` can be set up in a similar way. However, to use `nm_lib`, further instruction is needed and given in [here](https://github.com/AST-Course/AST5110/wiki/Setup-python-environment).
 
 ## Setting up the Wiki Submodule via SSH
 The wiki submodule is not downloaded by default when cloning the repository. To download the files for the wiki, run the following commands:

@@ -28,7 +28,7 @@ Assuming that the typical scale we are studying is given by $\lambda$ then the d
 
 $$\frac{\lambda^2}{D}\sim \tau$$
 
-but since we have that $\lambda > \Delta x$, it follows that we will have to run of order $\lambda^2 / (\Delta x)^2$ timesteps before we see the evolution on the scales we are interested in. Note we _should_ be studying phenomena that are (much) larger than the grid scale ($\Delta x$ ). I.e., running this problem explicitly is prohibited by the large number of timesteps needed to solve the problem.
+but since we have that $\lambda > \Delta x$, it follows that we will have to run of order $\lambda^2 / (\Delta x)^2$ timesteps before we see the evolution on the scales we are interested in. Note we _should_ be studying phenomena that are (much) larger than the grid scale ($\Delta x$ ), i.e., running this problem explicitly is prohibited by the large number of timesteps needed to solve the problem.
 
 So, let us reformulate the problem using a Backward time, centered space (BTCS) method. The difference
 equation then becomes
@@ -50,7 +50,7 @@ $$|\xi(k)|<1 \, \forall k$$
 
 and that, therefore, this algorithm is unconditionally stable, no matter the wavenumber $k$ or the length of the timestep  $\Delta t$.
 
-Now turn to the problem of solving for $u^{n+1}_j$; moving all the unknowns in equation 17 to the left-hand side gives
+Now turn to the problem of solving for $u^{n+1}_j$; moving all the unknowns in Eq.(2) to the left-hand side gives
 <!-- AP: Equation 17 mentioned in the previous line is unclear -->
 $$-\alpha u^{n+1}_{j-1} + (1 + 2 \alpha)u^{n+1}_j - \alpha u^{n+1}_j = u_j^n \, \, j = 1,.... J-1$$
 
@@ -58,7 +58,7 @@ Supplemented with appropriate boundary conditions, this tridiagonal system is re
 
 $$\frac{\partial^2 u}{\partial x^2} = 0$$
 
-of this equation via relaxation with a very long  t since the system is unconditionally stable. This is a characteristic feature of implicit methods.
+of this equation via relaxation with a very long t since the system is unconditionally stable. This is a characteristic feature of implicit methods.
 
 Of course, solving the diffusion equation with a very long $\Delta t$ will not necessarily give a very _accurate_ time-dependent solution. If we want additional accuracy, we can combine the stability of an implicit method with a method that is second order in space and time by forming the average of the BTCS and FTCS schemes:
 ```math

@@ -7,7 +7,7 @@ These errors come from the fact that: 1) space and time are discretized, 2) the 
 | Type of error   | Description |
 | ---            | ---                 |
 | Floating point | Any number (real, imaginary, complex, or integer) is limited to the number of bits used to define them |
-| Roundoff error | Arithmetic among numbers in floating-point representations is not exact and is characteristic of computer hardware. For instance, if two operands differ largely in magnitude, the smaller operand is effectively replaced by zero. |
+| Roundoff error | Arithmetic among numbers in floating-point representations is not exact and is characteristic of computer hardware. Particularly in addition or subtraction, if two operands differ largely in magnitude, the smaller operand may not affect the result due to rounding limitations. |
 | Truncation error | It is characterized by the program or algorithm which, typically, computes discrete approximations of some desired continuous quantity, e.g., discretization of the numerical domain  |
 | Stability | The methods can be unstable. In this case, the roundoff error is magnified exponentially. These are also known as amplitude errors. |
 | Conservation | Other varieties of error are phase errors, which shift our concern to accuracy rather than stability.   |

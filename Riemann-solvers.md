@@ -51,7 +51,11 @@ $S = u_{R} = u_L = u_{RL}$
 
 And there is no simple way to choose between the three speeds. So we usually define $r_{RL}$ as the largest characteristic value of  $|A_{RL}|$. 
 
+You may test your own Riemann solver in [ex_4b](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_4b.ipynb), and also compare the Riemann solver with the conservative finite-difference discretization in [Conservative](https://github.com/AST-Course/AST5110/wiki/Conservative). 
 
+### Optional exercise
+
+In [ex_4c](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_4b.ipynb), you may try to derive the conservative formulation of the MHD equations in [ex_2c_MHD](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_2c_MHD.ipynb) from their "original" formulation.
 
 
 

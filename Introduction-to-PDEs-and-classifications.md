@@ -4,11 +4,22 @@ Partial Differential Equations (PDEs) are part of many continuous physical syste
 
 ## 1. Mathematical Classification
 
-These can be classified as complete PDEs EQs or by the different terms in the PDEs.
+### 1.1 The general rule of Classification of PDEs
 
-### 1.1 Mathematical Classification of PDEs
+These can be classified as complete PDEs EQs or by the different terms in the PDEs. A scalar linear PDE can be written in the following general form
+$$ a\frac{\partial^2 u}{\partial x^2} + b\frac{\partial^2 u}{\partial x\partial y} + c\frac{\partial^2 u}{\partial y^2}=0 \tag{1}$$
+which is a second-order PDE, and where $a$, $b$, and $c$ are all constants (to be linear). Note that here $x$ and $y$ can be any variables, including time. To determine what type the PDE is, we calculate the discriminant $b^2-4ac$ of this equation  
 
-The PDEs can be classified into three big categories, _hyperbolic, parabolic_, and _elliptic_. These three categories differ in their _characteristics_, i.e., propagation curves.
+1. If $b^2-4ac>0$, the PDE is a hyperbolic PDE;
+
+2. if $b^2-4ac=0$, the PDE is a parabolic PDE;
+
+3. if $b^2-4ac<0$, the PDE is an elliptic PDE.
+
+Based on knowldege of linear algebra, we know that the value of the discriminant also tells if a matrix has real eigen-values. In fact, $b^2-4ac>0$ means that the hyperbolic PDE has two families of characteristic curves, and $b^2-4ac>0$ means that the parabolic PDE has family of characteristic curves. On the other hans, an elliptic PDE has no characteristics.
+
+
+### 1.2 Examples
 
 #### 1.1.1 Hyperbolic eq. (wave eq.)
 
@@ -16,7 +27,7 @@ The following is the typical example of a 1D hyperbolic eq., i.e., wave eq.
 
 $$\frac{\partial^2 u}{\partial t^2} = v^2 \frac{\partial^2 u}{\partial x^2} \tag{1}$$
 
-Where $v = const$ is the velocity of wave propagation  
+Where $v = const$ is the velocity of wave propagation.  
 
 #### 1.1.2 Parabolic eq. (diffusion eq.)
 
@@ -34,19 +45,19 @@ $$\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = \rho(x
 
 Where $\rho$ is the source term, if the source term equals zero, the equation is _Laplace's equation_.
 
-### 1.2 Mathematical Classification of the various terms in the PDEs
+### 1.3 Mathematical Classification of the various terms in the PDEs
 
-One can also separate individual terms in the PDEs. These terms can be treated with different numerical techniques since they typically have very different properties and stiffness.
+One can also separate individual terms in the PDEs. These terms can be treated with different numerical techniques since they typically have very different properties and stiffness. See [Operator Splitting](https://github.com/AST-Course/AST5110/wiki/Operator-splitting) for corresponding numerical solutions.
 
-#### 1.2.1 Linear or source (or sink) terms
+#### 1.3.1 Linear or source (or sink) terms
 
 Source (or sink) terms do not have spatial derivatives and depend on the variable that needs to be advanced in time. Some examples are ionization and recombination, chemical reactions, and collisional terms. This term can be very stiff, and often implicit methods can be easily implemented.
 
-#### 1.2.2 Advection terms
+#### 1.3.2 Advection terms
 
 Advection or convection terms are single derivatives ($\frac{\partial u}{\partial x}$). Often solved explicitly, and the CFL condition originally comes from this term.
 
-#### 1.2.3 Diffusive terms
+#### 1.3.3 Diffusive terms
 
 Diffusive terms are single derivatives ($\frac{\partial D \partial u}{\partial x^2}$), where $D$ is the diffusive coefficient). Some examples are thermal conduction or ohmic diffusion. Often solved explicitly, and the CFL condition originally comes from this term.
 
@@ -88,7 +99,7 @@ When the diffusion term is absent (i.e., $\nu=0$), Burgers' equation becomes the
 
 $$\frac{\partial u}{\partial t} + u \frac{\partial u}{\partial x} = 0,$$
 
-and exercise 2 focuses on this expression to build the numerical code. Note that this expression is part of the hyperbolic equations as follows:
+and exercise 2 focuses on this expression to build the numerical code ([ex_2b](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_2b.ipynb)). Note that this expression is part of the hyperbolic equations as follows:
 
 $$\frac{\partial^2 u}{\partial t^2} = v^2 \frac{\partial^2 u}{\partial x^2}$$
 
@@ -103,3 +114,7 @@ where
 $$r = v \frac{\partial u}{\partial x}$$
 
 $$s = \frac{\partial u}{\partial t}$$
+
+### Optional exercise
+
+In ex_2a_analytical, Eq.(1) and Eq.(3) differ by their coefficients of the spatial derivative terms. When this coefficient depends on the variable $u$, the equation becomes nonlinear, but they are both hyperbolic. However, in astrophysical simulations, one usually needs to solve a system of PDEs, for example, magnetohydrodynamics (MHD) equations. Are MHD equations hyperbolic, or not? Try [ex_2c_MHD](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_2c_MHD.ipynb) and see what you find. 

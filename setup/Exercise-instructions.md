@@ -35,7 +35,7 @@ Clone the [AST5110 Repository](https://github.com/AST-Course/AST5110/) by settin
      - Create a separate branch for each exercise, naming it appropriately (e.g., `exercise-1`).
   3. **Working on the Exercises:**
      - Exercises are located in the `notebooks` directory.
-     - Utilize the `nm_lib.py` file in the `nm_lib` directory. This file contains template functions which you are required to complete and then use within your Jupyter Notebooks.
+     - Utilize the `nm_lib_ex_*.py` files in the `nm_lib/nm_lib` directory. This file contains template functions which you are required to complete and then use within your Jupyter Notebooks.
      - Ensure to test your implementations rigorously.
 
 ## Step 5: Preparing for Submission

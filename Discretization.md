@@ -28,24 +28,27 @@ Proceed to exercise, [ex_1](https://github.com/AST-Course/AST5110/blob/main/note
 
 Note that the grid points now become cell centers located at $x_i$, and we cell interfaces or cell walls located at:
 
-$$x_{i+1/2} = \frac{1}{2}(x_i+x_{i+1})$$
+$$x_{i+1/2} = \frac{1}{2}(x_i+x_{i+1}) \tag{3}$$
 
-where the $+1/2$ is just a notational trick to denote “in-between $i$ and $i + 1$”. Note that if we have a grid of $N$ cell centers, we have $N − 1$ cell interfaces. But it is also important to note that the cells $i = 1$ (left boundary) and $i = N$ (right boundary) also have to have a cell wall at $i = 1/2$ and $i = N + 1/2$. Eq. (4.1) does not clearly define the location of these boundary cell walls. We will take them to be at:
+where the subscript $+\frac{1}{2}$ is just a notational trick to denote “in-between $i$ and $i + 1$”. Note that if we have a grid of $N$ cell centers, we have $N − 1$ cell interfaces. But it is also important to note that the cells $i = 1$ (left boundary) and $i = N$ (right boundary) also have to have a cell wall at $i = 1/2$ and $i = N + 1/2$. Eq. (1) does not clearly define the location of these boundary cell walls. We will take them to be at:
 <!-- AP: Does Eq. (4.1) in the previous line refer to Eq. (1)?  -->
+<!-- FZ: Eq. (4.1) has been changed to Eq. (1)?  -->
 
-$$x_{1/2} = x_1 − \frac{1}{2}(x_2 − x_1) \tag{3} $$
+$$x_{1/2} = x_1 − \frac{1}{2}(x_2 − x_1) \tag{4} $$
 
-$$x_{N+1/2} = x_N + \frac{1}{2}(x_N − x_{N−1}) \tag{4} $$
+$$x_{N+1/2} = x_N + \frac{1}{2}(x_N − x_{N−1}) \tag{5} $$
 
 This then makes a total of $N + 1$ cell interfaces. Let us define, as before, the cell spacing to be $\Delta x_{i+1/2} = x_{i+1} −x_i$ and $\Delta x_i = x_{i+1/2} −x_{i−1/2}$. Then, we can write $\Delta x$ for both quantities for constant spacing.
+
+Note: Here we assume the distances between all pairs of grid points are constant, but in realistic applications the grid points are usually distributed at different distances (non-uniform grid), in which case one may use coordinate transformation to "map" the non-uniform physical grid to a uniform computational grid.
 
 ## 3. A case with a higher order of approximation (analytical proof)
 
 The finite-difference formula used so far is simple and friendly. Still, it is too poor in many cases: having a quadratic convergence rate (i.e., with the error decreasing as $(\Delta x)^2$) is often insufficient. Therefore, in many numerical codes, high-order spatial differentiation is used: derivation (and interpolation) formulas have been used that approach the exact value with a convergence rate proportional to $(\Delta x)^4$ or even $(\Delta x)^6$.
 
-In [ex_1](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_1.ipynb), we would like to check one of those formulae. We would like to find one such higher-order formula using the same grid and function discretization used so far. Then, using Taylor expansion formulas like Equations (3) and (4) not only for $f(x_i)$, $f(x_{i+1})$, but also for $f(x_{i+2})$, $f(x_{i−1})$, and keeping terms up to $O[(\Delta x)^5]$, conclude, through the elimination of terms between them, that:
+In [ex_1](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_1.ipynb), we would like to check one of those formulae. We would like to find one such higher-order formula using the same grid and function discretization used so far. Then, using Taylor expansion formulas like Equations (4) and (5) not only for $f(x_i)$, $f(x_{i+1})$, but also for $f(x_{i+2})$, $f(x_{i−1})$, and keeping terms up to $O[(\Delta x)^5]$, conclude, through the elimination of terms between them, that:
 
-$$f'(x_{i}) = \frac{f(x_{i-2})-8f(x_{i-1})+8f(x_{i+1})-f(x_{i+2})}{12 \Delta x} + O[(\Delta x)^4]  \tag{5} $$
+$$f'(x_{i}) = \frac{f(x_{i-2})-8f(x_{i-1})+8f(x_{i+1})-f(x_{i+2})}{12 \Delta x} + O[(\Delta x)^4]  \tag{6} $$
 
 Proceed to exercise, [ex_1](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_1.ipynb).
 
@@ -53,10 +56,12 @@ Proceed to exercise, [ex_1](https://github.com/AST-Course/AST5110/blob/main/note
 
 ## 5. 6th order derivative (Bifrost)
 
-Bifrost, Ebysus, and other well-known MHD numerical codes in solar physics use a 6th-order accurate method -- involving neighboring points on each side -- for determining partial derivatives. The result is returned at a point that is shifted a half gridpoint up or down relative to the input values. This is indeed often the point where the result is needed, and this circumstance is the main advantage of the staggered grid method in the first place (see Section [Staggered mesh](Staggered-mesh)). The derivative operator is obtained through simple permutations of indices:
+Bifrost, Ebysus, and other well-known MHD numerical codes in solar physics use a 6th-order accurate method -- involving neighboring points on each side -- for determining partial derivatives. The result is returned at a point that is shifted a half gridpoint up or down relative to the input values (not necessarily the same for other high-order methods) . This is indeed often the point where the result is needed (see an example  [ex_4c](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_4c.ipynb)), and this circumstance is the main advantage of the staggered grid method in the first place (see Section [Staggered mesh](Staggered-mesh)). The derivative operator is obtained through simple permutations of indices:
+<!-- FZ: Advantages of staggered-mesh can be related to 1D MHD equations and the MHD Riemann solvers  -->
 
-$$ \frac{\partial F_{i,j,k}}{\partial x} = f_{i+1/2,j,k}' = \frac{a}{\Delta x}(f_{i,j,k} - f_{i+1,j,k}) + \frac{b}{\Delta x}(f_{i-1,j,k} - f_{i+2,j,k})  + \frac{c}{\Delta x}(f_{i-2,j,k} - f_{i+3,j,k}) $$
+$$ \frac{\partial F_{i,j,k}}{\partial x} = f_{i+1/2,j,k}' = \frac{a}{\Delta x}(f_{i,j,k} - f_{i+1,j,k}) + \frac{b}{\Delta x}(f_{i-1,j,k} - f_{i+2,j,k})  + \frac{c}{\Delta x}(f_{i-2,j,k} - f_{i+3,j,k}) \tag{7}$$
 
-where $a=1-3b+5c$,  $b=\frac{1}{24}-3c$, and $c=\frac{3}{640}$. Note if $c=0$ or $c=b=0$ produces a 4th or 2nd-order accurate derivative.
+where $a=1-3b+5c$,  $b=\frac{1}{24}-3c$, and $c=\frac{3}{640}$. Note if $c=0$ or $c=b=0$ produces a 4th or 2nd-order accurate derivative. Note that here we have subscripts $i$, $i$, and $k$ to denote the grid points in three space dimensions.
 
-The choice of a 6th-order derivative algorithm (instead of methods with the lower order and less communication) was based on tests that showed an enhanced noise level at wavenumbers close to the Nyquist wavenumber with a lower-order operator. Suppressing this noise requires higher diffusion coefficients, resulting in an effectively lower resolution (see section [Hyper diffusive](Hyper-diffusive)). On balance, using the higher order expressions is more efficient regarding computer time, memory, and disc space.
+The choice of a 6th-order derivative algorithm (instead of methods with the lower order and less communication) was based on tests that showed an enhanced noise level at wavenumbers (used to define the highest spatial frequencyshortest wavelength that can be accurately represented on a discrete grid) close to the Nyquist wavenumber with a lower-order operator. Suppressing this noise requires higher diffusion coefficients, resulting in an effectively lower resolution (see section [Hyper diffusive](Hyper-diffusive)). On balance, using the higher order expressions is more efficient regarding computer time, memory, and disc space.
+<!-- FZ: Is this issue related to central differencing?  -->
