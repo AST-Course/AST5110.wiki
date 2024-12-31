@@ -10,7 +10,7 @@ Consider a function $h(x)$ which has been sampled at the points $(x_0, x_1, ...,
 
 ![fig_ex_1a](figures/fig_ex_1a.png)
 
-The pairs of points in the sample are: $(x_0, h_0), (x_1, h_1), ..., (x_i, h_i), ..., (x_{n−1}, h_{n−1})$, where the symbol $h_i$ is meant to indicate $h(x_i)$. We store the values $x_i$ in an array that we shall call, e.g., $xx$. Similarly, the values $h_i$ will be stored in an array of arbitrary names, like $hh$.
+The pairs of points in the sample are: $(x_0, h_0), (x_1, h_1), ..., (x_i, h_i), ..., (x_{n−1}, h_{n−1})$, where the symbol $h_i$ is meant to indicate $h(x_i)$. We store the values $x_i$ in an array that we shall call, e.g., $xx$. Similarly, the values $h_i$ will be stored in an array of an arbitrary name, like $hh$.
 
 ## 2. Calculation of the derivative through finite differences
 
@@ -40,7 +40,7 @@ $$x_{N+1/2} = x_N + \frac{1}{2}(x_N − x_{N−1}) \tag{5} $$
 
 This then makes a total of $N + 1$ cell interfaces. Let us define, as before, the cell spacing to be $\Delta x_{i+1/2} = x_{i+1} −x_i$ and $\Delta x_i = x_{i+1/2} −x_{i−1/2}$. Then, we can write $\Delta x$ for both quantities for constant spacing.
 
-Note: Here we assume the distances between all pairs of grid points are constant, but in realistic applications the grid points are usually distributed at different distances (non-uniform grid), in which case one may use coordinate transformation to "map" the non-uniform physical grid to a uniform computational grid.
+Note: Here we assume the distances between all pairs of grid points are constant, but in realistic applications, the grid points are usually distributed at different distances (non-uniform grid), in which case one may use coordinate transformation to "map" the non-uniform physical grid to a uniform computational grid.
 
 ## 3. A case with a higher order of approximation (analytical proof)
 
@@ -56,12 +56,12 @@ Proceed to exercise, [ex_1](https://github.com/AST-Course/AST5110/blob/main/note
 
 ## 5. 6th order derivative (Bifrost)
 
-Bifrost, Ebysus, and other well-known MHD numerical codes in solar physics use a 6th-order accurate method -- involving neighboring points on each side -- for determining partial derivatives. The result is returned at a point that is shifted a half gridpoint up or down relative to the input values (not necessarily the same for other high-order methods) . This is indeed often the point where the result is needed (see an example  [ex_4c](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_4c.ipynb)), and this circumstance is the main advantage of the staggered grid method in the first place (see Section [Staggered mesh](Staggered-mesh)). The derivative operator is obtained through simple permutations of indices:
+Bifrost, Ebysus, and other well-known MHD numerical codes in solar physics use a 6th-order accurate method -- involving neighboring points on each side -- for determining partial derivatives. The result is returned at a point that is shifted a half gridpoint up or down relative to the input values (not necessarily the same for other high-order methods). This is indeed often the point where the result is needed (see an example  [ex_4c](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_4c.ipynb)), and this circumstance is the main advantage of the staggered grid method in the first place (see Section [Staggered mesh](Staggered-mesh)). The derivative operator is obtained through simple permutations of indices:
 <!-- FZ: Advantages of staggered-mesh can be related to 1D MHD equations and the MHD Riemann solvers  -->
 
 $$ \frac{\partial F_{i,j,k}}{\partial x} = f_{i+1/2,j,k}' = \frac{a}{\Delta x}(f_{i,j,k} - f_{i+1,j,k}) + \frac{b}{\Delta x}(f_{i-1,j,k} - f_{i+2,j,k})  + \frac{c}{\Delta x}(f_{i-2,j,k} - f_{i+3,j,k}) \tag{7}$$
 
 where $a=1-3b+5c$,  $b=\frac{1}{24}-3c$, and $c=\frac{3}{640}$. Note if $c=0$ or $c=b=0$ produces a 4th or 2nd-order accurate derivative. Note that here we have subscripts $i$, $i$, and $k$ to denote the grid points in three space dimensions.
 
-The choice of a 6th-order derivative algorithm (instead of methods with the lower order and less communication) was based on tests that showed an enhanced noise level at wavenumbers (used to define the highest spatial frequencyshortest wavelength that can be accurately represented on a discrete grid) close to the Nyquist wavenumber with a lower-order operator. Suppressing this noise requires higher diffusion coefficients, resulting in an effectively lower resolution (see section [Hyper diffusive](Hyper-diffusive)). On balance, using the higher order expressions is more efficient regarding computer time, memory, and disc space.
+The choice of a 6th-order derivative algorithm (instead of methods with the lower order and less communication) was based on tests that showed an enhanced noise level at wavenumbers (used to define the highest spatial frequency shortest wavelength that can be accurately represented on a discrete grid) close to the Nyquist wavenumber with a lower-order operator. Suppressing this noise requires higher diffusion coefficients, resulting in an effectively lower resolution (see section [Hyper diffusive](Hyper-diffusive)). On balance, using the higher order expressions is more efficient regarding computer time, memory, and disc space.
 <!-- FZ: Is this issue related to central differencing?  -->
