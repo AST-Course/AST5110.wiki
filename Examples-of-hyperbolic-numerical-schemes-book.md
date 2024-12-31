@@ -4,14 +4,14 @@ The following are some well-known examples of finite-difference __explicit__ sch
 
 | Name           | Difference equations| order (T/S) | Stability | Other Prop |
 | ---            | ---                 | ---         | ---       |  ---       |
-| explicit Euler (FTCS) | $$u^{n+1}_j = u^{n}_j - \frac{\Delta t}{2 \Delta x}\lambda(u^{n}_{j+1}-u^{n}_{j-1})$$ | (1st/2nd)  | No | |
+| explicit Euler (FTCS) | $u^{n+1}_j = u^{n}_j - \frac{\Delta t}{2 \Delta x}\lambda(u^{n}_{j+1}-u^{n}_{j-1})$ | (1st/2nd)  | No | |
 | Upwind (FTFS) | $u^{n+1}_j = u^{n}_j - \frac{\Delta t}{\Delta x}\lambda(u^{n}_{j+1}-u^{n}_{j})$ |  (1st/1st)  | only for upwind prop | |
 | Downwind (FTBS) | $u^{n+1}_j = u^{n}_j - \frac{\Delta t}{\Delta x}\lambda(u^{n}_{j}-u^{n}_{j-1})$ |  (1st/1st)  |  only for downwind prop | |
 | Lax-Friedrichs | $u^{n+1}_j = \frac{1}{2}(u^{n}_{j-1}+u^{n}_{j+1}) - \frac{\Delta t}{2\Delta x}\lambda(u^{n}_{j+1}-u^{n}_{j-1})$ |  (1st/2nd)  | Yes | extremely diffusive |
 | Lax-Wendroff | $u^{n+1}_j = u^{n} - \frac{\Delta t}{2\Delta x}\lambda(u^{n}_{j+1}-u^{n}_{j-1}) + \frac{(\Delta t)^2}{2(\Delta x)^2} \lambda^2 (u^{n}_{j+1}-2 u^{n}_{j}+u^{n}_{j-1})$ | (1st/2nd)  |   yes | diffusive at $k\Delta x$ |
 | Beam-Warming | $u^{n+1}_j = u^{n} - \frac{\Delta t}{2\Delta x}\lambda(3 u^{n}_{j}-4u^{n}_{j-1}+u^n_{j-2}) + \frac{(\Delta t)^2}{2(\Delta x)^2} \lambda^2 (u^{n}_{j}-2 u^{n}_{j-1}+u^{n}_{j-2})$ | (1st/2nd)  | yes | conservative, and upwind |
 
-Note: Some schemes may be stable for one type of problems but unstable for another type of problems. For example, FTCS is not stable for the scalar advection equation, but is stable for the diffusion equation. Using the von Neumann analysis, such difference can be observed quantitatively.
+Note: Some schemes may be stable for one type of problem but unstable for another type of problem. For example, FTCS is not stable for the scalar advection equation but is stable for the diffusion equation. Using the von Neumann analysis, such a difference can be observed quantitatively.
 
 The following are some well-known examples of finite-difference __implicit__ schemes for the scalar advection equation.
 
