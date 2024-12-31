@@ -91,7 +91,7 @@ $$u^{n+(2/m)} = U_2(u^{n+(1/m)},\Delta t/m)$$
 
 $$...$$
 
-$$u^{n+1} = U_m(u^{n+(m-1)/m},\Delta t/m)  \, (6)$$
+$$u^{n+1} = U_m(u^{n+(m-1)/m},\Delta t/m)  \,~~ (6)$$
 
 <!-- AP: Equations are not being rendered properly here -->
 The timestep for each fractional step in (6) is now only $1/m$ of the whole timestep because each partial operation acts with the original operator's terms.
