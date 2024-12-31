@@ -6,7 +6,7 @@
 
 1. **Generate a New SSH Key (if you don't already have one)**:
 
-   Note: SSH key is usually in ~/.ssh/ directory on Unix-based systems.
+   Note: The SSH key is usually in ~/.ssh/ directory on Unix-based systems.
    - Open Terminal and run: 
      ```bash
      ssh-keygen -t ed25519 -C "your_email@example.com"
@@ -61,7 +61,7 @@ Below an example is given for setting up private forks of these two repositories
    ```
 
 
- Note: Without GitHub CLI you can still create a private repository, but may need a few more steps. However, you may not have GitHub CLI. To install it, you can use command 
+ Note: Without GitHub CLI you can still create a private repository, but may need a few more steps. However, you may not have GitHub CLI. To install it, you can use the command 
    ```bash
    brew install gh
    ```
@@ -107,9 +107,9 @@ and follow the prompt, installing GitHub CLI.
      ```bash
      git push origin main
      ```
-**Note**: Replace `<yourusername>` and `<yourrepositoryname>` with your actual GitHub username and the chosen name for your private repository. The SSH protocol provides a more secure connection than HTTPS and is preferred for frequent interactions with GitHub.
+**Note**: Replace `<your username>` and `<your repository name>` with your actual GitHub username and the chosen name for your private repository. The SSH protocol provides a more secure connection than HTTPS and is preferred for frequent interactions with GitHub.
 
-After having set `AST5110` up, `nm_lib` can be set up in a similar way. However, to use `nm_lib`, further instruction is needed and given in [here](https://github.com/AST-Course/AST5110/wiki/Setup-python-environment).
+After having set `AST5110` up, `nm_lib` can be set up similarly. However, to use `nm_lib`, further instruction is needed and given in [here](https://github.com/AST-Course/AST5110/wiki/Setup-python-environment).
 
 ## Setting up the Wiki Submodule via SSH
 The wiki submodule is not downloaded by default when cloning the repository. To download the files for the wiki, run the following commands:
