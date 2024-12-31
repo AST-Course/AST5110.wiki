@@ -35,14 +35,14 @@ Clone the [AST5110 Repository](https://github.com/AST-Course/AST5110/) by settin
      - Create a separate branch for each exercise, naming it appropriately (e.g., `exercise-1`).
   3. **Working on the Exercises:**
      - Exercises are located in the `notebooks` directory.
-     - Utilize the `nm_lib_ex_*.py` files in the `nm_lib/nm_lib` directory. This file contains template functions which you are required to complete and then use within your Jupyter Notebooks.
+     - Utilize the `nm_lib_ex_*.py` files in the `nm_lib/nm_lib` directory. This file contains template functions that you are required to complete and then use within your Jupyter Notebooks.
      - Ensure to test your implementations rigorously.
 
 ## Step 5: Preparing for Submission
 
 **Clean Up and Pull Request:**
   1. **Jupyter Notebook Output Clearance:**
-     - Prior to committing, clear all output from the Jupyter Notebooks via "Kernel" > "Restart & Clear Output."
+     - Before committing, clear all output from the Jupyter Notebooks via "Kernel" > "Restart & Clear Output."
   2. **Pull Request Initiation:**
      - Push your completed branch and initiate a pull request to merge into `main`.
      - Link this request to the corresponding issue.
