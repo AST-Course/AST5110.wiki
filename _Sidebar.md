@@ -12,7 +12,7 @@
 - [Introduction to PDEs and Classifications](Introduction-to-PDEs-and-classifications)
 - [Errors](Errors)
 - [Stability](Stability)  
-- [Numerical Schemes](Examples-of-hyperbolic-numerical-schemes)
+- [Numerical Schemes](Examples-of-hyperbolic-numerical-schemes-book)
   - [Hyper Diffusive methods](Hyper-diffusive)
   - [Riemann Solvers](Riemann-solvers)
   - [Staggered Mesh techniques](Staggered-mesh)
