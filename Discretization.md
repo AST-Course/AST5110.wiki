@@ -31,8 +31,6 @@ Note that the grid points now become cell centers located at $x_i$, and we cell 
 $$x_{i+1/2} = \frac{1}{2}(x_i+x_{i+1}) \tag{3}$$
 
 where the subscript $+\frac{1}{2}$ is just a notational trick to denote “in-between $i$ and $i + 1$”. Note that if we have a grid of $N$ cell centers, we have $N − 1$ cell interfaces. But it is also important to note that the cells $i = 1$ (left boundary) and $i = N$ (right boundary) also have to have a cell wall at $i = 1/2$ and $i = N + 1/2$. Eq. (1) does not clearly define the location of these boundary cell walls. We will take them to be at:
-<!-- AP: Does Eq. (4.1) in the previous line refer to Eq. (1)?  -->
-<!-- FZ: Eq. (4.1) has been changed to Eq. (1)?  -->
 
 $$x_{1/2} = x_1 − \frac{1}{2}(x_2 − x_1) \tag{4} $$
 
