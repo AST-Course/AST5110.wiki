@@ -4,9 +4,7 @@ The following are some well-known examples of finite-difference __explicit__ sch
 
 | Name           | Difference equations| order (T/S) | Stability | Other Prop |
 | ---            | ---                 | ---         | ---       |  ---       |
-| explicit Euler (FTCS) | ```math
-u^{n+1}_j = u^{n}_j - \frac{\Delta t}{2 \Delta x}\lambda(u^{n}_{j+1}-u^{n}_{j-1})
-``` | (1st/2nd)  | No | |
+| explicit Euler (FTCS) | ```math u^{n+1}_j = u^{n}_j - \frac{\Delta t}{2 \Delta x}\lambda(u^{n}_{j+1}-u^{n}_{j-1}) ``` | (1st/2nd)  | No | |
 | Upwind (FTFS) | $u^{n+1}_j = u^{n}_j - \frac{\Delta t}{\Delta x}\lambda(u^{n}_{j+1}-u^{n}_{j})$ |  (1st/1st)  | only for upwind prop | |
 | Downwind (FTBS) | $u^{n+1}_j = u^{n}_j - \frac{\Delta t}{\Delta x}\lambda(u^{n}_{j}-u^{n}_{j-1})$ |  (1st/1st)  |  only for downwind prop | |
 | Lax-Friedrichs | $u^{n+1}_j = \frac{1}{2}(u^{n}_{j-1}+u^{n}_{j+1}) - \frac{\Delta t}{2\Delta x}\lambda(u^{n}_{j+1}-u^{n}_{j-1})$ |  (1st/2nd)  | Yes | extremely diffusive |
