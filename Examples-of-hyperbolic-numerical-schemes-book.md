@@ -28,3 +28,10 @@ The following are some well-known examples of finite-difference __central__ sche
 | Leapfrog (CTCS) | $u^{n+1}_j = u^{n-1}_{j} - \frac{\Delta t}{2\Delta x}\lambda(u^{n}_{j+1}-u^{n}_{j-1})$ | (2nd/2nd)  |  Stable | has amplitude error but does not blow up, even larger than BTCS. |
 | Upwind (CTFS) | $u^{n+1}_j = u^{n-1}_j - \frac{\Delta t}{\Delta x}\lambda(u^{n}_{j+1}-u^{n}_{j})$ |  (2nd/1st) |   Unstable | |
 | Downwind (CTBS) | $u^{n+1}_j = u^{n-1}_j - \frac{\Delta t}{\Delta x}\lambda(u^{n}_{j}-u^{n}_{j-1})$ |   (2nd/1st) |  Unstable | |
+
+## Content
+
+- [Newton-Raphson method](Newton-Raphson-method)
+- [Crank-Nicolson in Multidimensions](Crank-Nicolson-in-Multidimensions)
+- [Super time stepping](Super-time-stepping)
+- [Self-similar solution for parabolic eq.](Self-similar-solution-for-parabolic-eq)
