@@ -31,7 +31,6 @@ The following are some well-known examples of finite-difference __central__ sche
 
 ## Content
 
-- [Newton-Raphson method](Newton-Raphson-method)
-- [Crank-Nicolson in Multidimensions](Crank-Nicolson-in-Multidimensions)
-- [Super time stepping](Super-time-stepping)
-- [Self-similar solution for parabolic eq.](Self-similar-solution-for-parabolic-eq)
+  - [Hyper Diffusive methods](Hyper-diffusive)
+  - [Riemann Solvers](Riemann-solvers)
+  - [Staggered Mesh techniques](Staggered-mesh)
