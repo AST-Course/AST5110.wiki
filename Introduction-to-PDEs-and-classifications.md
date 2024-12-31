@@ -7,7 +7,9 @@ Partial Differential Equations (PDEs) are part of many continuous physical syste
 ### 1.1 The general rule of Classification of PDEs
 
 These can be classified as complete PDEs EQs or by the different terms in the PDEs. A scalar linear PDE can be written in the following general form
+
 $$ a\frac{\partial^2 u}{\partial x^2} + b\frac{\partial^2 u}{\partial x\partial y} + c\frac{\partial^2 u}{\partial y^2}=0 \tag{1}$$
+
 which is a second-order PDE, and where $a$, $b$, and $c$ are all constants (to be linear). Note that here $x$ and $y$ can be any variables, including time. To determine what type the PDE is, we calculate the discriminant $b^2-4ac$ of this equation  
 
 1. If $b^2-4ac>0$, the PDE is a hyperbolic PDE;
