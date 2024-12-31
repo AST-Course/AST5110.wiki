@@ -22,4 +22,6 @@ The above expressions can be easily implemented to improve the calculation effic
 
 In this limit, the CFL criterion would need $n^2$ steps to reach one $\Delta t_{STS}$, while the STS method requires just $n$, as explained above. Assuming a similar computing load for each step, whether, in the STS or the CFL-limited calculation, this implies that the STS method would be $n$ times faster than the simple CFL-limited one. However, it is necessary to impose a lower threshold for $\nu$ because  $`\nu = 0`$ is a stability limit. Choosing low values of $`\nu`$ can make the STS method very sensitive to round-off errors ([Alexiades et al. 1996](https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0887(199601)12:1%3C31::AID-CNM950%3E3.0.CO;2-5)). 
 
-<!-- Is this statement actully true? -- In the next subsection; we explain our choices made for $`\nu`$ and $n$. -->
+<!-- Is this statement actually true? -- In the next subsection; we explain our choices made for $`\nu`$ and $n$. -->
+<!-- JMS Not sure what is your question -->
+
