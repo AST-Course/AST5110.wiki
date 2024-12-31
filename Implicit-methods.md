@@ -8,7 +8,7 @@ Equation (1) can be formulated as a conservative flux equation by setting the fl
 
 $$F = -D \frac{\partial u}{\partial x}$$
 
-but as we shall see, the appearance of the second derivative makes a significant difference in the behavior of this equation and in the numerical methods used to solve it. Let us first assume that we have $D > 0$. If not, the equation is physically unstable, and all small perturbations in $u$ will grow without bounds. It is never possible to stably model a problem for which the governing equations are unstable.
+but as we shall see, the appearance of the second derivative makes a significant difference in the behavior of this equation and in the numerical methods used to solve it. Let us first assume that we have $D > 0$. If not, the equation is physically unstable, and all small perturbations in $u$ will grow without bounds. It is never possible to stabilize a model for a problem for which the governing equations are unstable.
 
 Let us first discretize equation 1 using the FTCS scheme and, for simplicity, that $D$ is constant. We then get
 
@@ -28,7 +28,7 @@ Assuming that the typical scale we are studying is given by $\lambda$ then the d
 
 $$\frac{\lambda^2}{D}\sim \tau$$
 
-but since we have that $\lambda > \Delta x$, it follows that we will have to run of order $\lambda^2 / (\Delta x)^2$ timesteps before we see the evolution on the scales we are interested in. Note we _should_ be studying phenomena that are (much) larger than the grid scale ($\Delta x$ ), i.e., running this problem explicitly is prohibited by the large number of timesteps needed to solve the problem.
+but since we have that $\lambda > \Delta x$, it follows that we will have to run order $\lambda^2 / (\Delta x)^2$ timesteps before we see the evolution on the scales we are interested in. Note we _should_ be studying phenomena that are (much) larger than the grid scale ($\Delta x$ ), i.e., running this problem explicitly is prohibited by the large number of timesteps needed to solve the problem.
 
 So, let us reformulate the problem using a Backward time, centered space (BTCS) method. The difference
 equation then becomes
