@@ -26,7 +26,7 @@ One possibility would be to use a large value of $\nu$, chosen such that the art
 $$Q  = \left\{ \begin{array}{rcl}
         \frac{4}{3}\rho l^2 \left(\frac{\partial u}{\partial x}\right)^2 \, \mathrm{for} \, \frac{\partial u}{\partial x} < 0  \\
     0 \, \mathrm{for} \, \frac{\partial u}{\partial x} \ge 0
-       \end{array}\right.$$
+       \end{array} \right. $$
 
 Since $\nu$ had dimensions [ $g/cm^3$ ][ $cm^2/s$ ], $l$ must have dimensions of length. Typically, $l$ is chosen to be some small multiple of the grid spacing $\Delta x$.
 
