@@ -1,6 +1,6 @@
 # Setup python environment
 
-Diverse options are available to setup the environment, such as `Mamba`, `Anaconda`, `Miniconda`, etc. Below, for convenience, the environment is set up based on using `Miniconda`, which is a light-weight alternative to `Anaconda`. To set up the Python environment for the AST5110 course, follow these steps:
+Diverse options are available to set up the environment, such as `Mamba`, `Anaconda`, `Miniconda`, etc. Below, for convenience, the environment is set up based on using `Miniconda`, which is a lightweight alternative to `Anaconda`. To set up the Python environment for the AST5110 course, follow these steps:
 
 1. **Create a New Environment:**
    After installing `Miniconda`, use `Conda` to create a new environment specifically for this course. This helps in managing dependencies and avoiding conflicts with other projects. Run the following commands in your terminal:
@@ -16,14 +16,14 @@ Diverse options are available to setup the environment, such as `Mamba`, `Anacon
    ```
 
 3. **Install Course-Specific Files:**
-   Navigate to the directory of `nm_lib`, where you should find `setup.cfg` and `setup.py` files. Install the course-specific library by running:
+   Navigate to the directory of `nm_lib`, where you should find the `setup.cfg` and `setup.py` files. Install the course-specific library by running:
    ```bash
    pip install -e .
    ```
    Note: \_\_init\_\_.py file should be edited correspondingly.
 
 4. **Import the Course Library:**
-   To start using the course library, import it in your Python script or interactive environment:
+   To start using the course library, import it into your Python script or interactive environment:
    ```python
    import nm_lib as nm
    ```
