@@ -1,6 +1,6 @@
 # Staggered mesh
 
-Defining the variables in a staggered mesh allows preserving the PDEs' conservation. Therefore, in the standard hydrodynamic (HD) equations.
+Defining the variables in a staggered mesh allows for preserving the PDEs' conservation. Therefore, in the standard hydrodynamic (HD) equations.
 
 $$\frac{\partial \rho}{\partial t} = - \nabla \cdot {\bf p}$$
 
