@@ -30,8 +30,8 @@ $$\frac{\lambda^2}{D}\sim \tau$$
 
 but since we have that $\lambda > \Delta x$, it follows that we will have to run order $\lambda^2 / (\Delta x)^2$ timesteps before we see the evolution on the scales we are interested in. Note we _should_ be studying phenomena that are (much) larger than the grid scale ($\Delta x$ ), i.e., running this problem explicitly is prohibited by the large number of timesteps needed to solve the problem.
 
-So, let us reformulate the problem using a Backward time, centered space (BTCS) method. The difference
-equation then becomes
+So, let us reformulate the problem using a Backward time, centered space (BTCS) method. The
+equation 1 becomes
 ```math
 \frac{u^{n+1}_j - u^n_j}{\Delta t} = D \left[ \frac{u^{n+1}_{j+1}-2u^{n+1}_j-u^{n+1}_{j-1}}{\Delta x^2} \right]\, \tag{2}
 ```
@@ -46,13 +46,13 @@ $$\xi(k) = \frac{1}{1+ 4\alpha\sin^2\left(\frac{k \Delta x}{2} \right)}$$
 
 It is quite clear from this that
 
-$$|\xi(k)|<1 \, \forall k$$
+$$|\xi(k)|<1 ~~~ \forall k$$
 
 and that, therefore, this algorithm is unconditionally stable, no matter the wavenumber $k$ or the length of the timestep  $\Delta t$.
 
 Now turn to the problem of solving for $u^{n+1}_j$; moving all the unknowns in Eq.(2) to the left-hand side gives
 <!-- AP: Equation 17 mentioned in the previous line is unclear -->
-$$-\alpha u^{n+1}_{j-1} + (1 + 2 \alpha)u^{n+1}_j - \alpha u^{n+1}_j = u_j^n \, \, j = 1,.... J-1$$
+$$-\alpha u^{n+1}_{j-1} + (1 + 2 \alpha)u^{n+1}_j - \alpha u^{n+1}_j = u_j^n \, ~~~ j = 1,.... J-1$$
 
 Supplemented with appropriate boundary conditions, this tridiagonal system is readily inverted by standard methods. We can use the BTCS method to derive the equilibrium solution
 
