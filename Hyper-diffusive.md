@@ -24,8 +24,8 @@ $$Q = - \frac{4}{3}\nu'\left(\frac{\partial^2 u}{\partial x^2}\right)$$
 One possibility would be to use a large value of $\nu$, chosen such that the artificial _mean free path_ $\lambda$ would be of order with the grid spacing $\Delta x$. This is not a good procedure, however, since the shock thickness, for a given $\lambda$, is inversely proportional to its strength, and we would obtain sharp, strong shocks, but weak shocks would be spread over many grid points. In addition, such a large viscosity would spuriously reduce the Reynolds number of the flow in regions devoid of shocks and degrade the overall solution's quality. Von Neumann and Richtmyer came up with a _non-linear_ artificial viscosity that is large in shocks but very small otherwise. In particular, they use a $Q$ that is _quadratic_ in the rate of shear:
 
 $$ Q = \left\lbrace \begin{array}{rcl}
-        \frac{4}{3}\rho l^2 \left(\frac{\partial u}{\partial x}\right)^2 \, \mathrm{for} \, \frac{\partial u}{\partial x} < 0  \\
-    0 \, \mathrm{for} \, \frac{\partial u}{\partial x} \ge 0
+        \frac{4}{3}\rho l^2 \left(\frac{\partial u}{\partial x}\right)^2 \, \mathrm{ for } \frac{\partial u}{\partial x} < 0  \\
+    0 \, \mathrm{ for }  \frac{\partial u}{\partial x} \ge 0
        \end{array} \right. $$
 
 Since $\nu$ had dimensions [ $g/cm^3$ ][ $cm^2/s$ ], $l$ must have dimensions of length. Typically, $l$ is chosen to be some small multiple of the grid spacing $\Delta x$.
