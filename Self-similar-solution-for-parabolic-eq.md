@@ -1,4 +1,4 @@
-# Self similar solution for parabolic equations 
+# Self-similar solution for parabolic equations 
 
 Let us consider the following parabolic Eq.
 
