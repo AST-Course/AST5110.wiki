@@ -6,11 +6,11 @@ Partial Differential Equations (PDEs) are part of many continuous physical syste
 
 ### 1.1 The general rule of Classification of PDEs
 
-These can be classified as complete PDEs EQs or by the different terms in the PDEs. A scalar linear PDE can be written in the following general form
+These can be classified as complete PDEs EQs or by the different terms in the PDEs. A scalar linear PDE can be written in the following general form.
 
 $$ a\frac{\partial^2 u}{\partial x^2} + b\frac{\partial^2 u}{\partial x\partial y} + c\frac{\partial^2 u}{\partial y^2}=0 \tag{1}$$
 
-which is a second-order PDE, and where $a$, $b$, and $c$ are all constants (to be linear). Note that here $x$ and $y$ can be any variables, including time. To determine what type the PDE is, we calculate the discriminant $b^2-4ac$ of this equation  
+which is a second-order PDE, and where $a$, $b$, and $c$ are all constants (to be linear). Note that here $x$ and $y$ can be any variables, including time. To determine what type the PDE is, we calculate the discriminant $b^2-4ac$ of this equation.  
 
 1. If $b^2-4ac>0$, the PDE is a hyperbolic PDE;
 
@@ -18,7 +18,7 @@ which is a second-order PDE, and where $a$, $b$, and $c$ are all constants (to b
 
 3. if $b^2-4ac<0$, the PDE is an elliptic PDE.
 
-Based on knowldege of linear algebra, we know that the value of the discriminant also tells if a matrix has real eigen-values. In fact, $b^2-4ac>0$ means that the hyperbolic PDE has two families of characteristic curves, and $b^2-4ac>0$ means that the parabolic PDE has family of characteristic curves. On the other hans, an elliptic PDE has no characteristics.
+Based on knowledge of linear algebra, we know that the value of the discriminant also tells if a matrix has real eigenvalues. $b^2-4ac>0$ means that the hyperbolic PDE has two families of characteristic curves, and $b^2-4ac>0$ means that the parabolic PDE has a family of characteristic curves. On the other hand, an elliptic PDE has no characteristics.
 
 
 ### 1.2 Examples
@@ -61,9 +61,9 @@ Advection or convection terms are single derivatives ($\frac{\partial u}{\partia
 
 #### 1.3.3 Diffusive terms
 
-Diffusive terms are single derivatives ($\frac{\partial D \partial u}{\partial x^2}$), where $D$ is the diffusive coefficient). Some examples are thermal conduction or ohmic diffusion. Often solved explicitly, and the CFL condition originally comes from this term.
+Diffusive terms are double derivatives ($\frac{\partial D \partial u}{\partial x^2}$), where $D$ is the diffusive coefficient). Some examples are thermal conduction or ohmic diffusion. Often solved explicitly, and the CFL condition originally comes from this term.
 
-Sometimes, some terms are tough to put in this classification and are a combination or mix of several. For instance, the Hall term and ambipolar diffusion  (also known as Pedersen resistivity).
+Sometimes, some terms are tough to put in this classification and are a combination or mix of several. For instance, the Hall term and ambipolar diffusion (also known as Pedersen resistivity).
 
 ## 2 Computational Classification
 
