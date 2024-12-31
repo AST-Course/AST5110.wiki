@@ -93,7 +93,6 @@ $$...$$
 
 $$u^{n+1} = U_m(u^{n+(m-1)/m},\Delta t/m)  \,~~ (6)$$
 
-<!-- AP: Equations are not being rendered properly here -->
 The timestep for each fractional step in (6) is now only $1/m$ of the whole timestep because each partial operation acts with the original operator's terms.
 
 Equation (6) is usually, though not always, stable as a differencing scheme for the operator $F$. In fact, as a rule of thumb, it is often sufficient to have stable $U_i$’s only for the operator pieces having the highest number of spatial derivatives — the other $U_i$’s can be _unstable_ —to make the overall scheme stable!
