@@ -1,11 +1,11 @@
 # Setup python environment
 
-Diverse options are available to set up the environment, such as `Mamba`, `Anaconda`, `Miniconda`, etc. Below, for convenience, the environment is set up based on using `Miniconda`, which is a lightweight alternative to `Anaconda`. To set up the Python environment for the AST5110 course, follow these steps:
+Diverse options are available to set up the environment, such as `Mamba`, `Miniconda`, etc. Below, for convenience, the environment is set up based on using `Miniconda,` which is a lightweight alternative to `Anaconda.` To set up the Python environment for the AST5110 course, follow these steps:
 
 1. **Create a New Environment:**
-   After installing `Miniconda`, use `Conda` to create a new environment specifically for this course. This helps in managing dependencies and avoiding conflicts with other projects. Run the following commands in your terminal:
+   After installing `Miniconda`, use `Conda` to create a new environment specifically for this course. This helps manage dependencies and avoid conflicts with other projects. Run the following commands in your terminal:
    ```bash
-   mamba create --name ast5110_course python=3.11
+   mamba create --name ast5110_course python=3.12
    mamba activate ast5110_course
    ```
 
@@ -34,7 +34,7 @@ Note: if the environment is not properly activated or the module is not installe
 
 - **Pytest:** For running tests in Continuous Integration/Continuous Deployment (CI/CD), install [pytest](https://docs.pytest.org/).
 
-- **Pre-commit:** For maintaining code quality, use [pre-commit](https://pre-commit.com). To clean the code according to the defined pre-commit hooks, run:
+- **Pre-commit:** For maintaining code quality, use [pre-commit](https://pre-commit.com). To clean the code according to the defined pre-commit hooks, run the following:
   ```bash
   pre-commit run -a
   ```
