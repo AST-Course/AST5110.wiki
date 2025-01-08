@@ -23,9 +23,9 @@ Diverse options are available to set up the environment, such as `Mamba`, `Minic
    Note: \_\_init\_\_.py file should be edited correspondingly.
 
 4. **Import the Course Library:**
-   To start using the course library, import it into your Python script or interactive environment:
+   To start using the course library, import it into your Python script or interactive environment, for instance, as follows:
    ```python
-   import nm_lib as nm
+   from nm_lib.nm_ex import nm_lib_ex_1 as nm1
    ```
 
 Note: if the environment is not properly activated or the module is not installed under the environment used, the module will not be successfully imported.
