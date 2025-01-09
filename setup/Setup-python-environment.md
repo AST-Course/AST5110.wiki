@@ -16,7 +16,7 @@ Diverse options are available to set up the environment, such as `Mamba`, `Minic
    ```
 
 3. **Install Course-Specific Files:**
-   Navigate to the directory of `nm_lib`, where you should find the `setup.cfg` and `setup.py` files. Install the course-specific library by running:
+   Navigate to the directory of `nm_lib`, where you should find the `pyproject.toml` files. Install the course-specific library by running:
    ```bash
    pip install -e .
    ```
