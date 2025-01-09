@@ -10,15 +10,13 @@ Describes the name of the library, description, authors, and keywords; readme an
 
 On top of these two main blocks, other additional blocks are: 
 
-     [project.urls] which ... 
-     [project.optional-dependencies] which  
-     [tool.setuptools_scm] which, for instance, writes the version control
-   
-   [tool.setuptools]
-   
-   [tool.setuptools.packages.find]
-   [tool.codespell]
-   [tool.towncrier]
+    [project.urls] which ... 
+    [project.optional-dependencies] which  
+    [tool.setuptools_scm] which, for instance, writes the version control
+    [tool.setuptools]
+    [tool.setuptools.packages.find]
+    [tool.codespell]
+    [tool.towncrier]
 
 ## Automated testing and stardarization. 
 
