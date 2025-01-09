@@ -1,0 +1,42 @@
+# Python Library files/tools
+
+# Python setup Library files.
+To install a library nowadays is done with `pyproject.toml`. `setup.py` and `setup.cgs` are being deprecated. `pyproject.toml` is distributed in blocks, and one can find the following: 
+
+[build-system block]
+Typically, `pyproject.toml` will use setuptools. 
+
+[project]
+Describes the name of the library, description, authors, and keywords; readme and license files; required Python, classifier, and dependencies.
+
+On top of these two main blocks, other additional blocks are: 
+[project.urls] which ... 
+[project.optional-dependencies] which 
+[tool.setuptools_scm] which, for instance, writes the version control
+[tool.setuptools]
+[tool.setuptools.packages.find]
+[tool.codespell]
+[tool.towncrier]
+
+## Automated testing and stardarization. 
+
+Other files relate to running [pre-commit](https://pre-commit.com), [tox](https://tox.wiki/en/4.23.2/), or [nox](https://nox.thea.codes/en/stable/). These can run unit tests to ensure that the library follows certain standards and can run in different environments. 
+
+`_typos.toml` is in the list of words that are not a typo. So, when running pre-commit will not change them. 
+
+`ruff.toml` to run the command-line tool that automates testing and standardizes multiple Python environments.
+(should I add more info on what is in there?)
+
+## Workflows
+
+Finally, but not least, we can have workflows that will allow running [pre-commit](https://pre-commit.com), [tox](https://tox.wiki/en/4.23.2/), or [nox](https://nox.thea.codes/en/stable/) for various environments while we commit or merge into git. 
+
+The workflow in `Github` is under .github/workflows/filename.yml, whereas for `Gitlab` is a single file in main .gitlab-ci.yml
+
+The workflow also works in blocks and allows the deployment of tools, run tox to test various environments, or pytest for unit tests.
+
+In this course, we will learn how to add unit tests in [exercise 2](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_2b.ipynb)
+
+There are other workflow and pipeline tools separated from Gitlab and Github, such as [Jenkins](https://www.jenkins.io). 
+
+
