@@ -79,7 +79,7 @@ As with Ruff, tox is a [complicated tool and has a large manual](https://tox.wik
  
 **These are files you should not have to edit**
 
-## GitHuB Actions aka Workflows
+## GitHub Actions aka Workflows
 
 GitHub Actions is a system that allows people who work on GitHub to automatically run code in the cloud.
 To do this, configuration files are created in the `.github` folder: [.github/workflows/filename.yml](https://github.com/AST-Course/nm_lib/tree/master/.github/workflows).
