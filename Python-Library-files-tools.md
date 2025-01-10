@@ -33,7 +33,7 @@ pre-commit will impose the codestyle and also find some minor possible bugs. Thi
 
 similarly, this can be done with 
       
-       tox -e codestyle
+      tox -e codestyle
 
 ## Workflows
 
@@ -43,7 +43,7 @@ The workflow in `Github` is under [.github/workflows/filename.yml](https://githu
 
 The workflow also works in blocks and allows the deployment of tools, run tox to test various environments, or pytest for unit tests.
 
-In this course, we will learn how to add unit tests in [exercise 2](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_2b.ipynb)
+The workflow in nm_lib will deploy codestyle with tox. and then test evoriments as well as it is ready to run a unit test for [exercise 2](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_2b.ipynb). In this course, we will learn how to add unit tests in [exercise 2](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_2b.ipynb)
 
 There are other workflow and pipeline tools separated from Gitlab and Github, such as [Jenkins](https://www.jenkins.io). 
 
