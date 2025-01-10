@@ -1,3 +1,6 @@
+This page covers the extra files and tools which are in the library repository.
+
+These are not things you need to know or will be tested on but provide context on basics of creating a Python package and the kind of tools which are used to format and check for common mistakes in Python code.
 
 ## Python setup Library files.
 To install a library nowadays is done with [`pyproject.toml`](https://github.com/AST-Course/nm_lib/blob/master/pyproject.toml). `setup.py` and `setup.cgs` are being deprecated. `pyproject.toml` is distributed in blocks, and one can find the following: 
