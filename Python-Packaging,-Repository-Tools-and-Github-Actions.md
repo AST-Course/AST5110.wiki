@@ -74,20 +74,28 @@ Then you can run any of them by doing:
 
 The rest of the file is broken into sections which define the "base" environment, the one run when you try "py" or "py313" etc
 Then the other sections define the specially named ones like "codestyle" or "build-docs", these ones have special commands and require their own section.
+Each section allows one to say what Python packages to instal, what commands should be run, how those commands can be modified in real time as well. 
 As with Ruff, tox is a [complicated tool and has a large manual](https://tox.wiki/en/4.23.2/config.html).
  
 **These are files you should not have to edit**
 
-## Workflows
+## GitHuB Actions aka Workflows
 
-Finally, but not least, we can have workflows that will allow running [pre-commit](https://pre-commit.com), [tox](https://tox.wiki/en/4.23.2/), or [nox](https://nox.thea.codes/en/stable/) for various environments while we commit or merge into git. 
+GitHub Actions is a system that allows people who work on GitHub to automatically run code in the cloud.
+To do this, configuration files are created in the `.github` folder: [.github/workflows/filename.yml](https://github.com/AST-Course/nm_lib/tree/master/.github/workflows).
 
-The workflow in `Github` is under [.github/workflows/filename.yml](https://github.com/AST-Course/nm_lib/tree/master/.github/workflows), whereas for `Gitlab` is a single file in main .gitlab-ci.yml
+If you are working on GitLab, the simplest configuration is one file at the top level called `.gitlab-ci.yml`.
 
-The workflow also works in blocks and allows the deployment of tools, run tox to test various environments, or pytest for unit tests.
+Going back to GitHub, the workflows are currently setup to run two separate jobs: [pre-commit](https://pre-commit.com) and [tox](https://tox.wiki/en/4.23.2/). 
+These ensure that changes made by a user or developer are checked to ensure at least a basic level of functionality.
+They are using by larger packages to ensure that any code changes don't break the existing codebase.  
 
-The workflow in nm_lib will deploy codestyle with tox. and then test evoriments as well as it is ready to run a unit test for [exercise 2](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_2b.ipynb). In this course, we will learn how to add unit tests in [exercise 2](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_2b.ipynb)
+Much like all configuration files, the layout of these files are also in blocks.
+They enable one to pick the operation system, the architecture to run on and what scripts or commands should be run in seriel.
+
+The workflows in `nm_lib` will check for any simple code issues using the `codestyle` environment within tox.
+It will also run the unit tests (functions which are designed to ensure that a block of code is working as expected), one of which is a test for [exercise 2](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_2b.ipynb).
+In this course, you will learn how to add unit tests via this exercise.
 
 There are other workflow and pipeline tools separated from Gitlab and Github, such as [Jenkins](https://www.jenkins.io). 
-
-
+Which should never be used as it is garbage software and when they die, they go to hell.
