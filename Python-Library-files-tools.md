@@ -27,6 +27,14 @@ Other files relate to running [pre-commit](https://pre-commit.com), [tox](https:
 [`ruff.toml`](https://github.com/AST-Course/nm_lib/blob/master/ruff.toml) to run the command-line tool that automates testing and standardizes multiple Python environments.
 (should I add more info on what is in there?)
 
+pre-commit will impose the codestyle and also find some minor possible bugs. This can be run every time before committing to Git by doing: 
+
+      pre-commit run . 
+
+similarly, this can be done with 
+      
+       tox -e codestyle
+
 ## Workflows
 
 Finally, but not least, we can have workflows that will allow running [pre-commit](https://pre-commit.com), [tox](https://tox.wiki/en/4.23.2/), or [nox](https://nox.thea.codes/en/stable/) for various environments while we commit or merge into git. 
