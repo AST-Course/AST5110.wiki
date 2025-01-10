@@ -60,8 +60,22 @@ Or you can run this tool via tox as well:
 ```
 
 For tox, the configuration file [`tox.ini`](https://github.com/AST-Course/nm_lib/blob/master/tox.ini) is broken into sections.
-The top section just describes the range of 
+The top section just describes the range of environment names which the user can list by doing:
 
+```console
+   $ tox -l
+```
+  
+Then you can run any of them by doing:
+
+```console
+   $ tox -e py312
+```
+
+The rest of the file is broken into sections which define the "base" environment, the one run when you try "py" or "py313" etc
+Then the other sections define the specially named ones like "codestyle" or "build-docs", these ones have special commands and require their own section.
+As with Ruff, tox is a [complicated tool and has a large manual](https://tox.wiki/en/4.23.2/config.html).
+ 
 **These are files you should not have to edit**
 
 ## Workflows
