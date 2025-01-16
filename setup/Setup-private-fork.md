@@ -87,7 +87,7 @@ and follow the prompt, installing GitHub CLI.
    ```bash
    git push -u origin main
    ```
-   Note: the branch name is \texttt{master} for `nm_lib` .
+   Note: the branch name is `master` for `nm_lib` .
 
 7. **Set Up the Upstream Remote (Optional)**:  
    ```bash
