@@ -69,7 +69,7 @@ See more instructions from [here](https://cli.github.com/).
 
 Yet again, you may not have `Homebrew` to use the command, and thus you can use the command below to install `Homebrew`:
    ```bash  
-   /bin/bash -c "\$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
    ```
 
 Note that you may need to add the path of `Homebrew` to your `$PATH`. Then you can run 
