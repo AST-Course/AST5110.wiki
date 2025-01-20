@@ -20,7 +20,6 @@ Diverse options are available to set up the environment, such as `Mamba`, `Minic
    ```bash
    pip install -e .
    ```
-   Note: \_\_init\_\_.py file should be edited correspondingly.
 
 4. **Import the Course Library:**
    To start using the course library, import it into your Python script or interactive environment, for instance, as follows:
