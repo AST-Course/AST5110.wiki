@@ -42,7 +42,7 @@ Below an example is given for setting up private forks of these two repositories
 
 1. **Clone the Public Repository via SSH**:  
    ```bash
-   git clone git@github.com:AST-Course/AST5110.git
+   git clone https://github.com/AST-Course/AST5110.git
    ```
 
 2. **Navigate to the Repository Directory**:  
