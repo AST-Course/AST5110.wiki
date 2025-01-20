@@ -119,4 +119,4 @@ $$s = \frac{\partial u}{\partial t}$$
 
 ### Optional exercise
 
-In ex_2a_analytical, Eq.(1) and Eq.(3) differ by their coefficients of the spatial derivative terms. When this coefficient depends on the variable $u$, the equation becomes nonlinear, but they are both hyperbolic. However, in astrophysical simulations, one usually needs to solve a system of PDEs, for example, magnetohydrodynamics (MHD) equations. Are MHD equations hyperbolic, or not? Try [ex_2c_MHD](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_2c_MHD.ipynb) and see what you find. 
+In ex_2a_analytical, Eq.(1) and Eq.(3) differ by their coefficients of the spatial derivative terms. When this coefficient depends on the variable $u$, the equation becomes nonlinear, but they are both hyperbolic. However, in astrophysical simulations, one usually needs to solve a system of PDEs, for example, magnetohydrodynamics (MHD) equations. Are MHD equations hyperbolic, or not? 
