@@ -14,7 +14,7 @@ Clone the [AST5110 Repository](https://github.com/AST-Course/AST5110/) by settin
 **Grant Access to Instructors:**
   1. Navigate to your private forked repository.
   2. Select "Settings" and then "Manage access."
-  3. Click "Invite a collaborator" and enter your instructors' GitHub usernames: `jumasy` and `AvijeetPrasad`.
+  3. Click "Invite a collaborator" and enter your instructors' GitHub usernames: `jumasy` and `a04051127`.
 
 ## Step 3: Protecting the Main Branch
 
