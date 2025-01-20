@@ -2,9 +2,9 @@
 
 ** To be updated **
 
-The following table lists the notebooks and concepts covered in the course. The notebooks are located in the `notebooks/` directory. The `nm_lib.py` file in the `nm_lib/` directory contains template functions you must complete and then use in your Jupyter Notebooks.
+The following table lists the notebooks and concepts covered in the course. The notebooks are located in the `notebooks/` directory. The `nm_lib_ex_X.py` files in the [nm_lib/nm_lib/nm_ex](https://github.com/AST-Course/nm_lib/tree/master/nm_lib/nm_ex) directory contains template functions you must complete and then use in your Jupyter Notebooks.
 
-| Jupyter Notebook | Related Wiki Topics | nm_lib.py Functions|
+| Jupyter Notebook | Related Wiki Topics | Functions|
 |---|---|---|
 | ex_1.ipynb | Discretization | deriv_dnw,deriv_4tho |
 | ex_1_ext.ipynb | Numerical order | order_conv |
