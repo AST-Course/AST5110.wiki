@@ -23,7 +23,7 @@ Based on knowledge of linear algebra, we know that the value of the discriminant
 
 ### 1.2 Examples
 
-#### 1.1.1 Hyperbolic eq. (wave eq.)
+#### 1.2.1 Hyperbolic eq. (wave eq.)
 
 The following is the typical example of a 1D hyperbolic eq., i.e., wave eq.
 
@@ -31,7 +31,7 @@ $$\frac{\partial^2 u}{\partial t^2} = v^2 \frac{\partial^2 u}{\partial x^2} \tag
 
 Where $v = const$ is the velocity of wave propagation.  
 
-#### 1.1.2 Parabolic eq. (diffusion eq.)
+#### 1.2.2 Parabolic eq. (diffusion eq.)
 
 The prototypical parabolic equation is the so-called diffusion equation:
 
@@ -39,7 +39,7 @@ $$\frac{\partial u}{\partial t} = \frac{\partial}{\partial x} \left(D \frac{\par
 
 Where $D$ is the diffusion coefficient.
 
-#### 1.1.3 Elliptic eq. (Poisson eq.)
+#### 1.2.3 Elliptic eq. (Poisson eq.)
 
 Finally, the prototypical elliptic eq. is the Poisson eq.
 
