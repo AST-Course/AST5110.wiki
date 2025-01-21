@@ -42,7 +42,7 @@ Note: Here we assume the distances between all pairs of grid points are constant
 
 ## 3. A case with a higher order of approximation (analytical proof)
 
-The finite-difference formula used so far is simple and friendly. Still, it is too poor in many cases: having a quadratic convergence rate (i.e., with the error decreasing as $(\Delta x)^2$) is often insufficient. Therefore, in many numerical codes, high-order spatial differentiation is used: derivation (and interpolation) formulas have been used that approach the exact value with a convergence rate proportional to $(\Delta x)^4$ or even $(\Delta x)^6$.
+The finite-difference formula used so far is simple and friendly. Still, it is too poor in many cases: having a quadratic convergence rate (i.e., with the error decreasing as $(\Delta x)^2$) is often insufficient. Therefore, in many numerical codes, high-order spatial differentiation is used: derivation (and interpolation) formulas have been used that approach the exact value with a convergence rate proportional to $(\Delta x)^4$ or even $(\Delta x)^6$.
 
 In [ex_1](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_1.ipynb), we would like to check one of those formulae. We would like to find one such higher-order formula using the same grid and function discretization used so far. Then, using Taylor expansion formulas like Equations (4) and (5) not only for $f(x_i)$, $f(x_{i+1})$, but also for $f(x_{i+2})$, $f(x_{i−1})$, and keeping terms up to $O[(\Delta x)^5]$, conclude, through the elimination of terms between them, that:
 
