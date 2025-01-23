@@ -8,7 +8,7 @@ $$ u^n_j = \xi^n e^{ikj \Delta x}, \tag{1} $$
 
 where $k$ is a real spatial wavenumber (which can have any value) and $\xi = \xi(k)$ is a complex number that depends on $k$. The key fact is that the time dependence of a single eigenmode is nothing more than successive integer powers of the complex number $\xi$. Therefore, the difference equations are unstable (have exponentially growing modes) if $|\xi(k)| > 1$ for _some_ $k$. The number is called the amplification _factor_ at a given wavenumber $k$.
 
-Exercise [Ex 4](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_4.ipynb) is meant to deduce the Courant-Friedrichs-Lewy (CFL) condition stability for the FTFS method.
+Exercise [Ex 4](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_4.ipynb) is meant to deduce the Courant-Friedrichs-Lewy (CFL) condition stability for the FTCS and Lax methods.
 
 In section [PDE classification](https://github.com/AST-Course/AST5110/wiki/Introduction-to-PDEs-and-classifications), we classified the PDEs in different ways accordingly, if it is a numerical or mathematical approach. Here, we will subclassify the Cauchy problems of PDEs according to their result from applying von Neumann's stability analysis.
 
