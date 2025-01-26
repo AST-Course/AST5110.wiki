@@ -1,6 +1,10 @@
-Rieman problem is of great interest for several reasons. Its analytical solution provides a good test for any numerical codes. More generally, its self-similar or self-preserving solution allows having a unique variable ($x/t$) instead of $x$ and $t$ separately. It provides a great example of waves and shocks. Therefore, Riemann's methods improve both waves (characteristics) and non-smooth waves (shocks and contacts). The literature is very extended; here, I pretend to provide a small sample and an idea of those methods. 
+A Riemann problem is an initial value problem involving one or a system of hyperbolic PDEs, with piecewise constant initial data separated by one discontinuity. A Riemann problem are solved using Riemann solvers. 
 
-The exact solutions of Riemann solvers are too expensive for many applications. Therefore, the non-linear flux functions are replaced by locally linearized approximate flux functions. There are many options, and here we provide a single example. 
+Riemann problem and Riemann solvers are of great interest for various reasons. Riemann problem, while being simplified and idealized, can describe the foundamental behaviors (e.g. shock wave) of various hyperbolic PDEs, and thus Riemann solvers can be used for a wide range of topics. In this course we have introduced several finite-difference methods, which are efficient and whose properties may be rigorously analyzed. Riemann solvers are relatively complicated, but they can be flexible for unstructured discretization, e.g. unstructured finite volume method and smooth particle hydrodynamics.
+
+Moreover, Riemann problem's analytical solutions provide good tests for any numerical codes. More generally, its self-similar or self-preserving solution allows having a unique variable ($x/t$) instead of $x$ and $t$ separately. Therefore, Riemann solvers may improve both waves (characteristics) and non-smooth waves (shocks and contacts), which can be advantageous for solving complex problems. The literature is very extended and involves extensive knowledge in mathematics and physics [1]. However, the simple examples below provide the most basic and important idea of Riemann solvers. 
+
+The __exact__ solutions of Riemann solvers are too expensive for many applications. Therefore, the non-linear flux functions are replaced by locally linearized approximate flux functions. There are many options, and here we provide a single example. 
 
 ## Three-wave approximate method (secant and tangent lines): 
 
@@ -20,7 +24,7 @@ where
 
 $a(u_{RL}) = \frac{f(u_R)-f(u_L)}{u_R-u_L}$
 
-Roe's method finds a linear solution of the above in the Euler eq.
+Roe's method finds a linear solution of the above in the Euler equations, which describe hydrodynamics problems.
 
 ## One-wave approximate method: 
 
@@ -54,6 +58,7 @@ And there is no simple way to choose between the three speeds. So we usually def
 You may test your own Riemann solver in [ex_4b](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_4b.ipynb), and also compare the Riemann solver with the conservative finite-difference discretization in [Conservative](https://github.com/AST-Course/AST5110/wiki/Conservative). 
 
 
+##
 
-
+[1] E. F. Toro, Riemann Solvers and Numerical Methods for Fluid Dynamics, 3rd Edition, Springer, 2009.
 
