@@ -9,7 +9,7 @@ $$
 Let's consider Burger's equation with discontinuous initial data
 
 $$
-\frac{\partial u}{\partial t} = \frac{\partial (u^2/2)}{\partial x} = 0
+\frac{\partial u}{\partial t} = \frac{\partial (u^2/2)}{\partial x}
 $$
 
 It can be discretized by the upwind conservative method.
