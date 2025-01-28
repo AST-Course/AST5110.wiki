@@ -16,7 +16,7 @@ $$u(r,t)=u_0(1+\chi t)^{-\frac{s}{sn+2}} \left(1-\frac{r^2}{R^2(t)} \right)^{\fr
 
 for $r < R(t)$, and 0 otherwise, where
 
-$$R(t)= R_0(1+\chi t)^{\frac{1}{sn+2}}, \quad \chi=\frac{sn+2}{n}\frac{2D(T_0)}{R_0} $$
+$$R(t)= R_0(1+\chi t)^{\frac{1}{sn+2}}, \quad \chi=\frac{sn+2}{n}\cdot\frac{2D(T_0)}{R_0} $$
 
 For the one-dimensional linear equation, the solution becomes 
 
