@@ -30,3 +30,5 @@ where $R_{\sigma}(t)$ is the standard deviation of the Gaussian distribution. Th
 [2] [Furuseth, S. V., Cherry, G., & Martínez-Sykora, J. 2024, A&A, 659, A186](https://doi.org/10.1051/0004-6361/202451707)
 
 [3] [Moreno-Insertis, F., Nóbrega-Siverio, D., Priest, E. R., & Hood, A. W. 2022, A&A, 662, A42](https://www.aanda.org/articles/aa/pdf/2022/06/aa41449-21.pdf)
+
+[4] [Furuseth, S. V., Cherry, G., Martinez-Sykora, J.](https://ui.adsabs.harvard.edu/abs/2024A%26A...691A..79F/abstract)
