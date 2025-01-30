@@ -18,7 +18,7 @@ which is a second-order PDE, and where $a$, $b$, and $c$ are all constants (to b
 
 3. if $b^2-4ac<0$, the PDE is an elliptic PDE.
 
-Based on knowledge of linear algebra, we know that the value of the discriminant also tells if a matrix has real eigenvalues. $b^2-4ac>0$ means that the hyperbolic PDE has two families of characteristic curves, and $b^2-4ac>0$ means that the parabolic PDE has a family of characteristic curves. On the other hand, an elliptic PDE has no characteristics.
+Based on knowledge of linear algebra, we know that the value of the discriminant also tells if a matrix has real eigenvalues. $b^2-4ac>0$ means that the hyperbolic PDE has two families of characteristic curves, and $b^2-4ac=0$ means that the parabolic PDE has a family of characteristic curves. On the other hand, an elliptic PDE has no characteristics.
 
 
 ### 1.2 Examples
