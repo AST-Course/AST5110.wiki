@@ -19,7 +19,7 @@ $$\left(\frac{De}{Dt}\right) + (p+Q)\left[ \frac{D(1/\rho)}{Dt}\right] = q$$
 
 where $q$ is the energy input per unit mass from "external" sources (_e.g._, from radiation, conduction, or joule heating) and $Q$ is the equivalent viscous pressure given by
 
-$$Q = - \frac{4}{3}\nu'\left(\frac{\partial^2 u}{\partial x^2}\right)$$
+$$Q = - \frac{4}{3}\nu'\left(\frac{\partial u}{\partial x}\right)^2$$
 
 One possibility would be to use a large value of $\nu$, chosen such that the artificial _mean free path_ $\lambda$ would be of order with the grid spacing $\Delta x$. This is not a good procedure, however, since the shock thickness, for a given $\lambda$, is inversely proportional to its strength, and we would obtain sharp, strong shocks, but weak shocks would be spread over many grid points. In addition, such a large viscosity would spuriously reduce the Reynolds number of the flow in regions devoid of shocks and degrade the overall solution's quality. Von Neumann and Richtmyer came up with a _non-linear_ artificial viscosity that is large in shocks but very small otherwise. In particular, they use a $Q$ that is _quadratic_ in the rate of shear:
 
