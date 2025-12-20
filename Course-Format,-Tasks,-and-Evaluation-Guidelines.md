@@ -23,6 +23,7 @@ Given the nature of coding, errors and bugs are expected. Each task submission w
 In addition to the required tasks, there are “optional tasks”:
 
 •	PhD students (AST9110): Completion of optional tasks is mandatory. The course is evaluated on a pass/fail basis.
+
 •	Master’s students (AST5110): Optional tasks are not required, but completing them can enhance final grades.
 
 This approach ensures all students meet a minimum standard, while offering opportunities for those seeking a deeper or broader understanding.
@@ -31,11 +32,17 @@ This approach ensures all students meet a minimum standard, while offering oppor
 
 Tasks will cover:
 •	Function discretization and convergence analysis
+
 •	Stability assessment using Burger’s equation and different spatial derivatives
+
 •	Time advancement methods and validation tests
+
 •	Introduction of a Continuous Integration (CI) pipeline for reliability
+
 •	Von Neumann stability analysis to determine timestep constraints
+
 •	Implementation of explicit, semi-implicit, and implicit schemes
+
 •	Operator splitting and numerical methods for diffusive terms
 
 All tasks build toward preparing students for the mini-project.
@@ -45,6 +52,7 @@ All tasks build toward preparing students for the mini-project.
 The mini-project begins with all students implementing a basic one-dimensional hydrodynamic (HD) code from scratch, tested using a Sod shock tube. From this common foundation, students can tailor their projects according to their interests by:
 
 •	Extending to higher dimensions (2D or 3D)
+
 •	Adding new physics (e.g., thermal conduction, radiation, ionization, recombination)
 
 Students are encouraged to align the mini-project with their master’s or PhD research interests when applicable. The mini-project offers opportunities for optional enhancements, such as incorporating additional physical processes or conducting numerical experiments.
@@ -54,7 +62,9 @@ Students are encouraged to align the mini-project with their master’s or PhD r
 Throughout the course, students will:
 
 •	Develop skills in operator splitting and stability analysis
+
 •	Implement and validate hydrodynamic models, particularly in stellar and solar atmospheric contexts
+
 •	Adapt models to broader astrophysical scenarios upon request
 
 ## Peer-to-Peer Learning
@@ -70,9 +80,12 @@ The course will primarily use Python for all tasks and projects. While students 
 Two Git repositories will support the coursework:
 
 •	nm_lib: A Python library where students will contribute their functions.
+
 •	Notebooks Repository: Contains Jupyter Notebooks organized into:
-o	Notebooks/ – Exercises, examples, and projects
-o	AST5110.wiki/ – Comprehensive documentation on course topics
+
+    o	Notebooks/ – Exercises, examples, and projects
+
+    o	AST5110.wiki/ – Comprehensive documentation on course topics
 
 Students will also gain practical experience with version control systems, including Git workflows (commits, branches, merge requests) and continuous integration testing.
 
@@ -106,7 +119,9 @@ Students uncomfortable with public presentations may request a private session w
 While flexibility is built into the course to accommodate the complexity of coding and debugging, an ideal timeline is as follows:
 
 •	Within two months after lectures: Completion of required tasks
+
 •	Until three weeks before final presentations: Optional tasks can continue
+
 •	Final week of the course: Student presentations. I expect to be on-site. 
 
 Attendance at all presentations is encouraged. Any scheduling conflicts should be communicated in advance for alternative arrangements.
@@ -118,6 +133,7 @@ After each presentation, students will receive immediate feedback and their prel
 The grading criteria are as follows:
 
 •	C/D grade: This is the very minimum to pass the course. Completion of required tasks and the basic mini-project (1D HD code fully validated).
+
 •	B/A grade: Completion of optional tasks and/or an extended mini-project, demonstrating a deeper understanding and more advanced skills.
 
 Evaluation will consider the tasks, final project, oral presentation, quality of code, validation efforts, and depth of analysis. Students will be assessed individually based on their unique project development and contributions. The tasks can contribute 30% to the score, and the project 70%. Consequently, having all tasks (optional included), but only the minimum for the project, is good enough for a B. The miniproject can do an A by itself, has proven to go beyond the minimum, understood the theory, and applied it to the project. Having both: some of the optionals and expanding on the mini-project will help reach grade A. 
