@@ -89,6 +89,51 @@ Two Git repositories will support the coursework:
 
 Students will also gain practical experience with version control systems, including Git workflows (commits, branches, merge requests) and continuous integration testing.
 
+### Guidelines for the Responsible Use of AI Tools
+
+We encourage students to complete all tasks and projects with minimal reliance on AI tools. The primary goal of this course is to develop your own understanding, reasoning, and problem-solving skills.
+
+AI tools may be used in a limited and responsible way, for example to:
+
+•   Improve code readability and presentation (clean formatting, comments).
+
+•   Assist with documentation.
+
+•   Help debug code or improve efficiency.
+
+•   Clarify concepts after you have made a genuine attempt on your own.
+
+When using AI tools, you must follow the guidelines below:
+
+1) Attempt First: Always attempt to solve the problem yourself before consulting any AI tool. This ensures active learning and helps you identify what you truly understand and where you need help.
+
+2) Seek Understanding, Not Answers:  Use AI tools to understand the motivation, intuition, or reasoning behind a method or approach—not just to obtain a final answer or a ready-made solution.
+
+3) Verify and Supervise: AI tools can make mistakes. You are fully responsible for all submitted work. Always verify results, check correctness, and critically evaluate any information or code generated.
+
+4) Focus on Logic and Concepts: Your priority should be understanding the underlying logic, assumptions, and methodology. If you cannot explain your solution clearly, then AI has been overused.
+
+5) Transparency and Attribution: You must clearly report where, how, and which AI tools were used in each exercise or project. Lack of transparency may be treated as academic misconduct.
+
+#### Final Presentation Requirement: 
+
+At the end of the course, you will deliver a presentation that must clearly demonstrate your personal understanding of the course material. You should be able to:
+•  Explain your methods and design choices.
+
+•  Justify your results.
+
+•  Answer conceptual questions without relying on AI assistance.
+
+The presentation will be a key component in assessing whether the work reflects genuine learning rather than AI-generated output.
+
+#### Additional Advice (Optional but Recommended):
+
+•  Treat AI as a supporting assistant, not a replacement for thinking.
+
+•  If you use AI, ask yourself: Could I explain this solution step-by-step without help?
+
+•  Overuse of AI may negatively impact your learning and performance in assessments that require independent reasoning.
+
 ## Task Submission and Revisions
 
 Students will have multiple opportunities to demonstrate their understanding of the tasks. This can be through brief written descriptions, discussions during tutorials, or summaries in the final presentation. If something has been discussed and I find it relevant, I will suggest adding it to the written description of the tasks so that it gets reflected in what they have shown.
