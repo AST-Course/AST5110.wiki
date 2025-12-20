@@ -1,12 +1,12 @@
 In this document, I provide a detailed overview of the assessments and evaluations for the course. The purpose of this document is to familiarize students with the course structure, which differs from many traditional formats, and to explain the motivation behind the chosen teaching and evaluation methods.
 
-## Course Structure
+# Course Structure
 
 The course is organized around two primary components:
 1.	Tasks
 2.	Mini-Project
 
-### Format of Lectures and Tutorials
+## Format of Lectures and Tutorials
 
 As an adjunct professor based in the United States, I have adapted the course structure to accommodate the geographic distance. The lectures will be performed on-site intensively over a two-week period, with sessions lasting 3–4 hours each day, during which we will cover both theoretical material and practical tasks.
 
@@ -14,7 +14,7 @@ Following this period, students will engage in weekly small-group meetings (30 m
 
 Students are not expected to complete the tasks during the initial two-week lecture period. Task completion may extend over several months. To support this process, I may organize an additional longer Zoom session midway through the semester to revisit and reinforce the second half of the tasks if requested.
 
-## Tasks
+# Tasks
 
 To proceed to the mini-project assessment, students must successfully complete a minimum number of required tasks. The tasks are designed as "trial-and-error" exercises to deepen understanding of the underlying theory through practical coding challenges.
 
@@ -28,7 +28,7 @@ In addition to the required tasks, there are “optional tasks”:
 
 This approach ensures all students meet a minimum standard, while offering opportunities for those seeking a deeper or broader understanding.
 
-### Task Content Overview
+## Task Content Overview
 
 Tasks will cover:
 •	Function discretization and convergence analysis
@@ -47,7 +47,7 @@ Tasks will cover:
 
 All tasks build toward preparing students for the mini-project.
 
-## Mini-Project
+# Mini-Project
 
 The mini-project begins with all students implementing a basic one-dimensional hydrodynamic (HD) code from scratch, tested using a Sod shock tube. From this common foundation, students can tailor their projects according to their interests by:
 
@@ -57,7 +57,7 @@ The mini-project begins with all students implementing a basic one-dimensional h
 
 Students are encouraged to align the mini-project with their master’s or PhD research interests when applicable. The mini-project offers opportunities for optional enhancements, such as incorporating additional physical processes or conducting numerical experiments.
 
-### Curriculum Focus
+## Curriculum Focus
 
 Throughout the course, students will:
 
@@ -67,13 +67,13 @@ Throughout the course, students will:
 
 •	Adapt models to broader astrophysical scenarios upon request
 
-## Peer-to-Peer Learning
+# Peer-to-Peer Learning and AI tools
 
 Collaboration among students is strongly encouraged. Sharing experiences, discussing challenges, and exploring different approaches to coding and analysis are integral to the learning process. Group meetings will occasionally feature student-led presentations to showcase diverse solutions and foster peer learning.
 
 The final presentation also serves as a platform for students to share their work and gain exposure to different project implementations and problem-solving strategies.
 
-### Course Materials and Tools
+## Course Materials and Tools
 
 The course will primarily use Python for all tasks and projects. While students are permitted to use other programming languages, doing so may require additional effort and coordination.
 
@@ -89,7 +89,7 @@ Two Git repositories will support the coursework:
 
 Students will also gain practical experience with version control systems, including Git workflows (commits, branches, merge requests) and continuous integration testing.
 
-### Guidelines for the Responsible Use of AI Tools
+## Guidelines for the Responsible Use of AI Tools
 
 We encourage students to complete all tasks and projects with minimal reliance on AI tools. The primary goal of this course is to develop your own understanding, reasoning, and problem-solving skills.
 
@@ -115,9 +115,10 @@ When using AI tools, you must follow the guidelines below:
 
 5) Transparency and Attribution: You must clearly report where, how, and which AI tools were used in each exercise or project. Lack of transparency may be treated as academic misconduct.
 
-#### Final Presentation Requirement: 
+### Final Presentation Requirement: 
 
 At the end of the course, you will deliver a presentation that must clearly demonstrate your personal understanding of the course material. You should be able to:
+
 •  Explain your methods and design choices.
 
 •  Justify your results.
@@ -126,7 +127,7 @@ At the end of the course, you will deliver a presentation that must clearly demo
 
 The presentation will be a key component in assessing whether the work reflects genuine learning rather than AI-generated output.
 
-#### Additional Advice (Optional but Recommended):
+### Additional Advice (Optional but Recommended):
 
 •  Treat AI as a supporting assistant, not a replacement for thinking.
 
@@ -134,13 +135,13 @@ The presentation will be a key component in assessing whether the work reflects 
 
 •  Overuse of AI may negatively impact your learning and performance in assessments that require independent reasoning.
 
-## Task Submission and Revisions
+# Task Submission and Revisions
 
 Students will have multiple opportunities to demonstrate their understanding of the tasks. This can be through brief written descriptions, discussions during tutorials, or summaries in the final presentation. If something has been discussed and I find it relevant, I will suggest adding it to the written description of the tasks so that it gets reflected in what they have shown.
 
 The connection between tasks and the mini-project is important: progress in tasks will build on understanding and adding material to the mini-project. Students will iterate on their submissions until the minimum level of comprehension and correctness is achieved.
 
-## Final Presentation
+# Final Presentation
 
 Students will present their mini-projects in a public seminar attended by their peers. The presentation will not only summarize their work but also expose others to different approaches and project variations.
 
@@ -150,16 +151,22 @@ and answers will not be part of the final evaluation. Still, they are meant to h
 The presentation format should ideally include:
 
 1.	Table of contents
+
 2.	Overview of selected tasks: if interested in sharing some of them. 
+
 3.	Presentation of relevant equations: The best way to understand what is in any numerical code is to look at the equations and see if physical processes are included.  
+
 4.	Code structure and design: Each student may have a very different implementation, some may use a stateful class, others simple stateless functions called in a pipeline.
+
 5.	Numerical schemes and techniques employed
+
 6.	Testing and validation strategies: Share your experience with how you test, report bugs, and provide solutions if successful. You are also welcome to present cases where you did not find the solution. 
+
 7.	Simulation analysis and applications
 
 Students uncomfortable with public presentations may request a private session with the instructor and assistant teacher or submit a self-contained slide presentation accompanied by the relevant code and results.
 
-## Timeline and Deadlines
+# Timeline and Deadlines
 
 While flexibility is built into the course to accommodate the complexity of coding and debugging, an ideal timeline is as follows:
 
@@ -173,7 +180,7 @@ Attendance at all presentations is encouraged. Any scheduling conflicts should b
 
 After each presentation, students will receive immediate feedback and their preliminary evaluation.
 
-## Evaluation
+# Evaluation
 
 The grading criteria are as follows:
 
