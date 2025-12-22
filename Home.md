@@ -56,8 +56,8 @@ The course contains two repositories and a wiki. This repository is organized in
 
 - [AST5110: Course Overview](https://www.uio.no/studier/emner/matnat/astro/AST5110/index-eng.html)
 - [Course Wiki](https://github.com/AST-Course/AST5110/wiki)
-- [Course Repository](https://github.com/AST-Course/AST5110)
-- [Course Repository](https://github.com/AST-Course/nm_lib)
+- [Course Notebooks](https://github.com/AST-Course/AST5110)
+- [Course library](https://github.com/AST-Course/nm_lib)
 
 
 ## Further Reading
