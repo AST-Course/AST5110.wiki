@@ -3,27 +3,28 @@
 
 This page provides an overview of the **Jupyter Notebooks** included in this course and the corresponding numerical concepts and functions you are expected to implement in the library (`nm_lib`).  
 The notebooks are located in the `notebooks/` directory of the course repository.  
-The template functions that you must complete are in the [nm_lib/nm_lib/nm_ex](https://github.com/AST-Course/nm_lib/tree/master/nm_lib/nm_ex) directory and are referenced below. :contentReference[oaicite:0]{index=0}
+The template functions that you must complete are in the [nm_lib/nm_lib/nm_ex](https://github.com/AST-Course/nm_lib/tree/master/nm_lib/nm_ex) directory and are referenced below.
 
 ---
 
 ## Overview Table
 
-| **Notebook** | **Related Concept(s)** | **nm_lib File(s)** | **Functions to Implement** |
-|--------------|------------------------|---------------------|----------------------------|
-| `ex_1.ipynb` | Discretization | `nm_lib_ex_1.py` | `deriv_fwd`, `deriv_4tho` |
-| `ex_1_ext.ipynb` | Numerical order and convergence | `nm_lib_ex_1.py` | `deriv_cent`, `order_conv` |
-| `ex_2a_analytical.ipynb` | Characteristics of PDEs | _None_ | _None_ |
-| `ex_2b.ipynb` | Discretization and simple advection | `nm_lib_ex_2.py` | `step_adv_burgers`, `evolv_adv_burgers`, `cfl_adv_burger` |
-| `ex_3.ipynb` | Staggered mesh and stability | `nm_lib_ex_3.py` | `step_uadv_burgers`, `evolv_uadv_burgers`, `deriv_bck` |
-| `ex_4.ipynb` | Stability analysis | `nm_lib_ex_4.py` | `evolv_Lax_uadv_burgers` |
-| `ex_4b.ipynb` | Conservative schemes | _None specified_ | _None specified_ |
-| `ex_5.ipynb` | Implicit methods | `nm_lib_ex_5.py` | `step_diff_burgers`, `cfl_diff_burger`, `Newton_Raphson`, `jacobian`, `taui_sts`, `evol_sts` |
-| `ex_6.ipynb` | Operator splitting | `nm_lib_ex_6.py` | `ops_Lax_LL_Add`, `ops_Lax_LL_Lie`, `ops_Lax_LL_Strang`, `hyman_pred`, `hyman_corr` |
-| `project.ipynb` | Project combining multiple topics: flux limiters, staggered mesh, hyper-diffusive methods, Riemann solvers | _Various_ | _See notebook instructions_ |
+| **Notebook** | **Link** | **Related Concept(s)** | **nm_lib Module & Link** | **Functions to Implement** |
+|--------------|----------|------------------------|---------------------------|----------------------------|
+| Exercise 1 | [ex_1.ipynb](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_1.ipynb) | Discretization | [`nm_lib_ex_1.py`](https://github.com/AST-Course/AST5110/blob/main/nm_lib/nm_lib_ex_1.py) | `deriv_fwd`, `deriv_4tho` |
+| Exercise 1 Extended | [ex_1_ext.ipynb](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_1_ext.ipynb) | Convergence & Order | [`nm_lib_ex_1.py`](https://github.com/AST-Course/AST5110/blob/main/nm_lib/nm_lib_ex_1.py) | `deriv_cent`, `order_conv` |
+| Analytics for PDEs | [ex_2a_analytical.ipynb](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_2a_analytical.ipynb) | PDE Characteristics | _None_ | _None_ |
+| Burgers’ Advection | [ex_2b.ipynb](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_2b.ipynb) | Advection Scheme | [`nm_lib_ex_2.py`](https://github.com/AST-Course/AST5110/blob/main/nm_lib/nm_lib_ex_2.py) | `step_adv_burgers`, `evolv_adv_burgers`, `cfl_adv_burger` |
+| First Numerical Simulation | [ex_3.ipynb](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_3.ipynb) | Mesh & Stability | [`nm_lib_ex_3.py`](https://github.com/AST-Course/AST5110/blob/main/nm_lib/nm_lib_ex_3.py) | `step_uadv_burgers`, `evolv_uadv_burgers`, `deriv_bck`, `deriv_cent`, `deriv_upw` |
+| Stability & Lax Scheme | [ex_4.ipynb](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_4.ipynb) | Stability Analysis | [`nm_lib_ex_4.py`](https://github.com/AST-Course/AST5110/blob/main/nm_lib/nm_lib_ex_4.py) | `evolv_Lax_uadv_burgers` |
+| Conservative Methods (optional) | [ex_4b.ipynb](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_4b.ipynb) | Conservation Schemes | _None specified_ | _See notebook_ |
+| Implicit Methods | [ex_5.ipynb](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_5.ipynb) | Implicit Time Integration | [`nm_lib_ex_5.py`](https://github.com/AST-Course/AST5110/blob/main/nm_lib/nm_lib_ex_5.py) | `step_diff_burgers`, `cfl_diff_burger`, `Newton_Raphson`, `jacobian`, `taui_sts`, `evol_sts` |
+| Operator Splitting | [ex_6.ipynb](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_6.ipynb) | Operator Splitting | [`nm_lib_ex_6.py`](https://github.com/AST-Course/AST5110/blob/main/nm_lib/nm_lib_ex_6.py) | `ops_Lax_LL_Add`, `ops_Lax_LL_Lie`, `ops_Lax_LL_Strang`, `hyman_pred`, `hyman_corr` |
+| Final Project | [project.ipynb](https://github.com/AST-Course/AST5110/blob/main/notebooks/project.ipynb) | Combined Methods | _Various modules_ | See project instructions |
 
 
-The table lists each Jupyter Notebook, the main numerical concepts it illustrates, the corresponding Python files in the course library, and the functions students are expected to implement and use. :contentReference[oaicite:1]{index=1}
+
+The table lists each Jupyter Notebook, the main numerical concepts it illustrates, the corresponding Python files in the course library, and the functions students are expected to implement and use.
 
 
 ---
