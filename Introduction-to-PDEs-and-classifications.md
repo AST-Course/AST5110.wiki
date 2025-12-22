@@ -64,6 +64,7 @@ Examples:
 The order of the equation influences both its mathematical properties and the numerical discretization required.
 
 ---
+
 ## 1. Classification of Second-Order PDEs
 
 Second-order linear PDEs can be classified based on the coefficients of their second-derivative terms.
@@ -73,7 +74,7 @@ $$ A\frac{\partial^2 u}{\partial x^2} + B\frac{\partial^2 u}{\partial x\partial 
 
 which is a second-order PDE, and where $A$, $B$, and $C$ are all constants (to be linear). Note that here $x$ and $y$ can be any variables, including time. To determine what type the PDE is, The classification depends on the discriminant:
 
-$$ D = B^2 - 4AC $$  
+$$D = B^2 - 4AC$$  
 
 ---
 
@@ -88,6 +89,7 @@ Properties:
 - No real characteristic curves
 - Boundary conditions are required everywhere
 - Solutions are typically smooth
+- Numerical Methods: iterative solvers, relaxation methods
 
 Elliptic PDEs often arise in gravitational and electrostatic problems. The prototypical elliptic eq. is the Poisson eq.
 
@@ -108,6 +110,7 @@ Properties:
 - One characteristic direction
 - Strong smoothing behavior
 - Time evolution requires initial conditions
+- Numerical Methods: explicit or implicit time integration, diffusion operators
 
 Parabolic PDEs place strong constraints on numerical stability.
 
@@ -124,34 +127,37 @@ Properties:
 - Real characteristic curves
 - Finite signal propagation speed
 - Discontinuities can form
+- Numerical Methods: onservative schemes, Riemann solvers, flux limiters
 
 Hyperbolic PDEs require special numerical methods to handle shocks and steep gradients.
 
 ---
 
-# 1.3 Mathematical Classification of the various terms in the PDEs
+# 2. Mathematical Classification of the various terms in the PDEs
 
 One can also separate individual terms in the PDEs. These terms can be treated with different numerical techniques since they typically have very different properties and stiffness. See [Operator Splitting](https://github.com/AST-Course/AST5110/wiki/Operator-splitting) for corresponding numerical solutions.
 
-#### 1.3.1 Linear or source (or sink) terms
+## 2.1 Linear or source (or sink) terms
 
 Source (or sink) terms do not have spatial derivatives and depend on the variable that needs to be advanced in time. Some examples are ionization and recombination, chemical reactions, and collisional terms. This term can be very stiff, and often implicit methods can be easily implemented.
 
-#### 1.3.2 Advection terms
+## 2.2 Advection terms
 
 Advection or convection terms are single derivatives ($\frac{\partial u}{\partial x}$). Often solved explicitly, and the CFL condition originally comes from this term.
 
-#### 1.3.3 Diffusive terms
+#### 2.3 Diffusive terms
 
 Diffusive terms are double derivatives ($\frac{\partial D \partial u}{\partial x^2}$), where $D$ is the diffusive coefficient). Some examples are thermal conduction or ohmic diffusion. Often solved explicitly, and the CFL condition originally comes from this term.
 
 Sometimes, some terms are tough to put in this classification and are a combination or mix of several. For instance, the Hall term and ambipolar diffusion (also known as Pedersen resistivity).
 
-## 2 Computational Classification
+---
+
+# 3 Computational Classification
 
 Computationally, the previous classification is not very meaningful. Therefore, the best is to classify in propagating and static functions.
 
-### 2.1 Initial value (Cauchy) problems  
+### 3.1 Initial value (Cauchy) problems  
 
 The equations describe how the information $u(x,t)$ propagates forward in time. Those equations require that the information $u$ is given at some initial time ($t_0$) for all $x$. This is exemplified in the following figure.
 
@@ -159,7 +165,7 @@ The equations describe how the information $u(x,t)$ propagates forward in time. 
 
 In the figure, initial values are given on a one-time slice, and it is desired to advance the solution in time, successive computing rows of open dots in the direction shown by the arrows. Boundary conditions at each row's left and right edges ($\bigotimes$) must also be supplied, but only one row at a time. Only one, or a few, previous rows need to be maintained in memory. Note Eq. 1 and 2 are part of this classification.
 
-### 2.2 Boundary problems  
+### 3.2 Boundary problems  
 
 Single _static_ functions $u(x,y)$ satisfy the equation within some $(x,y)$ region of interest. These require some desired behavior on the boundary of the region of interest. This is exemplified in the following figure.
 
@@ -202,3 +208,13 @@ $$s = \frac{\partial u}{\partial t}$$
 ### Optional exercise
 
 In ex_2a_analytical, Eq.(1) and Eq.(3) differ by their coefficients of the spatial derivative terms. When this coefficient depends on the variable $u$, the equation becomes nonlinear, but they are both hyperbolic. However, in astrophysical simulations, one usually needs to solve a system of PDEs, for example, magnetohydrodynamics (MHD) equations. Are MHD equations hyperbolic, or not? 
+
+
+---
+
+## Key Points
+
+- PDEs describe spatially and temporally varying physical systems
+- Classification into elliptic, parabolic, and hyperbolic equations is fundamental
+- PDE type determines solution behavior and numerical strategy
+- Most astrophysical PDEs require numerical solutions
