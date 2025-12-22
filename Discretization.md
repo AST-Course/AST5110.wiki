@@ -34,15 +34,49 @@ The pairs of points in the sample are: $(x_0, h_0), (x_1, h_1), ..., (x_i, h_i),
 
 Derivatives are approximated using finite differences.
 
-The simplest way to calculate a numerical approximation for the derivative of that function at the intermediate points $x_{i+1/2} = (x_i+x_{i+1})/2$ is through the quotients of _first differences_, i.e.:
+The simplest ways to calculate a numerical approximation for the derivative of that function are approximated using finite differences quotients of _first differences_. These simple examples include:
 
-$$\frac{h_{i+1} − h_i}{x_{i+1} − x_i}  \tag{1}$$
+### Forward Difference
 
-Let us call $(\Delta x_i) = x_{i+1}−x_i$ and $(\Delta h_i) = h_{i+1}−h_i.$ Through a Taylor expansion, it is easy to check that the derivative at $x_{i+1/2}$ equals the ratio (1) plus a rest term of order $(\Delta x_i)^2$. The rest tends to zero when the sampling becomes infinitely good:
+\[
+\left.\frac{\partial h}{\partial x}\right|_i
+\approx
+\frac{h_{i+1} - h_i}{\Delta x}
+\]
+
+### Backward Difference
+
+\[
+\left.\frac{\partial h}{\partial x}\right|_i
+\approx
+\frac{h_i - h_{i-1}}{\Delta x}
+\]
+
+### Central Difference
+
+\[
+\left.\frac{\partial h}{\partial x}\right|_i
+\approx
+\frac{h_{i+1} - h_{i-1}}{2\Delta x}
+\]
+
+These approximations differ in accuracy and stability properties, which are analyzed later in the course.
+
+## 3. Order of Accuracy and Truncation Error
+
+A finite difference approximation introduces a **truncation error** due to neglected higher-order terms in the Taylor expansion.
+
+Lets focus on the _Forward Difference_, and call $(\Delta x_i) = x_{i+1}−x_i$ and $(\Delta h_i) = h_{i+1}−h_i.$ Through a Taylor expansion, it is easy to check that the derivative at $x_{i+1/2}$ equals the ratio (1) plus a rest term of order $(\Delta x_i)^2$. The rest tends to zero when the sampling becomes infinitely good:
 
 $$\frac{\Delta h_i}{\Delta x_i} = h'(x_{i+1/2}) + O[(\Delta x_i)^2] \xrightarrow[(\Delta x_i) \rightarrow 0]{} h'(x_{1+1/2}) \tag{2}$$
 
 Because of the quadratic dependence on x, we shall say that the ratio (1) is a _second-order_ approximation to the derivative of h at the intermediate points $x_{i+1/2}$. Programming the finite difference ratio (1) is very simple in computer languages like C, Fortran, IDL, Matlab, Python, or Matlab.
+
+An approximation is said to be of order $p$ if the error scales as:
+
+$$\mathcal{O}(\Delta x^p)$$
+
+Higher-order schemes generally provide more accurate results for smooth solutions but may require additional grid points and careful treatment near boundaries.
 
 Proceed to exercise, [ex_1](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_1.ipynb).
 
@@ -60,7 +94,7 @@ This then makes a total of $N + 1$ cell interfaces. Let us define, as before, th
 
 Note: Here we assume the distances between all pairs of grid points are constant, but in realistic applications, the grid points are usually distributed at different distances (non-uniform grid), in which case one may use coordinate transformation to "map" the non-uniform physical grid to a uniform computational grid.
 
-## 3. A case with a higher order of approximation (analytical proof)
+## 4. A case with a higher order of approximation (analytical proof)
 
 The finite-difference formula used so far is simple and friendly. Still, it is too poor in many cases: having a quadratic convergence rate (i.e., with the error decreasing as $(\Delta x)^2$) is often insufficient. Therefore, in many numerical codes, high-order spatial differentiation is used: derivation (and interpolation) formulas have been used that approach the exact value with a convergence rate proportional to $(\Delta x)^4$ or even $(\Delta x)^6$.
 
@@ -82,4 +116,13 @@ $$ \frac{\partial F_{i,j,k}}{\partial x} = f_{i+1/2,j,k}' = \frac{a}{\Delta x}(f
 where $a=1-3b+5c$,  $b=\frac{1}{24}-3c$, and $c=\frac{3}{640}$. Note if $c=0$ or $c=b=0$ produces a 4th or 2nd-order accurate derivative. Note that here we have subscripts $i$, $i$, and $k$ to denote the grid points in three space dimensions.
 
 The choice of a 6th-order derivative algorithm (instead of methods with the lower order and less communication) was based on tests that showed an enhanced noise level at wavenumbers (used to define the highest spatial frequency shortest wavelength that can be accurately represented on a discrete grid) close to the Nyquist wavenumber with a lower-order operator. Suppressing this noise requires higher diffusion coefficients, resulting in an effectively lower resolution (see section [Hyper diffusive](Hyper-diffusive)). On balance, using the higher order expressions is more efficient regarding computer time, memory, and disc space.
-<!-- FZ: Is this issue related to central differencing?  -->
+
+
+## Key Takeaways
+
+- Discretization converts continuous equations into computable form
+- Finite difference schemes approximate derivatives with known accuracy
+- The choice of discretization affects stability and convergence
+- Boundary conditions are an essential part of any discretized problem
+
+Discretization forms the foundation for all subsequent numerical methods covered in this course.
