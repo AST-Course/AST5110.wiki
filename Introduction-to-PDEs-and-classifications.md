@@ -1,25 +1,129 @@
-# Introduction to PDEs and classifications
+# Introduction to Partial Differential Equations and Their Classification
 
-Partial Differential Equations (PDEs) are part of many continuous physical systems, fluids, plasma, Electromagnetic fields, etc. This chapter briefly summarizes the classification of the most common PDEs.  
+**partial differential equations (PDEs)** form the mathematical foundation for many physical models used in astrophysics and are central to the numerical methods studied in AST5110. In fact, PDEs are part of many continuous physical systems, fluids, plasma, Electromagnetic fields, etc. This chapter briefly summarizes the classification of the most common PDEs.  
 
-## 1. Mathematical Classification
+The classification of PDEs provides insight into their mathematical properties and guides the choice of appropriate numerical solution methods.
 
-### 1.1 The general rule of Classification of PDEs
+---
 
+## What Is a Partial Differential Equation?
+
+A partial differential equation is an equation involving an unknown function of several independent variables and its partial derivatives.
+
+A general PDE can be written as:
+
+$$F\left(u, \frac{\partial u}{\partial x}, \frac{\partial u}{\partial t}, \frac{\partial^2 u}{\partial x^2}, \dots \right) = 0$$
+
+where:
+- $u$ is the unknown function
+- $x, t, \dots$ are independent variables (e.g. space and time)
+
+In astrophysics, PDEs are used to describe processes such as fluid motion, heat transport, wave propagation, and diffusion.
+
+---
+
+## PDEs in Astrophysics
+
+Many fundamental equations in astrophysics are PDEs, including:
+
+- The advection equation
+- The diffusion equation
+- The Euler equations of hydrodynamics
+- Magnetohydrodynamic (MHD) equations
+- Wave equations
+
+Numerical solutions are required in most realistic cases, as analytical solutions are only available for highly idealized situations.
+
+---
+
+## Linear and Nonlinear PDEs
+
+A PDE is **linear** if the unknown function and all its derivatives appear linearly.
+Otherwise, the equation is **nonlinear**.
+
+Examples:
+
+- Linear:  
+  $$\frac{\partial u}{\partial t} = a \frac{\partial^2 u}{\partial x^2}$$
+
+- Nonlinear:  
+  $$\frac{\partial u}{\partial t} + u \frac{\partial u}{\partial x} = 0$$ 
+
+Nonlinear PDEs can develop sharp gradients and discontinuities, which pose additional challenges for numerical methods.
+
+---
+
+## Order of a PDE
+
+The **order** of a PDE is defined by the highest derivative appearing in the equation.
+
+Examples:
+- First-order PDEs: advection equations
+- Second-order PDEs: diffusion and wave equations
+
+The order of the equation influences both its mathematical properties and the numerical discretization required.
+
+---
+## 1. Classification of Second-Order PDEs
+
+Second-order linear PDEs can be classified based on the coefficients of their second-derivative terms.
 These can be classified as complete PDEs EQs or by the different terms in the PDEs. A scalar linear PDE can be written in the following general form.
 
-$$ a\frac{\partial^2 u}{\partial x^2} + b\frac{\partial^2 u}{\partial x\partial y} + c\frac{\partial^2 u}{\partial y^2}=0 \tag{1}$$
+$$ A\frac{\partial^2 u}{\partial x^2} + B\frac{\partial^2 u}{\partial x\partial y} + C\frac{\partial^2 u}{\partial y^2} + \text{lower-order terms} =0 \tag{1}$$
 
-which is a second-order PDE, and where $a$, $b$, and $c$ are all constants (to be linear). Note that here $x$ and $y$ can be any variables, including time. To determine what type the PDE is, we calculate the discriminant $b^2-4ac$ of this equation.  
+which is a second-order PDE, and where $A$, $B$, and $C$ are all constants (to be linear). Note that here $x$ and $y$ can be any variables, including time. To determine what type the PDE is, The classification depends on the discriminant:
 
-1. If $b^2-4ac>0$, the PDE is a hyperbolic PDE;
+$$ D = B^2 - 4AC $$  
 
-2. if $b^2-4ac=0$, the PDE is a parabolic PDE;
+---
 
-3. if $b^2-4ac<0$, the PDE is an elliptic PDE.
+### Elliptic Equations ($$D < 0$$)
 
-Based on knowledge of linear algebra, we know that the value of the discriminant also tells if a matrix has real eigenvalues. $b^2-4ac>0$ means that the hyperbolic PDE has two families of characteristic curves, and $b^2-4ac=0$ means that the parabolic PDE has a family of characteristic curves. On the other hand, an elliptic PDE has no characteristics.
+Elliptic equations describe systems in equilibrium.
 
+Example:
+$$ \nabla^2 u = 0 $$
+
+Properties:
+- No real characteristic curves
+- Boundary conditions are required everywhere
+- Solutions are typically smooth
+
+Elliptic PDEs often arise in gravitational and electrostatic problems.
+
+---
+
+### Parabolic Equations ($$D = 0$$)
+
+Parabolic equations describe diffusive or dissipative processes.
+
+Example:
+$$\frac{\partial u}{\partial t} = \kappa \frac{\partial^2 u}{\partial x^2}$$
+
+Properties:
+- One characteristic direction
+- Strong smoothing behavior
+- Time evolution requires initial conditions
+
+Parabolic PDEs place strong constraints on numerical stability.
+
+---
+
+### Hyperbolic Equations ($$D > 0$$)
+
+Hyperbolic equations describe wave propagation and transport.
+
+Example:
+$$\frac{\partial u}{\partial t} + c \frac{\partial u}{\partial x} = 0$$
+
+Properties:
+- Real characteristic curves
+- Finite signal propagation speed
+- Discontinuities can form
+
+Hyperbolic PDEs require special numerical methods to handle shocks and steep gradients.
+
+---
 
 ### 1.2 Examples
 
