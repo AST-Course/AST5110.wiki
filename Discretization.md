@@ -24,11 +24,9 @@ Consider a continuous function $h(x)$ which has been sampled at the points $(x_0
 
 In a discretized representation, the interval is divided into a finite number of grid points:
 
-\[
-x_i = x_0 + i\,\Delta x, \quad i = 0, 1, \dots, N
-\]
+$$ x_i = x_0 + i\,\Delta x, \quad i = 0, 1, \dots, N $$
 
-where \( \Delta x \) is the grid spacing.
+where $$\Delta x$ is the grid spacing.
 
 The pairs of points in the sample are: $(x_0, h_0), (x_1, h_1), ..., (x_i, h_i), ..., (x_{n−1}, h_{n−1})$, where the symbol $h_i$ is meant to indicate $h(x_i)$. We store the values $x_i$ in an array that we shall call, e.g., $xx$. Similarly, the values $h_i$ will be stored in an array of an arbitrary name, like $hh$.
 
