@@ -12,7 +12,7 @@ Discretization bridges this gap by:
 - Approximating derivatives using algebraic expressions
 - Reducing differential equations to systems of algebraic equations
 
-When we _sample_, or _discretize_ a function of $n$ variables, we convert it into an $n$-dimensional array. It is then easy to operate on that array using the matrix calculus capabilities of various computer languages (e.g., C, Fortran, IDL, Matlab, Python, etc.). For instance, a function of two variables $f(x, y)$ after discretization turns into a 2-dimensional array. Once a function has been sampled, finite differencing permits the calculation of derivatives with a high level of accuracy when the function is sufficiently smooth.
+When we _sample_, or _discretize_ a function of $n$ variables, we convert it into an $n$-dimensional array. It is then easy to operate on that array using the matrix calculus capabilities of various computer languages (e.g., C, Fortran, IDL, Matlab, Python, etc.). For instance, a function of two variables $h(x, y)$ after discretization turns into a 2-dimensional array. Once a function has been sampled, finite differencing permits the calculation of derivatives with a high level of accuracy when the function is sufficiently smooth.
 
 Once a function has been sampled, _finite differencing_ permits the calculation of derivatives with a high level of accuracy when the function is sufficiently smooth.
 
@@ -26,11 +26,13 @@ In a discretized representation, the interval is divided into a finite number of
 
 $$ x_i = x_0 + i\,\Delta x, \quad i = 0, 1, \dots, N $$
 
-where $$\Delta x$ is the grid spacing.
+where $\Delta x$ is the grid spacing.
 
 The pairs of points in the sample are: $(x_0, h_0), (x_1, h_1), ..., (x_i, h_i), ..., (x_{n−1}, h_{n−1})$, where the symbol $h_i$ is meant to indicate $h(x_i)$. We store the values $x_i$ in an array that we shall call, e.g., $xx$. Similarly, the values $h_i$ will be stored in an array of an arbitrary name, like $hh$.
 
-## 2. Calculation of the derivative through finite differences
+## 2. Calculation of the derivative through finite differences approximation
+
+Derivatives are approximated using finite differences.
 
 The simplest way to calculate a numerical approximation for the derivative of that function at the intermediate points $x_{i+1/2} = (x_i+x_{i+1})/2$ is through the quotients of _first differences_, i.e.:
 
