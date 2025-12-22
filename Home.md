@@ -29,8 +29,8 @@ Optionally, students can enhance their skills by extending their code to 2D or 3
 
 The course contains two repositories and a wiki. This repository is organized into:
 
-- [notebooks](https://github.com/AST-Course/AST5110) `notebooks/` — Exercises and experiments  
-- [nm_lib](https://github.com/AST-Course/nm_lib) — Core numerical routines  [nm_lib](https://github.com/AST-Course/nm_lib)
+- [notebooks](https://github.com/AST-Course/AST5110) — Exercises and experiments.  
+- [nm_lib](https://github.com/AST-Course/nm_lib) — Core numerical routines.
 - [wiki](https://github.com/AST-Course/AST5110/wiki/Home) — Documentation, guidelines, theory and derivations.
 
 
