@@ -54,9 +54,9 @@ These approximations differ in accuracy and stability properties, which are anal
 
 A finite difference approximation introduces a **truncation error** due to neglected higher-order terms in the Taylor expansion.
 
-Lets focus on the _Forward Difference_, and call $(\Delta x_i) = x_{i+1}−x_i$ and $(\Delta h_i) = h_{i+1}−h_i.$ Through a Taylor expansion, it is easy to check that the derivative at $x_{i+1/2}$ equals the ratio (1) plus a rest term of order $(\Delta x_i)^2$. The rest tends to zero when the sampling becomes infinitely good:
+Lets focus on the _Central Difference_, and call $(\Delta x_i) = x_{i+1}−x_{i-1}$ and $(\Delta h_i) = h_{i+1}−h_{i-1}.$ Through a Taylor expansion, it is easy to check that the derivative at $x_{i}$ equals the ratio (1) plus a rest term of order $(\Delta x_i)^2$. The rest tends to zero when the sampling becomes infinitely good:
 
-$$\frac{\Delta h_i}{\Delta x_i} = h'(x_{i+1/2}) + O[(\Delta x_i)^2] \xrightarrow[(\Delta x_i) \rightarrow 0]{} h'(x_{1+1/2}) \tag{2}$$
+$$\frac{\Delta h_i}{\Delta x_i} = h'(x_{i}) + O[(\Delta x_i)^2] \xrightarrow[(\Delta x_i) \rightarrow 0]{} h'(x_i) \tag{2}$$
 
 Because of the quadratic dependence on x, we shall say that the ratio (1) is a _second-order_ approximation to the derivative of h at the intermediate points $x_{i+1/2}$. Programming the finite difference ratio (1) is very simple in computer languages like C, Fortran, IDL, Matlab, Python, or Matlab.
 
