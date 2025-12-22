@@ -30,11 +30,10 @@ In numerical differentiation, this typically occurs when a Taylor expansion is t
 
 For example, the forward difference approximation of a derivative:
 
-\[
-\frac{f_{i+1} - f_i}{\Delta x}
-\]
 
-approximates the exact derivative with an error proportional to \(\Delta x\).
+$$\frac{f_{i+1} - f_i}{\Delta x}$$
+
+approximates the exact derivative with an error proportional to $\Delta x$$.
 
 Truncation error determines the **order of accuracy** of a numerical scheme.
 
@@ -42,11 +41,9 @@ Truncation error determines the **order of accuracy** of a numerical scheme.
 
 ## Order of Accuracy
 
-A numerical approximation is said to be of order \(p\) if the leading truncation error scales as:
+A numerical approximation is said to be of order $$p$$ if the leading truncation error scales as:
 
-\[
-\mathcal{O}(\Delta x^p)
-\]
+$$\mathcal{O}(\Delta x^p)$$
 
 Higher-order methods generally provide more accurate results for smooth solutions, but they may also be more sensitive to noise, boundaries, and discontinuities.
 
@@ -57,7 +54,7 @@ Higher-order methods generally provide more accurate results for smooth solution
 Discretization error is the difference between the exact solution of the continuous problem and the exact solution of the discrete equations.
 
 It depends on:
-- Grid spacing (\(\Delta x\), \(\Delta t\))
+- Grid spacing ($$\Delta x, \Delta t$$)
 - Order of the numerical scheme
 - Smoothness of the solution
 
@@ -111,9 +108,9 @@ The **Lax equivalence theorem** states that for linear initial-value problems, c
 
 Errors are often quantified using norms, such as:
 
-- \(L_1\) norm
-- \(L_2\) norm
-- \(L_\infty\) norm
+- $$L_1$$ norm
+- $$L_2$$ norm
+- $$L_\infty$$ norm
 
 These norms provide different measures of the magnitude and distribution of errors across the computational domain.
 
