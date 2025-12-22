@@ -82,14 +82,18 @@ $$ D = B^2 - 4AC $$
 Elliptic equations describe systems in equilibrium.
 
 Example:
-$$ \nabla^2 u = 0 $$
+$$\nabla^2 u = 0$$
 
 Properties:
 - No real characteristic curves
 - Boundary conditions are required everywhere
 - Solutions are typically smooth
 
-Elliptic PDEs often arise in gravitational and electrostatic problems.
+Elliptic PDEs often arise in gravitational and electrostatic problems. The prototypical elliptic eq. is the Poisson eq.
+
+$$\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = \rho(x,y) \tag{3}$$
+
+Where $\rho$ is the source term, if the source term equals zero, the equation is _Laplace's equation_.
 
 ---
 
@@ -125,33 +129,7 @@ Hyperbolic PDEs require special numerical methods to handle shocks and steep gra
 
 ---
 
-### 1.2 Examples
-
-#### 1.2.1 Hyperbolic eq. (wave eq.)
-
-The following is the typical example of a 1D hyperbolic eq., i.e., wave eq.
-
-$$\frac{\partial^2 u}{\partial t^2} = v^2 \frac{\partial^2 u}{\partial x^2} \tag{1}$$
-
-Where $v = const$ is the velocity of wave propagation.  
-
-#### 1.2.2 Parabolic eq. (diffusion eq.)
-
-The prototypical parabolic equation is the so-called diffusion equation:
-
-$$\frac{\partial u}{\partial t} = \frac{\partial}{\partial x} \left(D \frac{\partial u}{\partial x} \right) \tag{2}$$
-
-Where $D$ is the diffusion coefficient.
-
-#### 1.2.3 Elliptic eq. (Poisson eq.)
-
-Finally, the prototypical elliptic eq. is the Poisson eq.
-
-$$\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = \rho(x,y) \tag{3}$$
-
-Where $\rho$ is the source term, if the source term equals zero, the equation is _Laplace's equation_.
-
-### 1.3 Mathematical Classification of the various terms in the PDEs
+# 1.3 Mathematical Classification of the various terms in the PDEs
 
 One can also separate individual terms in the PDEs. These terms can be treated with different numerical techniques since they typically have very different properties and stiffness. See [Operator Splitting](https://github.com/AST-Course/AST5110/wiki/Operator-splitting) for corresponding numerical solutions.
 
