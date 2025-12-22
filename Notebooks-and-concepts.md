@@ -50,22 +50,22 @@ they explain the concept in a computational context and require implementation o
 The notebooks are organized to reflect the progression of the course syllabus:
 
 - **Discretization and Finite Differences:**  
-  Exploration of spatial derivatives and construction of basic derivative operators (`ex_1.ipynb`, `ex_1_ext.ipynb`). :contentReference[oaicite:2]{index=2}
+  Exploration of spatial derivatives and construction of basic derivative operators (`ex_1.ipynb`, `ex_1_ext.ipynb`).
 
 - **Advection and Characteristics:**  
-  Understanding advection equations, characteristics, and how to discretize them (`ex_2a_analytical.ipynb`, `ex_2b.ipynb`). :contentReference[oaicite:3]{index=3}
+  Understanding advection equations, characteristics, and how to discretize them (`ex_2a_analytical.ipynb`, `ex_2b.ipynb`).
 
 - **Stability and Mesh Techniques:**  
-  Experiments with numerical stability, staggered meshes, and different derivative schemes (`ex_3.ipynb`, `ex_4.ipynb`). :contentReference[oaicite:4]{index=4}
+  Experiments with numerical stability, staggered meshes, and different derivative schemes (`ex_3.ipynb`, `ex_4.ipynb`).
 
 - **Implicit Methods:**  
-  Introduction of implicit schemes that allow larger time steps and improved stability (`ex_5.ipynb`). :contentReference[oaicite:5]{index=5}
+  Introduction of implicit schemes that allow larger time steps and improved stability (`ex_5.ipynb`).{index=5}
 
 - **Operator Splitting:**  
-  Methods for combining numerical operators to treat complex PDEs (`ex_6.ipynb`). :contentReference[oaicite:6]{index=6}
+  Methods for combining numerical operators to treat complex PDEs (`ex_6.ipynb`). 
 
 - **Project Notebook:**  
-  A capstone notebook that brings together several concepts (e.g., flux limiters, Riemann solvers) into a comprehensive numerical experiment (`project.ipynb`). :contentReference[oaicite:7]{index=7}
+  A capstone notebook that brings together several concepts (e.g., flux limiters, Riemann solvers) into a comprehensive numerical experiment (`project.ipynb`). 
 
 ---
 
@@ -75,4 +75,3 @@ The notebooks are organized to reflect the progression of the course syllabus:
 - It is recommended to **verify correctness on simple test problems** before applying methods to full exercises.
 - Many notebooks require the use of **array operations, boundary conditions, and CFL conditions** as part of the exercise.
 
----
