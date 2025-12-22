@@ -38,27 +38,15 @@ The simplest ways to calculate a numerical approximation for the derivative of t
 
 ### Forward Difference
 
-\[
-\left.\frac{\partial h}{\partial x}\right|_i
-\approx
-\frac{h_{i+1} - h_i}{\Delta x}
-\]
+$$\left.\frac{\partial h}{\partial x}\right|_i \approx \frac{h_{i+1} - h_i}{\Delta x} $$
 
 ### Backward Difference
 
-\[
-\left.\frac{\partial h}{\partial x}\right|_i
-\approx
-\frac{h_i - h_{i-1}}{\Delta x}
-\]
+$$ \left.\frac{\partial h}{\partial x}\right|_i \approx \frac{h_i - h_{i-1}}{\Delta x}$$
 
 ### Central Difference
 
-\[
-\left.\frac{\partial h}{\partial x}\right|_i
-\approx
-\frac{h_{i+1} - h_{i-1}}{2\Delta x}
-\]
+$$\left.\frac{\partial h}{\partial x}\right|_i \approx \frac{h_{i+1} - h_{i-1}}{2\Delta x}$$
 
 These approximations differ in accuracy and stability properties, which are analyzed later in the course.
 
