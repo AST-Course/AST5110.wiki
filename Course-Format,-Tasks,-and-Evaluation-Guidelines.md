@@ -31,7 +31,8 @@ This approach ensures all students meet a minimum standard, while offering oppor
 ## Task Content Overview
 
 Tasks will cover:
-•	Function discretization and convergence analysis
+
+•	Function discretization, basics of numerical discretization and convergence analysis
 
 •	Stability assessment using Burger’s equation and different spatial derivatives
 
@@ -60,6 +61,10 @@ Students are encouraged to align the mini-project with their master’s or PhD r
 ## Curriculum Focus
 
 Throughout the course, students will:
+
+•	Building basic understanding in numerical modeling: accuracy, stability, PDEs. 
+
+•	Practicing numerical skills using hydrodynamics as an example, which is essential in various astrophysical topics and beyond.
 
 •	Develop skills in operator splitting and stability analysis
 
@@ -188,4 +193,4 @@ The grading criteria are as follows:
 
 •	B/A grade: Completion of optional tasks and/or an extended mini-project, demonstrating a deeper understanding and more advanced skills.
 
-Evaluation will consider the tasks, final project, oral presentation, quality of code, validation efforts, and depth of analysis. Students will be assessed individually based on their unique project development and contributions. The tasks can contribute 30% to the score, and the project 70%. Consequently, having all tasks (optional included), but only the minimum for the project, is good enough for a B. The miniproject can do an A by itself, has proven to go beyond the minimum, understood the theory, and applied it to the project. Having both: some of the optionals and expanding on the mini-project will help reach grade A. 
+Evaluation will consider the tasks, final project, oral presentation, quality of code, validation efforts, and depth of analysis. Students will be assessed individually based on their unique project development and contributions. The tasks can contribute 30% to the score, and the project 70%. Consequently, having all tasks (optional included), but only the minimum for the project, is good enough for a B. The miniproject can do an A by itself, having proven to go beyond the minimum, understood the theory, and applied it to the project. Having both: some of the optionals and expanding on the mini-project will help reach grade A. 
