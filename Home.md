@@ -27,11 +27,11 @@ Optionally, students can enhance their skills by extending their code to 2D or 3
 
 ## Repository Structure
 
-The course contains two repositories, one is the Python library where we will add the 
-functions [nm_lib](https://github.com/AST-Course/nm_lib), and this repository is organized into:
+The course contains two repositories and a wiki. This repository is organized into:
 
-- `notebooks/`: Jupyter Notebooks containing exercises, examples, and projects.
-- `AST5110.wiki/`: Extensive wiki pages detailing each covered topic.
+- [notebooks](https://github.com/AST-Course/AST5110) `notebooks/` — Exercises and experiments  
+- [nm_lib](https://github.com/AST-Course/nm_lib) — Core numerical routines  [nm_lib](https://github.com/AST-Course/nm_lib)
+- [wiki](https://github.com/AST-Course/AST5110/wiki/Home) — Documentation, guidelines, theory and derivations.
 
 
 
