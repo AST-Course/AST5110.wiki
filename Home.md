@@ -11,7 +11,7 @@ The curriculum expands to include a broader range of terms, variables, and equat
 
 Optionally, students can enhance their skills by extending their code to 2D or 3D models, incorporating new physical phenomena, or conducting and analyzing various numerical experiments tailored to their interests.
 
-## Course Structure
+## 📚 Topics Covered
 
 Numerical simulations are a cornerstone of modern astrophysics. In this course, you will learn how to:
 
@@ -30,7 +30,7 @@ Numerical simulations are a cornerstone of modern astrophysics. In this course, 
   - [Self-similar Solutions for Parabolic Equations](https://github.com/AST-Course/AST5110/wiki/Self-similar-solution-for-parabolic-eq)
 - [**Operator Splitting**](https://github.com/AST-Course/AST5110/wiki/Operator-splitting): Techniques and applications.
 
-## Repository Structure
+## 📁 Repository Structure
 
 The course contains two repositories and a wiki. This repository is organized into:
 
@@ -40,7 +40,7 @@ The course contains two repositories and a wiki. This repository is organized in
 
 
 
-## Getting Started
+## 🚀 Getting Started
 
 1. **Create a Private Fork**: Start your journey by establishing a private fork of the course repository. Follow the detailed [instructions for setting up a private fork](https://github.com/AST-Course/AST5110/wiki/Setup-private-fork) to get started.
 
@@ -57,7 +57,7 @@ The course contains two repositories and a wiki. This repository is organized in
 
 6. **Jupyter Book**: To access a compiled notebook that combines both exercises and the wiki, follow the [guide to setting up GitHub Pages](https://github.com/AST-Course/AST5110/wiki/Setup-GitHub-pages-for-private-fork). This will help you configure GitHub Pages to view the course content in a structured, book-like format.
 
-## Important Links
+## 🔗 Important Pages
 
 - [AST5110: Course Overview](https://www.uio.no/studier/emner/matnat/astro/AST5110/index-eng.html)
 - [Course Wiki](https://github.com/AST-Course/AST5110/wiki)
