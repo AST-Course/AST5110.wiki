@@ -15,5 +15,4 @@ The following table lists the notebooks and concepts covered in the course. The 
 | ex_4b.ipynb | Conservative | None | None | 
 | ex_5.ipynb | Implicit methods | nm_lib_ex_5.py | step_uadv_burgers, cfl_diff_burger,  step_diff_burgers, NR_f, jacobian, Newton_Raphson, NR_f_u, jacobian_u, Newton_Raphson_u, taui_sts, evol_sts|
 | ex_6.ipynb | Operator splitting | nm_lib_ex_6.py | ops_Lax_LL_Add, ops_Lax_LL_Lie, ops_Lax_LL_Strang, osp_Lax_LH_Strang, Hyman, hyman_corr, hyman_pred |
-| ex_7.ipynb | Classification of partial differential equations | None | None |
 | project.ipynb | Flux limiter, Staggered mesh, Hyper diffusive, Home, Riemann solvers, Stability, Discretization | All|
