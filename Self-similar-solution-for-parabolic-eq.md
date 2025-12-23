@@ -98,8 +98,8 @@ https://github.com/AST-Course/AST5110/wiki/Notebooks-and-concepts
 
 ## Key Points
 
-- Parabolic (diffusion) equations have a natural scaling length \(\propto \sqrt{t}\)
-- Self-similar solutions depend on a combined variable \(x/\sqrt{t}\)
+- Parabolic (diffusion) equations have a natural scaling length $$\propto \sqrt{t}$$
+- Self-similar solutions depend on a combined variable $$x/\sqrt{t}$$
 - The fundamental diffusion solution is Gaussian
 - Self-similar solutions are useful for validation and error analysis
 
