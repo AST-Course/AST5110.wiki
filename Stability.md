@@ -64,6 +64,23 @@ where $k$ is a real spatial wavenumber (which can have any value) and $\xi = \xi
 
 Exercise [Ex 4](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_4.ipynb) is meant to deduce the Courant-Friedrichs-Lewy (CFL) condition stability for the FTCS and Lax methods.
 
+
+---
+
+## Stability vs. Accuracy
+
+Stability is a necessary but not sufficient condition for accuracy.
+
+- A scheme can be stable but highly inaccurate
+- An accurate scheme can still be unstable if stability conditions are violated
+
+Both stability and accuracy must be considered when designing numerical methods.
+
+
+---
+
+## Stability for Various Operators
+
 In section [PDE classification](https://github.com/AST-Course/AST5110/wiki/Introduction-to-PDEs-and-classifications), we classified the PDEs in different ways accordingly, if it is a numerical or mathematical approach. Here, we will subclassify the Cauchy problems of PDEs according to their result from applying von Neumann's stability analysis.
 
 Let's consider the following three terms on the right-hand side of this expression:
@@ -72,7 +89,9 @@ $$\frac{\partial u}{\partial t} = - a\, u - b\,\frac{\partial u}{\partial x} - c
 
 where $a$, $b$, and $c$ are constant. The first term on the right-hand side is a source term, the second is an advective term, and the last is a diffusive one. We already deduced the CFL condition in [Ex 4](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_4.ipynb). Let's do the same for a source term or a diffusive term:
 
-## 1. Source term
+---
+
+### Stability of Source Operators
 
 $$\frac{\partial u}{\partial t} = - S(u) \tag{3}$$
 
@@ -84,11 +103,19 @@ i.e., the Courant-Friedrichs-Lewy condition for the source term in expression (2
 
 $$dt\, a \leq 1 \tag{5}$$
 
-## 2. Advection term
+---
+
+### Stability of Advection Operators
 
 See [Ex 4](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_4.ipynb)
 
-### 3. Diffusion term
+---
+
+### Stability of Diffusive Operators
+
+
+Diffusive terms place strong constraints on time step size for explicit methods.
+For second-order diffusion, stability typically requires:
 
 $$\frac{\partial u}{\partial t} = - \frac{\partial ^2 G(u)}{\partial x^2}  \tag{6}$$
 
@@ -102,14 +129,39 @@ $$\frac{dt\, c}{dx^2} \leq 1 \tag{8}$$
 
 ---
 
-Important: to solve the full eq. (2), it is required to perform the von Neumann instability of the entire expression unless each term is solved using an [operation splitting](https://github.com/AST-Course/AST5110/wiki/Operator-splitting).
-
----
 
 Note that the stability criteria depend differently on the grid size ($dx$) in these three terms. Consequently, the maximum time-step size in which the method is stable is invariant with $dx$ for a source term. On the contrary, the maximum time-step will decrease linearly with $dx$ for the advection term and quadratically with a diffusive term. As a result, a diffusive term is highly stiff, and increasing the spatial resolution largely decreases the step size. For more details, please look at the exercise [Ex 5](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_5.ipynb).
 
 
 ---
 
+
+## Relation to Course Exercises
+
+Stability analysis is a recurring theme throughout the course:
+
+- Stability of finite difference schemes in early exercises
+- CFL constraints for advection equations
+- Stability of Lax-type schemes
+- Interaction between stability and diffusion or hyper-diffusion
+
+Important: to solve the full eq. (2), it is required to perform the von Neumann instability of the entire expression unless each term is solved using an [operation splitting](https://github.com/AST-Course/AST5110/wiki/Operator-splitting).
+
 In exercises 2 and 3, we learned that some numerical discretization methods are stable and others are not. To further understand this, let's introduce von Neumann's stability analysis.
+
+See:
+https://github.com/AST-Course/AST5110/wiki/Notebooks-and-concepts
+
+---
+
+## Key Points
+
+- Stability controls the growth of numerical errors
+- Explicit schemes are typically conditionally stable
+- von Neumann analysis is a key diagnostic tool
+- CFL conditions are central for hyperbolic problems
+- Stability and accuracy must be considered together
+
+---
+
 
