@@ -8,8 +8,6 @@ Self-similar solutions are important both as analytical tools and as reference s
 
 ---
 
----
-
 ## Parabolic Equations and Diffusion
 
 A prototypical parabolic PDE is the diffusion equation:
@@ -64,6 +62,50 @@ $$u(x,t)=u_0(1+\chi t)^{-\frac{1}{2}} \exp\left(-\frac{x^2}{2R_{\sigma}^2(t)} \r
 
 where $R_{\sigma}(t)=R_{\sigma 0}(1+\chi t)^{\frac{1}{2}}$, $\chi=\frac{2 \eta}{R_{\sigma 0}^2}$. Here 
 where $R_{\sigma}(t)$ is the standard deviation of the Gaussian distribution. The total quantity is $\phi_0=(2\pi)^{\frac{1}{2}}u_0R_{\sigma 0}$. The 1D solution can be used to test the implementation in [ex_5](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_5.ipynb). Note: here, $u_0 = \max[u(t = 0)]$ is the initial representative peak value.
+
+---
+
+## General Interpretation
+
+Self-similar solutions provide insight into:
+
+- How solutions spread in time
+- Conservation properties
+- Scaling behavior of parabolic systems
+
+They also offer exact benchmark solutions that can be used to test:
+
+- Convergence rates
+- Implementation of diffusion operators
+- Boundary condition handling
+- Time integration accuracy
+
+---
+
+## Relation to Course Exercises
+
+Self-similar diffusion solutions are relevant in exercises involving:
+
+- Diffusion and implicit schemes
+- Crank–Nicolson methods
+- Super time stepping
+- Error and convergence verification against analytical solutions
+
+See:
+https://github.com/AST-Course/AST5110/wiki/Notebooks-and-concepts
+
+---
+
+## Key Points
+
+- Parabolic (diffusion) equations have a natural scaling length \(\propto \sqrt{t}\)
+- Self-similar solutions depend on a combined variable \(x/\sqrt{t}\)
+- The fundamental diffusion solution is Gaussian
+- Self-similar solutions are useful for validation and error analysis
+
+---
+
+## References
 
 [1] [Pattle, R. E. 1959, Q. J. Mech. Appl. Math., 12, 407](https://academic.oup.com/qjmam/article/12/4/407/1851084)
 
