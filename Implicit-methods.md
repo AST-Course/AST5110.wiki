@@ -5,6 +5,48 @@ Implicit methods play an important role in numerical modeling because they can p
 
 In AST5110, implicit methods are used to relax time step restrictions and to illustrate the trade-off between stability and computational cost.
 
+---
+
+## Explicit vs. Implicit Time Integration
+
+Consider a generic time-dependent equation:
+
+\[
+\frac{\partial u}{\partial t} = \mathcal{L}(u)
+\]
+
+### Explicit Methods
+
+In an explicit scheme, the solution at the next time step depends only on known quantities:
+
+\[
+u^{n+1} = u^n + \Delta t \, \mathcal{L}(u^n)
+\]
+
+Properties:
+- Simple to implement
+- Computationally inexpensive per time step
+- Conditionally stable (subject to CFL-type constraints)
+
+---
+
+### Implicit Methods
+
+In an implicit scheme, the solution at the next time step depends on the unknown future state:
+
+\[
+u^{n+1} = u^n + \Delta t \, \mathcal{L}(u^{n+1})
+\]
+
+Properties:
+- Often unconditionally stable for linear problems
+- Allow larger time steps
+- Require solving systems of equations at each step
+
+---
+
+## Motivation for Implicit Methods
+
 Consider now a typical version of the __diffusion equation__
 
 $$\frac{\partial u}{\partial t} = \frac{\partial}{\partial x}\left[ D \frac{\partial u}{\partial x} \right] \tag{1}$$
