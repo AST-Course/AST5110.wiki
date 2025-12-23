@@ -1,5 +1,26 @@
 # Hyper diffusive
 
+This document introduces **hyper-diffusive methods** (also called **hyper-diffusion** or **higher-order diffusion**).
+These methods are used to stabilize numerical solutions—particularly for hyperbolic and advection-dominated problems—while reducing the excessive smoothing introduced by standard (second-order) diffusion.
+
+Hyper-diffusion is commonly used in computational fluid dynamics and astrophysical simulations to control grid-scale noise without strongly damping large-scale structures.
+
+
+---
+
+## Motivation
+
+Standard diffusion operators (second-order derivatives) are effective at damping short-wavelength fluctuations, but they also damp physically relevant large-scale structures.
+In many simulations, especially those involving advection and waves, the primary numerical problem is the growth of **grid-scale oscillations** due to:
+
+- Dispersive numerical errors in higher-order schemes
+- Nonlinear steepening of gradients
+- Under-resolved small-scale structure
+
+Hyper-diffusion is designed to preferentially damp the smallest resolved scales while minimally affecting longer wavelengths.
+
+---
+
 In any flow, layers move at different velocities, and a fluid's viscosity arises from the shear stress between the layers that ultimately oppose any applied force. These shear stresses are communicated via collisions between the particles comprising the fluid, and the typical scale of viscosity is, therefore, of order the mean free collisional length $\lambda$.
 This scale is usually much smaller than the scales that can be represented on a numerical grid, 
 
