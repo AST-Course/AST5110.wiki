@@ -23,7 +23,14 @@ Examples include the Euler equations of hydrodynamics and the equations of magne
 ## The Riemann Problem
 
 
-A Riemann problem is an initial value problem involving one or a system of hyperbolic PDEs, with piecewise constant initial data separated by one discontinuity. A Riemann problem is solved using Riemann solvers. 
+A Riemann problem is an initial value problem involving one or a system of hyperbolic PDEs, with piecewise constant initial data separated by one discontinuity:
+
+$$
+\mathbf{u}(x,0) = \begin{cases}
+\mathbf{u}_L, & x < 0 \\
+\mathbf{u}_R, & x > 0
+\end{cases}
+$$
 
 Riemann problem and Riemann solvers are of great interest for various reasons. Riemann problem, while being simplified and idealized, can describe the fundamental behaviors (e.g., shock wave) of various hyperbolic PDEs, and thus, Riemann solvers can be used for a wide range of topics. In this course we have introduced several finite-difference methods, which are efficient and whose properties may be rigorously analyzed. Riemann solvers are relatively complicated, but they can be flexible for unstructured discretization, e.g. unstructured finite volume method and smooth particle hydrodynamics.
 
