@@ -13,9 +13,7 @@ In AST5110 / AST9110, STS is introduced as an alternative to fully implicit diff
 
 For diffusion-type equations, explicit schemes typically require a time step that scales as:
 
-\[
-\Delta t \propto \Delta x^2,
-\]
+$$\Delta t \propto \Delta x^2,$$
 
 which becomes prohibitively small at high spatial resolution.
 
