@@ -1,5 +1,47 @@
 # Self-similar solution for parabolic equations 
 
+# Self-Similar Solution for a Parabolic Equation
+
+In here we introduce the concept of **self-similar solutions** for parabolic partial differential equations (PDEs), with the diffusion equation as the primary example.
+
+Self-similar solutions are important both as analytical tools and as reference solutions for validating numerical methods, particularly in exercises involving diffusion and semi-explicit and implicit schemes in AST5110.
+
+---
+
+---
+
+## Parabolic Equations and Diffusion
+
+A prototypical parabolic PDE is the diffusion equation:
+
+$$\frac{\partial u}{\partial t} = \eta \frac{\partial^2 u}{\partial x^2}  \tag{1}$$
+
+
+where:
+- $$u(x,t)$$ is the unknown field
+- $$\eta$$ is the diffusion coefficient (assumed constant)
+
+Diffusion equations exhibit smoothing behavior and spread information with a characteristic length scale that grows in time.
+
+---
+
+## What Is a Self-Similar Solution?
+
+A **self-similar solution** is a solution whose shape is preserved under a suitable rescaling of variables.
+Rather than depending on $$x$$ and $$t$$ independently, the solution depends on a combined similarity variable.
+
+The central idea is to seek a solution of the form:
+
+$$
+u(x,t) = t^{-\alpha} \, f(\eta), 
+\qquad
+\eta = \frac{x}{t^{\beta}},
+$$
+
+where \(\alpha\) and \(\beta\) are scaling exponents and \(f\) is a dimensionless profile function.
+
+---
+
 Let us consider the following parabolic Eq.
 
 $$\frac{\partial u}{\partial t} = \eta \frac{\partial^2 u}{\partial x^2}  \tag{1}$$
