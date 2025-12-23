@@ -76,7 +76,7 @@ The course material is compiled from diverse resources, including:
 - K. W. Morton and D. F. Mayers: Numerical Solution of Partial Differential Equations, Cambridge University Press.
 - Å. Nordlund & K. Galsgaard (1995): A 3D MHD code for Parallel Computers.
 - B. Gudiksen et al. (2011): The stellar atmosphere simulation code Bifrost: Code description and validation, [A&A 531, A154](https://www.aanda.org/articles/aa/pdf/2011/07/aa16520-11.pdf).
-- B. Wargnier et al. (2024): Time-Adaptive PIROCK Method with Error Control for Multi-Fluid and Single-Fluid MHD Systems, [ArXiv](https://ui.adsabs.harvard.edu/abs/2024arXiv240915552W/abstract).
+- Q. Wargnier et al. (2025): Time-Adaptive PIROCK Method with Error Control for Multi-Fluid and Single-Fluid MHD Systems, [A&A 695, A262](https://ui.adsabs.harvard.edu/abs/2024arXiv240915552W/abstract).
 - E. F. Toro, Riemann Solvers and Numerical Methods for Fluid Dynamics, 3rd Edition, Springer, 2009.
 
 
