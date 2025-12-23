@@ -41,6 +41,19 @@ Properties:
 
 ## Motivation for Implicit Methods
 
+Implicit methods are particularly useful when:
+
+- The problem is **stiff**
+- Diffusive terms impose very small explicit time steps
+- Long-term evolution is required
+- Stability is more important than per-step efficiency
+
+Typical examples include diffusion-dominated equations and parabolic PDEs.
+
+---
+
+## Implicit Methods for Diffusion
+
 Consider now a typical version of the __diffusion equation__
 
 $$\frac{\partial u}{\partial t} = \frac{\partial}{\partial x}\left[ D \frac{\partial u}{\partial x} \right] \tag{1}$$
