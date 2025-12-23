@@ -30,9 +30,7 @@ Properties:
 
 In an implicit scheme, the solution at the next time step depends on the unknown future state:
 
-\[
-u^{n+1} = u^n + \Delta t \, \mathcal{L}(u^{n+1})
-\]
+$$u^{n+1} = u^n + \Delta t \, \mathcal{L}(u^{n+1})$$
 
 Properties:
 - Often unconditionally stable for linear problems
