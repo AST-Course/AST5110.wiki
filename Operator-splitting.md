@@ -1,5 +1,14 @@
 # Operator splitting
 
+
+In here we introduce **operator splitting**, a numerical technique used to solve complex partial differential equations (PDEs) by decomposing them into simpler subproblems.
+
+Operator splitting is widely used in computational physics and astrophysics because it allows different physical processes (e.g. advection, diffusion, source terms) to be treated with numerical methods that are well suited to each process.
+
+In AST5110, operator splitting is used to combine numerical methods introduced earlier in the course and to study the accuracy and stability properties of split schemes.
+
+---
+
 Operator splitting is a standard technique to advance in time the solution at each timestep separately for groups of terms that contain different physics (hence with different numerical requirements).  For instance, diffusive terms such as
 
 $$\frac{\partial u}{\partial t} =  \frac{\partial }{\partial x}\left( D\frac{\partial u}{\partial x}\right) \tag{1}$$
