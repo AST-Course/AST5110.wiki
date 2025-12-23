@@ -1,4 +1,34 @@
-# 3) Other methods that can relax the stiffness (Super-time stepping or wave methods)
+# Other methods that can relax the stiffness (Super-time stepping or wave methods)
+
+This document introduces **super time stepping (STS)**, a family of explicit integration techniques designed to accelerate the stable time integration of diffusion-dominated problems.
+
+Super time stepping is useful when explicit methods are preferred for simplicity or efficiency, but standard explicit schemes are limited by very small time steps due to diffusive stability constraints.
+
+In AST5110 / AST9110, STS is introduced as an alternative to fully implicit diffusion solvers and as an example of stability-driven algorithm design.
+
+---
+
+
+## Motivation
+
+For diffusion-type equations, explicit schemes typically require a time step that scales as:
+
+\[
+\Delta t \propto \Delta x^2,
+\]
+
+which becomes prohibitively small at high spatial resolution.
+
+Implicit methods remove this restriction but require solving linear or nonlinear systems at each time step.
+Super time stepping offers an intermediate approach:
+
+- Remains explicit (no global solves)
+- Achieves stability over a larger effective time interval
+- Uses a sequence of carefully chosen substeps
+
+---
+
+## Basic Idea
 
 Super time stepping (STS; [Alexiades et al. 1996](https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1099-0887(199601)12:1%3C31::AID-CNM950%3E3.0.CO;2-5)) is a technique that can be used to accelerate explicit [parabolic calculations](Introduction-to-PDEs-and-classifications). It is based on the stability properties of the Chebyshev polynomials, which allow us to relax the CFL condition and take a larger timestep,  $\Delta t_{STS}$. The method uses two input parameters, n, a positive integer, and $\nu \in (0, 1)$, which is a damping factor. The timestep allowed by the STS method is then given by
 
