@@ -136,6 +136,41 @@ Hyper-diffusion should be viewed as a numerical stabilization tool, not as a phy
 
 ---
 
+
+## Bifrost Artificial diffusion
+
+Often there is confusion between the diffusive effects from viscosity, heat conduction, and electrical resistivity in real astrophysical systems and the size of the numerical diffusive effects. Consequently, some concepts are necessary to clarify, such as "turbulent diffusion", artificial diffusion, hyper diffusion, or sub-grid scale diffusion.  
+
+Bifrost uses highly localized diffusivities while retaining the PDE's original form. Various coefficients from the numerical diffusion are appropriately chosen to conceive a simulation without developing numerical instability being as non-diffusive as possible in those locations that only require very low diffusive effects. The diffusive operator in 1D is as follows:
+
+$$\frac{\partial f}{\partial t} = .... + \frac{\partial}{\partial x}\left[\nu \Delta x (\nu_1 C_{fast} + \nu_2|u| + \nu_3 \Delta x \nabla^1_x u_x) \frac{\partial f}{\partial x} Q\left(\frac{\partial f}{\partial x}\right)\right]$$
+
+where the quenching factor is as follows.
+
+$$Q(g) = \frac{\frac{\partial}{\partial x}\left(|\frac{\partial g}{\partial x}|\right)}{|g|+\frac{1}{q}\frac{\partial}{\partial x}\left(|\frac{\partial g}{\partial x}|\right)}$$
+
+and $\nabla^1_x$ is the first-order gradient in the $x$ direction. Note the hyper-diffusion is broken down with different terms as follows:
+
+### Sound waves
+
+One type of artifact we want to eliminate comes from wave speed (phase speed) error, which may come from small variations from the discretization and could lead to small amplitude wave changes. In Bifrost, first of all, the staggered mesh warrants an accuracy at half-grid integer points. However, the truncation error can lead to growth for wavenumbers close to the Nyquist wavenumber. This First term on the right hand introduces a 4th-order diffusion term that will dampen the wave perturbation. Note that the diffusion coefficient is dimensional.
+
+As shown by [Nordlund & Gaslgard 1995](missing doc), the hyper-diffusion will effectively damp shorter waves than $2 \pi \Delta x$.
+
+#### Fast waves
+
+Similar to the previous case, we have the same situation with Magneto-acoustic (fast) waves.
+
+### Advection
+
+Small fluctuations of plasma elements transport (speed) from the advective transport will be dissipated with the second term of the hyperdiffusion. $\nu_2$ is dimensionless like $\nu_1$
+
+### Shocks
+
+The remaining term in the hyper-diffusion ensures that shocks do not generate undesired numerical artifacts in the post-shock plasma.
+
+This term is the local kinematic viscosity of the order of $\Delta u_x \Delta x$. Consequently, this viscosity is much more prominent in shocks than the previous two and localized, i.e., much smaller elsewhere. In other words, the shock viscosity is proportional to the local convergence rate.
+
 ## Relation to Course Exercises and Project
 
 Hyper-diffusive methods appear in the later parts of the course, especially where stabilization is needed in the presence of sharp gradients or high-frequency numerical noise.
@@ -152,38 +187,3 @@ https://github.com/AST-Course/AST5110/wiki/Notebooks-and-concepts
 - Damping scales like $$k^{2m}$$, strongly concentrating dissipation at high wavenumbers
 - Useful for stabilizing advection-dominated simulations while preserving large-scale structure
 - Requires careful coefficient tuning and boundary treatment
-
-
-## 2. Bifrost Artificial diffusion
-
-Often there is confusion between the diffusive effects from viscosity, heat conduction, and electrical resistivity in real astrophysical systems and the size of the numerical diffusive effects. Consequently, some concepts are necessary to clarify, such as "turbulent diffusion", artificial diffusion, hyper diffusion, or sub-grid scale diffusion.  
-
-Bifrost uses highly localized diffusivities while retaining the PDE's original form. Various coefficients from the numerical diffusion are appropriately chosen to conceive a simulation without developing numerical instability being as non-diffusive as possible in those locations that only require very low diffusive effects. The diffusive operator in 1D is as follows:
-
-$$\frac{\partial f}{\partial t} = .... + \frac{\partial}{\partial x}\left[\nu \Delta x (\nu_1 C_{fast} + \nu_2|u| + \nu_3 \Delta x \nabla^1_x u_x) \frac{\partial f}{\partial x} Q\left(\frac{\partial f}{\partial x}\right)\right]$$
-
-where the quenching factor is as follows.
-
-$$Q(g) = \frac{\frac{\partial}{\partial x}\left(|\frac{\partial g}{\partial x}|\right)}{|g|+\frac{1}{q}\frac{\partial}{\partial x}\left(|\frac{\partial g}{\partial x}|\right)}$$
-
-and $\nabla^1_x$ is the first-order gradient in the $x$ direction. Note the hyper-diffusion is broken down with different terms as follows:
-
-### 2.1 Sound waves
-
-One type of artifact we want to eliminate comes from wave speed (phase speed) error, which may come from small variations from the discretization and could lead to small amplitude wave changes. In Bifrost, first of all, the staggered mesh warrants an accuracy at half-grid integer points. However, the truncation error can lead to growth for wavenumbers close to the Nyquist wavenumber. This First term on the right hand introduces a 4th-order diffusion term that will dampen the wave perturbation. Note that the diffusion coefficient is dimensional.
-
-As shown by [Nordlund & Gaslgard 1995](missing doc), the hyper-diffusion will effectively damp shorter waves than $2 \pi \Delta x$.
-
-#### 2.1.1 Fast waves
-
-Similar to the previous case, we have the same situation with Magneto-acoustic (fast) waves.
-
-### 2.2 Advection
-
-Small fluctuations of plasma elements transport (speed) from the advective transport will be dissipated with the second term of the hyperdiffusion. $\nu_2$ is dimensionless like $\nu_1$
-
-### 2.3 Shocks
-
-The remaining term in the hyper-diffusion ensures that shocks do not generate undesired numerical artifacts in the post-shock plasma.
-
-This term is the local kinematic viscosity of the order of $\Delta u_x \Delta x$. Consequently, this viscosity is much more prominent in shocks than the previous two and localized, i.e., much smaller elsewhere. In other words, the shock viscosity is proportional to the local convergence rate.
