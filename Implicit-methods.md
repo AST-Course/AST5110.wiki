@@ -11,17 +11,13 @@ In AST5110, implicit methods are used to relax time step restrictions and to ill
 
 Consider a generic time-dependent equation:
 
-\[
-\frac{\partial u}{\partial t} = \mathcal{L}(u)
-\]
+$$\frac{\partial u}{\partial t} = \mathcal{L}(u)$$
 
 ### Explicit Methods
 
 In an explicit scheme, the solution at the next time step depends only on known quantities:
 
-\[
-u^{n+1} = u^n + \Delta t \, \mathcal{L}(u^n)
-\]
+$$u^{n+1} = u^n + \Delta t \, \mathcal{L}(u^n)$$
 
 Properties:
 - Simple to implement
