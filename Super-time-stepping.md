@@ -68,7 +68,7 @@ Key properties:
 
 Compared to standard explicit diffusion time stepping:
 
-- STS can increase the effective time step by a factor of \(\mathcal{O}(N^2)\) in favorable cases
+- STS can increase the effective time step by a factor of $$\mathcal{O}(N^2)$$ in favorable cases
 - The method is most effective when diffusion dominates and the operator has eigenvalues primarily on the negative real axis
 - STS is not designed for strongly advective or oscillatory problems, where eigenvalues have significant imaginary components
 
@@ -80,7 +80,7 @@ STS methods are primarily motivated by stability, not by high-order accuracy in 
 
 Important points:
 - Many STS variants are first-order accurate in time (unless extended)
-- Large effective time intervals \(\Delta T\) can reduce accuracy if the solution evolves on shorter timescales
+- Large effective time intervals $$\Delta T$$ can reduce accuracy if the solution evolves on shorter timescales
 - STS should be used when diffusion is stiff but the physical evolution is slow compared to the explicit diffusion time step
 
 ---
@@ -108,7 +108,7 @@ https://github.com/AST-Course/AST5110/wiki/Notebooks-and-concepts
 
 ## Key Points
 
-- Diffusion imposes strong explicit stability constraints: \(\Delta t \propto \Delta x^2\)
+- Diffusion imposes strong explicit stability constraints: $$\Delta t \propto \Delta x^2$$
 - STS accelerates explicit diffusion integration without global solves
 - Uses a sequence of stability-optimized substeps
 - Effective for diffusion-dominated operators; limited for advection/wave problems
