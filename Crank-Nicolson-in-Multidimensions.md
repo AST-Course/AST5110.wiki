@@ -43,6 +43,8 @@ $\delta^2_x u^n_{j,l} \equiv u^n_{j+1,l} - 2u^n_{j,l}+u^n_{j-1},l $
 
 and similarly for $\delta^2_y u^n_{j,l}$. This is certainly a viable scheme; the problem arises in solving the coupled linear equations. Whereas in one space dimension, the system was tridiagonal, that is no longer true, though the matrix is still very sparse.
 
+## ADI Crank–Nicolson Scheme
+
 Another possibility is a slightly different way of generalizing the Crank-Nicolson algorithm. It is still second-order accurate in time and space and unconditionally stable, but the equations are easier to solve than (2.2). Called the _alternating-direction implicit method_ (ADI), this embodies the powerful concept of _[operator splitting](Operator-splitting)_ or _time splitting_, about which we will say more below. Here, the idea is to divide each timestep into two steps of size $\Delta t/2$. Then, in each substep, a different dimension is treated implicitly:
 
 ```math
@@ -54,3 +56,62 @@ u^{n+1}_{j,l} = u^{n+1/2}_{j,l} + \frac{1}{2}\alpha\left(\delta^2_x u^{n+1/2}_{j
 ```
 
 The advantage of this method is that each substep requires only the solution of a simple tridiagonal system.
+
+A typical ADI Crank–Nicolson step consists of two substeps:
+
+1. Implicit in \(x\), explicit in \(y\)
+2. Implicit in \(y\), explicit in \(x\)
+
+This reduces the multidimensional problem to a sequence of one-dimensional implicit solves, each involving banded matrices.
+
+Properties:
+- Second-order accurate in time
+- Much lower computational cost
+- Widely used in multidimensional diffusion problems
+
+## Stability and Accuracy
+
+The Crank–Nicolson method in multiple dimensions retains unconditional stability for linear diffusion problems.
+However:
+
+- Large time steps can still reduce accuracy
+- Operator splitting introduces additional (but controlled) splitting error
+
+Stability does not guarantee physical accuracy, and time step selection must still consider the desired temporal resolution.
+
+---
+
+## Boundary Conditions
+
+Boundary conditions must be applied consistently in each implicit solve.
+Common approaches include:
+
+- Dirichlet boundary conditions
+- Neumann boundary conditions
+- Periodic boundaries
+
+In ADI methods, boundary conditions are typically enforced separately for each substep.
+
+---
+
+## Relation to Course Exercises
+
+Multidimensional Crank–Nicolson methods appear in the later parts of the course, particularly in exercises involving:
+
+- Implicit diffusion
+- Operator splitting techniques
+- Comparison between fully implicit and split methods
+
+See:
+https://github.com/AST-Course/AST5110/wiki/Notebooks-and-concepts
+
+---
+
+## Key Points
+
+- Crank–Nicolson is second-order accurate and implicit
+- Direct multidimensional formulations lead to large coupled systems
+- Operator splitting (ADI) greatly reduces computational cost
+- Stability must be balanced against accuracy and splitting errors
+
+
