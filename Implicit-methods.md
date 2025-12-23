@@ -1,5 +1,10 @@
 # Implicit methods
 
+This document introduces **implicit numerical methods** for solving partial differential equations (PDEs).
+Implicit methods play an important role in numerical modeling because they can provide improved stability properties, particularly for stiff problems and diffusive processes.
+
+In AST5110, implicit methods are used to relax time step restrictions and to illustrate the trade-off between stability and computational cost.
+
 Consider now a typical version of the __diffusion equation__
 
 $$\frac{\partial u}{\partial t} = \frac{\partial}{\partial x}\left[ D \frac{\partial u}{\partial x} \right] \tag{1}$$
