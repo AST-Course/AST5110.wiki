@@ -33,12 +33,10 @@ Rather than depending on $$x$$ and $$t$$ independently, the solution depends on 
 The central idea is to seek a solution of the form:
 
 $$
-u(x,t) = t^{-\alpha} \, f(\eta), 
-\qquad
-\eta = \frac{x}{t^{\beta}},
+u(x,t) = t^{-\alpha} \, f(\eta), \qquad \nu = \frac{x}{t^{\beta}},
 $$
 
-where \(\alpha\) and \(\beta\) are scaling exponents and \(f\) is a dimensionless profile function.
+where $$\alpha$$ and $$\beta$$ are scaling exponents and $$f$$ is a dimensionless profile function.
 
 ---
 
