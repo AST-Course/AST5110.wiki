@@ -134,6 +134,43 @@ so this method called _Crank-Nicolson_ is also unconditionally stable for any $\
 
 It is also common to variably center the timestep instead of exactly at $n + 1/2$, rather at $n + \theta$, where $0 \leq \theta \leq 1$, in which case the method goes under the name of the $\theta$-method.
 
+---
+
+## Stability Considerations
+
+Although implicit methods are often unconditionally stable for linear problems, they are not automatically accurate.
+Very large time steps can lead to:
+
+- Loss of temporal resolution
+- Excessive numerical damping
+- Unphysical solutions
+
+Stability does not replace the need for careful error analysis.
+
+---
+
+## Relation to Course Exercises
+
+Implicit methods are explored in dedicated exercises, including:
+
+- Implicit diffusion solvers
+- Newton–Raphson iteration
+- Comparison of explicit and implicit time integration
+- Super time-stepping techniques
+
+See:
+https://github.com/AST-Course/AST5110/wiki/Notebooks-and-concepts
+
+---
+
+## Key Points
+
+- Implicit methods relax time step restrictions
+- They require solving algebraic systems at each time step
+- Particularly useful for stiff and diffusive problems
+- Stability must be balanced against accuracy and cost
+
+
 ## Content
 
 - [Newton-Raphson method](Newton-Raphson-method)
