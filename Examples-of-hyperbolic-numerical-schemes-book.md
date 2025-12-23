@@ -31,6 +31,8 @@ Numerical schemes for hyperbolic PDEs must address several challenges:
 
 No single scheme is optimal in all situations; different schemes balance accuracy and robustness differently.
 
+---
+
 ### finite-difference explicit schemes
 
 The following are some well-known examples of finite-difference __explicit__ schemes for the scalar advection equation. C=center, F=forward, B=Backward, T=Time, S=Space, e.g., FTBS= _Forward-time backward-space_.'
@@ -78,6 +80,8 @@ Two common numerical artifacts in hyperbolic schemes are:
 
 First-order schemes are typically diffusive, while higher-order schemes tend to be dispersive.
 
+---
+
 ### finite-difference implicit schemes
 
 The following are some well-known examples of finite-difference __implicit__ schemes for the scalar advection equation.
@@ -88,6 +92,8 @@ The following are some well-known examples of finite-difference __implicit__ sch
 | Upwind (BTFS) | $u^{n+1}_j = u^{n}_j - \frac{\Delta t}{\Delta x}\lambda(u^{n+1}_{j+1}-u^{n+1}_{j})$ |  (1st/1st) | highly unstable | despite that its implicit  |
 | Downwind (BTBS) | $u^{n+1}_j = u^{n}_j - \frac{\Delta t}{\Delta x}\lambda(u^{n+1}_{j}-u^{n+1}_{j-1})$ |  (1st/1st)  | yes because its implicit |  extremely diffusive |
 
+
+---
 
 ### finite-difference central schemes
 
