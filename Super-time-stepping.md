@@ -1,10 +1,10 @@
 # Other methods that can relax the stiffness (Super-time stepping or wave methods)
 
-This document introduces **super time stepping (STS)**, a family of explicit integration techniques designed to accelerate the stable time integration of diffusion-dominated problems.
+In here we introduce **super time stepping (STS)**, a family of explicit integration techniques designed to accelerate the stable time integration of diffusion-dominated problems.
 
 Super time stepping is useful when explicit methods are preferred for simplicity or efficiency, but standard explicit schemes are limited by very small time steps due to diffusive stability constraints.
 
-In AST5110 / AST9110, STS is introduced as an alternative to fully implicit diffusion solvers and as an example of stability-driven algorithm design.
+In AST5110, STS is introduced as an alternative to fully implicit diffusion solvers and as an example of stability-driven algorithm design.
 
 ---
 
