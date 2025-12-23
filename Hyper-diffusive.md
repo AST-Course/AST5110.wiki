@@ -63,32 +63,30 @@ Note that the Navier Stokes PDEs are conservative, which needs to be addressed i
 
 A hyper-diffusion operator replaces the second derivative by a higher-order derivative, typically of even order:
 
-\[
-\frac{\partial u}{\partial t} = -\nu_{2m} \frac{\partial^{2m} u}{\partial x^{2m}}
-\]
+$$\frac{\partial u}{\partial t} = -\nu_{2m} \frac{\partial^{2m} u}{\partial x^{2m}}$$
 
 where:
-- \(m \ge 2\) is an integer
-- \(\nu_{2m}\) is the hyper-diffusion coefficient
+- $$m \ge 2$$ is an integer
+- $$\nu_{2m}$$ is the hyper-diffusion coefficient
 
 Common choices include:
-- Fourth-order diffusion (\(2m = 4\))
-- Sixth-order diffusion (\(2m = 6\))
+- Fourth-order diffusion ($$2m = 4$$)
+- Sixth-order diffusion ($$2m = 6$$)
 
-In Fourier space, the damping rate scales like \(k^{2m}\), which concentrates damping much more strongly toward the highest wavenumbers.
+In Fourier space, the damping rate scales like $$k^{2m}$$, which concentrates damping much more strongly toward the highest wavenumbers.
 
 ---
 
 ## Spectral Interpretation
 
-Consider a Fourier mode \(u \propto e^{ikx}\).
-For standard diffusion, the damping rate is proportional to \(k^2\).
-For hyper-diffusion of order \(2m\), the damping rate is proportional to \(k^{2m}\).
+Consider a Fourier mode $$u \propto e^{ikx}$$.
+For standard diffusion, the damping rate is proportional to $$k^2$$.
+For hyper-diffusion of order \(2m\), the damping rate is proportional to $$k^{2m}$$.
 
 This implies:
 
-- Long wavelengths (small \(k\)) are weakly affected
-- Short wavelengths (large \(k\)) are strongly damped
+- Long wavelengths (small $$k$$) are weakly affected
+- Short wavelengths (large $$k$$) are strongly damped
 
 As a result, hyper-diffusion can stabilize numerical solutions while retaining large-scale features more effectively than standard diffusion.
 
@@ -96,16 +94,14 @@ As a result, hyper-diffusion can stabilize numerical solutions while retaining l
 
 ## Discrete Hyper-diffusion Operators
 
-In finite difference form, hyper-diffusion is implemented using higher-order difference stencils that approximate \(\partial^{2m}/\partial x^{2m}\).
+In finite difference form, hyper-diffusion is implemented using higher-order difference stencils that approximate $$\partial^{2m}/\partial x^{2m}$$.
 These stencils require additional grid points compared to second-order diffusion and require careful treatment at boundaries.
 
 Hyper-diffusion is often applied as an additional term in an evolution equation, for example:
 
-\[
-\frac{\partial u}{\partial t} + \mathcal{A}(u) = \mathcal{D}_{\mathrm{hyper}}(u)
-\]
+$$\frac{\partial u}{\partial t} + \mathcal{A}(u) = \mathcal{D}_{\mathrm{hyper}}(u)$$
 
-where \(\mathcal{A}\) is an advection or transport operator and \(\mathcal{D}_{\mathrm{hyper}}\) is a hyper-diffusive stabilization term.
+where $$\mathcal{A}$$ is an advection or transport operator and $$\mathcal{D}_{\mathrm{hyper}}$$ is a hyper-diffusive stabilization term.
 
 ---
 
@@ -117,7 +113,7 @@ A coefficient that is too large can unnecessarily damp physically relevant struc
 
 In practice, coefficients are often chosen based on:
 - Stability considerations
-- Grid resolution (\(\Delta x\))
+- Grid resolution ($$\Delta x$$)
 - Desired damping time scale for near-grid modes
 
 When hyper-diffusion is used with explicit time integration, the time step may be restricted by a diffusion-like stability condition, which becomes more stringent with higher-order operators.
@@ -153,7 +149,7 @@ https://github.com/AST-Course/AST5110/wiki/Notebooks-and-concepts
 ## Key Points
 
 - Hyper-diffusion uses higher-order derivatives to target near-grid-scale noise
-- Damping scales like \(k^{2m}\), strongly concentrating dissipation at high wavenumbers
+- Damping scales like $$k^{2m}$$, strongly concentrating dissipation at high wavenumbers
 - Useful for stabilizing advection-dominated simulations while preserving large-scale structure
 - Requires careful coefficient tuning and boundary treatment
 
