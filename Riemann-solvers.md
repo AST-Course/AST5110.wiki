@@ -1,5 +1,28 @@
 # Riemann Solvers
 
+This document introduces **Riemann solvers**, which are a central component of modern numerical methods for solving **hyperbolic partial differential equations (PDEs)** in conservation form.
+
+Riemann solvers are widely used in computational fluid dynamics and astrophysical simulations to compute stable and physically consistent fluxes across cell interfaces.
+
+---
+
+## Conservation Laws
+
+Many hyperbolic PDEs of interest can be written in conservative form:
+
+$$\frac{\partial \mathbf{u}}{\partial t} + \frac{\partial \mathbf{F}(\mathbf{u})}{\partial x} = 0$$
+
+where:
+- $$\mathbf{u}$$ is the vector of conserved variables
+- $$\mathbf{F}(\mathbf{u})$$ is the flux vector
+
+Examples include the Euler equations of hydrodynamics and the equations of magnetohydrodynamics (MHD).
+
+---
+
+## The Riemann Problem
+
+
 A Riemann problem is an initial value problem involving one or a system of hyperbolic PDEs, with piecewise constant initial data separated by one discontinuity. A Riemann problem is solved using Riemann solvers. 
 
 Riemann problem and Riemann solvers are of great interest for various reasons. Riemann problem, while being simplified and idealized, can describe the fundamental behaviors (e.g., shock wave) of various hyperbolic PDEs, and thus, Riemann solvers can be used for a wide range of topics. In this course we have introduced several finite-difference methods, which are efficient and whose properties may be rigorously analyzed. Riemann solvers are relatively complicated, but they can be flexible for unstructured discretization, e.g. unstructured finite volume method and smooth particle hydrodynamics.
