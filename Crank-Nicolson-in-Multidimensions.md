@@ -8,6 +8,22 @@ In AST5110, the multidimensional Crank–Nicolson method is used to illustrate h
 ---
 
 ## Review of the Crank–Nicolson Method
+For a time-dependent equation of the form
+
+$$\frac{\partial u}{\partial t} = \mathcal{L}(u),$$
+
+the Crank–Nicolson discretization is given by
+
+$$u^{n+1}=u^n+\frac{\Delta t}{2}\left[\mathcal{L}(u^n)+\mathcal{L}(u^{n+1})\right].$$
+
+Properties:
+- Second-order accurate in time
+- Unconditionally stable for linear diffusion problems
+- Time-centered and weakly dissipative
+
+---
+
+## Multidimensional Diffusion Equation
 
 Let us consider the two-dimensional diffusion equation,
 
