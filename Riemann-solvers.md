@@ -84,7 +84,7 @@ Common approximate solvers include:
 The **Rusanov solver** is one of the simplest approximate Riemann solvers.
 The numerical flux is given by:
 
-\[
+$$
 \mathbf{F}_{i+1/2}
 = \frac{1}{2}
 \left[
@@ -93,9 +93,9 @@ The numerical flux is given by:
 \right]
 - \frac{1}{2} a_{\max}
 (\mathbf{u}_R - \mathbf{u}_L)
-\]
+$$
 
-where \(a_{\max}\) is the maximum characteristic speed.
+where $4a_{\max}$$ is the maximum characteristic speed.
 
 Properties:
 - Very robust
@@ -134,7 +134,7 @@ Properties:
 
 In a finite-volume scheme, the update equation is:
 
-\[
+$$
 \mathbf{u}_i^{n+1}
 =
 \mathbf{u}_i^n
@@ -143,9 +143,9 @@ In a finite-volume scheme, the update equation is:
 \left(
 \mathbf{F}_{i+1/2} - \mathbf{F}_{i-1/2}
 \right)
-\]
+$$
 
-The Riemann solver provides the interface fluxes \(\mathbf{F}_{i\pm1/2}\).
+The Riemann solver provides the interface fluxes $$\mathbf{F}_{i\pm1/2}$$.
 
 ---
 
@@ -153,14 +153,14 @@ The Riemann solver provides the interface fluxes \(\mathbf{F}_{i\pm1/2}\).
 
 Riemann-solver-based schemes are subject to the CFL condition:
 
-\[
+$$
 \Delta t
 \le
 C
 \frac{\Delta x}{a_{\max}}
-\]
+$$
 
-where \(a_{\max}\) is the maximum signal speed.
+where $$a_{\max}$$ is the maximum signal speed.
 
 
 ---
