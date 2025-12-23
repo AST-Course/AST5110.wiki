@@ -32,7 +32,17 @@ $$
 \end{cases}
 $$
 
-Riemann problem and Riemann solvers are of great interest for various reasons. Riemann problem, while being simplified and idealized, can describe the fundamental behaviors (e.g., shock wave) of various hyperbolic PDEs, and thus, Riemann solvers can be used for a wide range of topics. In this course we have introduced several finite-difference methods, which are efficient and whose properties may be rigorously analyzed. Riemann solvers are relatively complicated, but they can be flexible for unstructured discretization, e.g. unstructured finite volume method and smooth particle hydrodynamics.
+
+## Purpose of Riemann Solvers
+
+Riemann problem and Riemann solvers are of great interest for various reasons. Riemann problem can describe the fundamental behaviors (e.g., shock wave) of various hyperbolic PDEs, and thus, Riemann solvers can be used for a wide range of topics. 
+
+Riemann solvers are used to:
+
+- Determine the correct direction and speed of information propagation
+- Compute numerical fluxes at cell interfaces
+- Enforce conservation properties
+- Stabilize solutions in the presence of shocks and discontinuities
 
 Moreover, Riemann problem's analytical solutions provide good tests for any numerical codes. More generally, its self-similar or self-preserving solution allows having a unique variable ($x/t$) instead of $x$ and $t$ separately [see also ex_2a_analytical](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_2a_analytical.ipynb). Therefore, Riemann solvers may improve both waves (characteristics) and non-smooth waves (shocks and contacts), which can be advantageous for solving complex problems. The literature is very extended and involves extensive knowledge of mathematics and physics [1]. However, the simple examples below provide the most basic and important idea of Riemann solvers. 
 
@@ -86,6 +96,9 @@ and
 $S = u_{R} = u_L = u_{RL}$ 
 
 And there is no simple way to choose between the three speeds. So we usually define $r_{RL}$ as the largest characteristic value of  $|A_{RL}|$. 
+
+
+In this course we have introduced several finite-difference methods, which are efficient and whose properties may be rigorously analyzed. Riemann solvers are relatively complicated, but they can be flexible for unstructured discretization, e.g. unstructured finite volume method and smooth particle hydrodynamics.
 
 You may test your own Riemann solver in [ex_4b](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_4b.ipynb), and also compare the Riemann solver with the conservative finite-difference discretization in [Conservative](https://github.com/AST-Course/AST5110/wiki/Conservative). 
 
