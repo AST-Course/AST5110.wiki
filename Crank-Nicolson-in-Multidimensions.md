@@ -1,5 +1,14 @@
 # 2 Crank-Nicolson in Multidimensions (ADI methods)
 
+Here we introduce the **Crank–Nicolson method in multiple spatial dimensions**.
+The Crank–Nicolson scheme is a second-order accurate implicit time integration method that is widely used for parabolic partial differential equations (PDEs), particularly diffusion-type problems.
+
+In AST5110, the multidimensional Crank–Nicolson method is used to illustrate how implicit methods extend to higher dimensions and how operator splitting can be employed to reduce computational complexity.
+
+---
+
+## Review of the Crank–Nicolson Method
+
 Let us consider the two-dimensional diffusion equation,
 
 $$\frac{\partial u}{\partial t} = D \left(\frac{\partial^2 u }{\partial x^2}+ \frac{\partial^2 u}{\partial y^2} \right)  \tag{2.1}$$
