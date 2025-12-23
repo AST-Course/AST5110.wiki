@@ -1,5 +1,3 @@
-# Self-similar solution for parabolic equations 
-
 # Self-Similar Solution for a Parabolic Equation
 
 In here we introduce the concept of **self-similar solutions** for parabolic partial differential equations (PDEs), with the diffusion equation as the primary example.
