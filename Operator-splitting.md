@@ -9,6 +9,8 @@ In AST5110, operator splitting is used to combine numerical methods introduced e
 
 ---
 
+## Motivation
+
 Operator splitting is a standard technique to advance in time the solution at each timestep separately for groups of terms that contain different physics (hence with different numerical requirements).  For instance, diffusive terms such as
 
 $$\frac{\partial u}{\partial t} =  \frac{\partial }{\partial x}\left( D\frac{\partial u}{\partial x}\right) \tag{1}$$
@@ -22,6 +24,10 @@ explicitly. Considering an equation that contains these terms:
 $$\frac{\partial u}{\partial t} =  A\, u + v\frac{\partial u}{\partial x} + \frac{\partial }{\partial x}\left( D\frac{\partial u}{\partial x}\right) $$
 
 then each term could be separated and solved over a timestep $\Delta t$ determined by von Neuman analysis for each term separately. For instance, one might use an explicit scheme for the advective term combined with a Crank-Nicolson or another implicit scheme for the diffusion term.
+
+---
+
+## Basic Principle
 
 This could be done with the so-called Operator Splitting (OS). The basic idea of operator splitting, which is also called time splitting or the method of fractional steps, is this: Suppose you have an initial value equation of the form
 
