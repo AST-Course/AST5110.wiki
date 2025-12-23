@@ -1,5 +1,13 @@
 # 1. Newton-Raphson method
 
+Here we introduce the **Newton–Raphson method**, a widely used iterative technique for solving **nonlinear algebraic equations** and systems of equations. In numerical modeling, Newton–Raphson methods are a central tool for solving the nonlinear systems that arise from **implicit discretizations** of partial differential equations (PDEs).
+
+In AST5110, the Newton–Raphson method is used primarily in the context of implicit time integration.
+
+---
+
+## Nonlinear Systems in Numerical Methods
+
 In general, in implicit methods, one is striving to solve a set of PDEs on a mesh covering $N$ points where ${\bf f}$ which are functions of the unknowns at timestep $n + 1$ (as well as the variables at timestep $n$ or earlier) such that
 
 $${\bf f} (...,\rho_{j-1}^{n+1},u_{j-1}^{n+1},\rho_j^{n+1},u_j^{n+1},\rho_{j+1}^{n+1},u_{j+1}^{n+1},...) = 0$$
