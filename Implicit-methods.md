@@ -58,6 +58,11 @@ Consider now a typical version of the __diffusion equation__
 
 $$\frac{\partial u}{\partial t} = \frac{\partial}{\partial x}\left[ D \frac{\partial u}{\partial x} \right] \tag{1}$$
 
+
+an explicit method requires:
+
+$$\Delta t \propto \Delta x^2$$
+
 Equation (1) can be formulated as a conservative flux equation by setting the flux $F$ to
 
 $$F = -D \frac{\partial u}{\partial x}$$
