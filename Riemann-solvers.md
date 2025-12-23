@@ -81,19 +81,19 @@ Common approximate solvers include:
 
 The two most popular linear approximations for a non-linear scalar function $f(u)$ are tangent and secant line approximations. The tangent line about $u_L$ is: 
 
-$f(u) \approx a(u_L) (u-u_L) + f(u_L),$
+$F(u) \approx a(u_L) (u-u_L) + F(u_L),$
 
 where $a(u) = f'(u)$. This solution is best near $u_L$ and gets progressively worse away from $u_L$. Similarly, the tangent line about $u_R$ is: 
 
-$f(u) \approx a(u_R) (u-u_R) + f(u_R),$
+$F(u) \approx a(u_R) (u-u_R) + F(u_R),$
 
 It is desired to find a linear approximation that clings to the function in the entire interval $u_L$ and $u_R$. In particular, 
 
-$f(u) \approx a(u_{RL}) (u-u_R) + f(u_R),$
+$F(u) \approx a(u_{RL}) (u-u_R) + F(u_R),$
 
 where 
 
-$a(u_{RL}) = \frac{f(u_R)-f(u_L)}{u_R-u_L}$
+$a(u_{RL}) = \frac{F(u_R)-F(u_L)}{u_R-u_L}$
 
 Roe's method finds a linear solution of the above in the Euler equations, which describe hydrodynamics problems.
 The **Roe solver** linearizes the flux Jacobian around an averaged state.
@@ -113,7 +113,7 @@ Entropy fixes are often required.
 Roe's may still be too expensive and complex.The **Rusanov solver** is one of the simplest approximate Riemann solvers.
 The numerical flux is given by:
 
-$\bf{ f(u)} = r_{RL} \bf{u} + \bf{b_{RL}}$
+$\bf{ F(u)} = r_{RL} \bf{u} + \bf{b_{RL}}$
 
 where $r_{RL}$ is any constant scalar and $b_{RL}$ is a any constant vector. Then an approximate linear Rieman problem is: 
 
@@ -136,8 +136,7 @@ and
 
 $S = u_{R} = u_L = u_{RL}$ 
 
-And there is no simple way to choose between the three speeds. So we usually define $r_{RL}$ as the largest characteristic value of  $|A_{RL}|$. 
-
+And there is no simple way to choose between the three speeds. So we usually define $r_{RL}$ as the largest characteristic value of  $|A_{RL}|$. In other words:
 
 
 $$ \mathbf{F}_{i+1/2} = \frac{1}{2} \left[ \mathbf{F}(\mathbf{u}_L) + \mathbf{F}(\mathbf{u}_R) \right] - \frac{1}{2} a_{\max} (\mathbf{u}_R - \mathbf{u}_L) $$
