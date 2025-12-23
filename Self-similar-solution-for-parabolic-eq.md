@@ -59,7 +59,13 @@ For the one-dimensional linear equation, the solution becomes
 $$u(x,t)=u_0(1+\chi t)^{-\frac{1}{2}} \exp\left(-\frac{x^2}{2R_{\sigma}^2(t)} \right)$$
 
 where $R_{\sigma}(t)=R_{\sigma 0}(1+\chi t)^{\frac{1}{2}}$, $\chi=\frac{2 \eta}{R_{\sigma 0}^2}$. Here 
-where $R_{\sigma}(t)$ is the standard deviation of the Gaussian distribution. The total quantity is $\phi_0=(2\pi)^{\frac{1}{2}}u_0R_{\sigma 0}$. The 1D solution can be used to test the implementation in [ex_5](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_5.ipynb). Note: here, $u_0 = \max[u(t = 0)]$ is the initial representative peak value.
+where $R_{\sigma}(t)$ is the standard deviation of the Gaussian distribution. The total quantity is $\phi_0=(2\pi)^{\frac{1}{2}}u_0R_{\sigma 0}$. 
+
+Key properties:
+- The solution remains Gaussian in shape
+- The width grows like \(\sqrt{t}\)
+- The amplitude decreases like \(t^{-1/2}\)
+- The total integral \(\int u\,dx\) is conserved
 
 ---
 
@@ -81,6 +87,8 @@ They also offer exact benchmark solutions that can be used to test:
 ---
 
 ## Relation to Course Exercises
+
+The 1D solution can be used to test the implementation in [ex_5](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_5.ipynb). Note: here, $u_0 = \max[u(t = 0)]$ is the initial representative peak value.
 
 Self-similar diffusion solutions are relevant in exercises involving:
 
