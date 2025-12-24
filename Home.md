@@ -150,36 +150,52 @@ The course material is compiled from diverse resources, including:
 
 ## Self-Similarity & Theory
 
-15. **Barenblatt, G. I.**  
+15. **Pattle, R. E.**
+    Q. J. Mech. Appl. Math., 12, 407, 1959
+    https://academic.oup.com/qjmam/article/12/4/407/1851084
+
+16. **Furuseth, S. V., Cherry, G., & Martínez-Sykora, J.** 
+    A&A, 659, A186, 2024
+    https://doi.org/10.1051/0004-6361/202451707
+
+17. **Moreno-Insertis, F., Nóbrega-Siverio, D., Priest, E. R., & Hood, A. W.**
+    A&A, 662, A42, 2022
+    https://www.aanda.org/articles/aa/pdf/2022/06/aa41449-21.pdf
+
+18. [Furuseth, S. V., Cherry, G., Martinez-Sykora, J.](https://ui.adsabs.harvard.edu/abs/2024A%26A...691A..79F/abstract)
+
+19. **Barenblatt, G. I.**  
     *Scaling, Self-Similarity, and Intermediate Asymptotics*  
     Cambridge University Press, 1996  
     https://doi.org/10.1017/CBO9780511599149
 
-16. **Evans, L. C.**  
+20. **Evans, L. C.**  
     *Partial Differential Equations*  
     AMS, 2nd ed., 2010  
     https://bookstore.ams.org/gsm-19
 
 ## Python, Reproducibility & Workflow
 
-17. **Langtangen, H. P.**  
+21. **Langtangen, H. P.**  
     *A Primer on Scientific Programming with Python*  
     Springer, 2016  
     https://link.springer.com/book/10.1007/978-3-662-49887-3
 
-18. **Wilson et al.**  
+22. **Wilson et al.**  
     *Best Practices for Scientific Computing*  
     PLOS Biology, 2014  
     https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001745
 
-19. **Jupyter Book Documentation**  
+23. **Jupyter Book Documentation**  
     https://jupyterbook.org
 
 ## Other courses ##
-20. F. Moreno-Insertis 
+
+24. F. Moreno-Insertis 
     Numerical simulation techniques for fluid dynamics, Universidad de La Laguna.
     2018
-21. V. H. Hansteen 
+
+25. V. H. Hansteen 
     AST 5110 Numerical modeling, University of Oslo
     2018
 
