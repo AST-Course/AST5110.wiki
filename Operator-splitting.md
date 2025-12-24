@@ -59,17 +59,30 @@ $$u^{n+1} = U_m(u^{n+(m-1)/m},\Delta t) \tag{5}$$
 
 where $t=n\, \Delta t$ and $\Delta t\rightarrow 0$.
 
+The accuracy depends on how the operators are combined.
+
 The following describes different techniques where one could apply an OS.
+
+---
 
 ## Lie-Trotter Splitting
 
-Lie-Trotter splitting is a first-order splitting method that solves two sub-problems sequentially on subintervals $[t^n,t^{n+1}]$ where $t^{n+1/2} = t^n + \Delta t/2$ and $\Delta t = t^{n+1}-t^n$. The different subproblems are connected via the initial conditions as follows:
+Lie-Trotter (also called Godunov splitting) splitting is a first-order splitting method that solves two sub-problems sequentially on subintervals $[t^n,t^{n+1}]$ where $t^{n+1/2} = t^n + \Delta t/2$ and $\Delta t = t^{n+1}-t^n$. The different subproblems are connected via the initial conditions as follows:
 
 $\frac{\partial u}{\partial t} = F_1 u(t)$ with $t \in [t^n,t^{n+1}]$ and $u(t^n)=u^n_{sp}$
 
 $\frac{\partial v}{\partial t} = F_2 v(t)$ with $t \in [t^n,t^{n+1}]$ and $v(t^n)=u(t^{n+1})$
 
 where $u^n_{sp}= U_0$. The approximated split solution at the point $t=t^{n+1}$ is defined as $u^{n+1}_{sp}=v(t^{n+1})$.
+
+Properties:
+- First-order accurate in time
+- Simple to implement
+- Splitting error is \(\mathcal{O}(\Delta t)\)
+
+The order of operators matters: $$F_1 F_2\neq F_2 F_1$$ in general.
+
+--- 
 
 ## Strang Splitting
 
@@ -83,6 +96,15 @@ $\frac{\partial w}{\partial t} = F_1 w(t)$ with $t \in [t^{n+1/2},t^{n+1}]$ and 
 
 where $t^{n+1/2} = t^n + \Delta t/2$, and the approximated split solution at the point  $t=t^{n+1/2}$ is defined as $u^{n+1}_{sp}=w(t^{n+1})$.
 
+Properties:
+- Second-order accurate in time
+- Widely used in practice
+- Splitting error is \(\mathcal{O}(\Delta t^2)\)
+
+Strang splitting is often used when combining advection and diffusion or when mixing transport with source terms.
+
+--- 
+
 ## Additive Splitting
 
 The additive operator splitting method is a first-order method, and it is based on a simple idea in which we solve the different sub-problems using the same initial condition. The computed split solution of the two sub-problems is added, and the initial condition is subtracted from the sum. In this manner, we obtain a splitting method where the different sub-problems do not affect each other. This motivates the use of additive splitting, first because the result of an additive operator splitting is independent of the order in which the operators are applied. For methods like Lie-Trotter and Strang splitting, the operators will generally not commute in the non-linear case, which means the result depends on the order in which the operators are applied. Another advantage is that the operators are applied independently so that they can be computed in parallel.
@@ -95,6 +117,8 @@ $\frac{\partial v}{\partial t} = F_2 v(t)$ with $t \in [t^n,t^{n+1}]$ and $v(t^n
 u^{n+1}_{sp} = u(t^{n+1}) + v(t^{n+1}) - u^n_{sp}
 ```
 
+which corresponds to an explicit treatment of each term in the same step.
+This approach is simple but may inherit the strongest stability restrictions among the operators.
 
 ## Alternating-direction implicit (ADI) method
 
@@ -111,3 +135,54 @@ $$u^{n+1} = U_m(u^{n+(m-1)/m},\Delta t/m)  \,~~ (6)$$
 The timestep for each fractional step in (6) is now only $1/m$ of the whole timestep because each partial operation acts with the original operator's terms.
 
 Equation (6) is usually, though not always, stable as a differencing scheme for the operator $F$. In fact, as a rule of thumb, it is often sufficient to have stable $U_i$’s only for the operator pieces having the highest number of spatial derivatives — the other $U_i$’s can be _unstable_ —to make the overall scheme stable!
+
+--- 
+
+## Splitting Error
+
+Operator splitting introduces an additional error because the full coupled operator is not evolved exactly.
+This **splitting error** depends on the commutator of the operators:
+
+$$[\mathcal{A},\mathcal{B}] = \mathcal{A}\mathcal{B} - \mathcal{B}\mathcal{A}.$$
+
+If the operators commute, splitting becomes more accurate.
+If they do not commute, the splitting error can be significant unless \(\Delta t\) is sufficiently small.
+
+---
+
+## Stability Considerations
+
+Stability of a split method depends on:
+
+- The stability of each sub-step solver
+- The order and type of splitting
+- Interactions between operators (especially for stiff terms)
+
+Operator splitting is commonly combined with:
+- implicit treatment of diffusion
+- explicit treatment of advection
+- super time stepping for diffusive components
+
+---
+
+## Relation to Course Exercises
+
+Operator splitting is addressed explicitly in later exercises, where students implement and compare different splitting strategies, such as:
+
+- Additive splitting
+- Lie splitting
+- Strang splitting
+- Predictor–corrector variants
+
+See:
+https://github.com/AST-Course/AST5110/wiki/Notebooks-and-concepts
+
+---
+
+## Key Points
+
+- Operator splitting decomposes complex PDEs into simpler subproblems
+- Lie splitting is first-order; Strang splitting is second-order
+- Splitting introduces additional error related to operator commutators
+- Splitting enables using specialized solvers for different physical processes
+- Stability and accuracy must be analyzed for the combined method
