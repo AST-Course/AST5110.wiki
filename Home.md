@@ -131,42 +131,57 @@ The course material is compiled from diverse resources, including:
     Cambridge University Press, 1998  
     https://doi.org/10.1017/CBO9780511605604
 
+11. **W. H. Press et al.** 
+    Cambridge University Press.
+    [Numerical Recipes](http://numerical.recipes)
+
+12. **Å. Nordlund & K. Galsgaard** 
+    *A 3D MHD code for Parallel Computers*
+    1995
+
+13. **B. Gudiksen et al.** 
+    A&A 531, A154, 2011: The stellar atmosphere simulation code Bifrost: Code description and validation
+    https://www.aanda.org/articles/aa/pdf/2011/07/aa16520-11.pdf
+
+14. **Q. Wargnier et al. (2025)**
+    *Time-Adaptive PIROCK Method with Error Control for Multi-Fluid and Single-Fluid MHD Systems*
+    A&A 695, A262
+    https://ui.adsabs.harvard.edu/abs/2024arXiv240915552W/abstract
+
 ## Self-Similarity & Theory
 
-11. **Barenblatt, G. I.**  
+15. **Barenblatt, G. I.**  
     *Scaling, Self-Similarity, and Intermediate Asymptotics*  
     Cambridge University Press, 1996  
     https://doi.org/10.1017/CBO9780511599149
 
-12. **Evans, L. C.**  
+16. **Evans, L. C.**  
     *Partial Differential Equations*  
     AMS, 2nd ed., 2010  
     https://bookstore.ams.org/gsm-19
 
 ## Python, Reproducibility & Workflow
 
-13. **Langtangen, H. P.**  
+17. **Langtangen, H. P.**  
     *A Primer on Scientific Programming with Python*  
     Springer, 2016  
     https://link.springer.com/book/10.1007/978-3-662-49887-3
 
-14. **Wilson et al.**  
+18. **Wilson et al.**  
     *Best Practices for Scientific Computing*  
     PLOS Biology, 2014  
     https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001745
 
-15. **Jupyter Book Documentation**  
+19. **Jupyter Book Documentation**  
     https://jupyterbook.org
 
-- F. Moreno-Insertis (2018): Numerical simulation techniques for fluid dynamics, Universidad de La Laguna.
-- V. H. Hansteen (2018): AST 5110 Numerical modeling, University of Oslo.
-- W. H. Press et al.: [Numerical Recipes](http://numerical.recipes), Cambridge University Press.
-- Culbert B. Laney: Computational Gasdynamics, Cambridge University Press.
-- K. W. Morton and D. F. Mayers: Numerical Solution of Partial Differential Equations, Cambridge University Press.
-- Å. Nordlund & K. Galsgaard (1995): A 3D MHD code for Parallel Computers.
-- B. Gudiksen et al. (2011): The stellar atmosphere simulation code Bifrost: Code description and validation, [A&A 531, A154](https://www.aanda.org/articles/aa/pdf/2011/07/aa16520-11.pdf).
-- Q. Wargnier et al. (2025): Time-Adaptive PIROCK Method with Error Control for Multi-Fluid and Single-Fluid MHD Systems, [A&A 695, A262](https://ui.adsabs.harvard.edu/abs/2024arXiv240915552W/abstract).
-- E. F. Toro, Riemann Solvers and Numerical Methods for Fluid Dynamics, 3rd Edition, Springer, 2009.
+## Other courses ##
+20. F. Moreno-Insertis 
+    Numerical simulation techniques for fluid dynamics, Universidad de La Laguna.
+    2018
+21. V. H. Hansteen 
+    AST 5110 Numerical modeling, University of Oslo
+    2018
 
 
 ## 📌 Tips for Success
