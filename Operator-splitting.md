@@ -146,7 +146,7 @@ This **splitting error** depends on the commutator of the operators:
 $$[F_1, F_2] = F_1 F_2 - F_2 F_1$$
 
 If the operators commute, splitting becomes more accurate.
-If they do not commute, the splitting error can be significant unless \(\Delta t\) is sufficiently small.
+If they do not commute, the splitting error can be significant unless $$\Delta t$$ is sufficiently small.
 
 ---
 
