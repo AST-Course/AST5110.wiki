@@ -15,20 +15,26 @@ Optionally, students can enhance their skills by extending their code to 2D or 3
 
 Numerical simulations are a cornerstone of modern astrophysics. In this course, you will learn how to:
 
-- [**Discretization**](https://github.com/AST-Course/AST5110/wiki/Discretization): Delve into discretizing continuous models.
-- [**Introduction to PDEs and Classifications**](https://github.com/AST-Course/AST5110/wiki/Introduction-to-PDEs-and-classifications): Fundamentals of Partial Differential Equations and their classifications.
-- [**Errors**](https://github.com/AST-Course/AST5110/wiki/Errors): Insight into various computational error types.
-- [**Stability**](https://github.com/AST-Course/AST5110/wiki/Stability): Explore Von Neumann analysis, the CFL condition, and stability principles.
-- [**Numerical Schemes**](https://github.com/AST-Course/AST5110/wiki/Examples-of-hyperbolic-numerical-schemes-book):
-  - [Hyper Diffusive methods](https://github.com/AST-Course/AST5110/wiki/Hyper-diffusive)
-  - [Riemann Solvers](https://github.com/AST-Course/AST5110/wiki/Riemann-solvers)
-  - [Staggered Mesh techniques](https://github.com/AST-Course/AST5110/wiki/Staggered-mesh)
-- [**Implicit Methods**](https://github.com/AST-Course/AST5110/wiki/Implicit-methods): 
-  - [Newton-Raphson Method](https://github.com/AST-Course/AST5110/wiki/Newton-Raphson-method)
-  - [Crank-Nicolson in Multidimensions](https://github.com/AST-Course/AST5110/wiki/Crank-Nicolson-in-Multidimensions)
-  - [Super Time Stepping](https://github.com/AST-Course/AST5110/wiki/Super-time-stepping)
-  - [Self-similar Solutions for Parabolic Equations](https://github.com/AST-Course/AST5110/wiki/Self-similar-solution-for-parabolic-eq)
-- [**Operator Splitting**](https://github.com/AST-Course/AST5110/wiki/Operator-splitting): Techniques and applications.
+**Mathematical and Numerical Foundations**
+- [Discretization](Discretization): Delve into discretizing continuous models.
+- [Introduction to PDEs and Classifications](Introduction-to-PDEs-and-classifications): Fundamentals of Partial Differential Equations and their classifications.
+- [Error analysis](Errors): Insight into various computational error types.
+- [Stability Concepts](Stability): Explore Von Neumann analysis, the CFL condition, and stability principles.
+
+**Numerical Schemes and Methods**
+- [Basic Numerical Schemes](Examples-of-hyperbolic-numerical-schemes-book)
+- [Hyper Diffusive methods](Hyper-diffusive)
+- [Riemann Solvers](Riemann-solvers)
+- [Staggered Mesh techniques](Staggered-mesh)
+- [Implicit Methods](Implicit-methods)  
+- [Newton-Raphson Method](Newton-Raphson-method)
+- [Crank-Nicolson in Multidimensions](Crank-Nicolson-in-Multidimensions)
+- [Super Time Stepping](Super-time-stepping)
+- [Operator Splitting](Operator-splitting)  
+
+**Special Topics and Applications**
+- [Self-similar Solution for Parabolic Eq.](Self-similar-solution-for-parabolic-eq)
+
 
 ## 📁 Repository Structure
 
