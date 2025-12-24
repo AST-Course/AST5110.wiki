@@ -75,33 +75,88 @@ The course contains two repositories and a wiki. This repository is organized in
 
 The course material is compiled from diverse resources, including:
 
-Core Numerical PDE & Scientific Computing Texts (Primary)
-LeVeque, R. J. Finite Volume Methods for Hyperbolic Problems Cambridge University Press, 2002
-  → Essential reference for:
-    - Riemann solvers
-    - Hyperbolic PDEs
-    - Conservation laws
-    - Operator splitting
-LeVeque, R. J.
-Numerical Methods for Conservation Laws
-Birkhäuser, 1992
-→ Classic theoretical foundation for stability, consistency, and convergence.
-Strikwerda, J. C.
-Finite Difference Schemes and Partial Differential Equations
-SIAM, 2nd ed., 2004
-→ Excellent for:
-Discretization
-Stability analysis
-Error analysis
-Implicit and explicit schemes
-Morton, K. W., & Mayers, D. F.
-Numerical Solution of Partial Differential Equations
-Cambridge University Press, 2005
-→ Broad, rigorous coverage of:
-PDE classifications
-Finite difference methods
-Stability and convergence
+## Core Numerical PDE & Scientific Computing
 
+1. **LeVeque, R. J.**  
+   *Finite Volume Methods for Hyperbolic Problems*  
+   Cambridge University Press, 2002  
+   https://doi.org/10.1017/CBO9780511791253
+
+2. **LeVeque, R. J.**  
+   *Numerical Methods for Conservation Laws*  
+   Birkhäuser, 1992  
+   https://link.springer.com/book/10.1007/978-3-0348-8629-1
+
+3. **Strikwerda, J. C.**  
+   *Finite Difference Schemes and Partial Differential Equations*  
+   SIAM, 2nd ed., 2004  
+   https://epubs.siam.org/doi/book/10.1137/1.9780898717938
+
+4. **Morton, K. W., & Mayers, D. F.**  
+   *Numerical Solution of Partial Differential Equations*  
+   Cambridge University Press, 2005  
+   https://doi.org/10.1017/CBO9780511812248
+
+## Implicit Methods & Time Integration
+
+5. **Ascher, U. M., & Petzold, L. R.**  
+   *Computer Methods for Ordinary Differential Equations and Differential-Algebraic Equations*  
+   SIAM, 1998  
+   https://epubs.siam.org/doi/book/10.1137/1.9781611971392
+
+6. **Hundsdorfer, W., & Verwer, J. G.**  
+   *Numerical Solution of Time-Dependent Advection-Diffusion-Reaction Equations*  
+   Springer, 2003  
+   https://link.springer.com/book/10.1007/978-3-662-09017-6
+
+7. **Alexiades, V., Amiez, G., & Gremaud, P.-A.**  
+   *Super-Time-Stepping Acceleration of Explicit Schemes for Parabolic Problems*  
+   Communications in Numerical Methods in Engineering, 1996  
+   https://doi.org/10.1002/(SICI)1099-0887(199610)12:1<31::AID-CNM453>3.0.CO;2-O
+
+## Computational Physics & Applied Methods
+
+8. **Toro, E. F.**  
+   *Riemann Solvers and Numerical Methods for Fluid Dynamics*  
+   Springer, 3rd ed., 2009  
+   https://link.springer.com/book/10.1007/b79761
+
+9. **Fletcher, C. A. J.**  
+   *Computational Techniques for Fluid Dynamics*  
+   Springer, 1991  
+   https://link.springer.com/book/10.1007/978-3-642-97088-7
+
+10. **Laney, C. B.**  
+    *Computational Gasdynamics*  
+    Cambridge University Press, 1998  
+    https://doi.org/10.1017/CBO9780511605604
+
+## Self-Similarity & Theory
+
+11. **Barenblatt, G. I.**  
+    *Scaling, Self-Similarity, and Intermediate Asymptotics*  
+    Cambridge University Press, 1996  
+    https://doi.org/10.1017/CBO9780511599149
+
+12. **Evans, L. C.**  
+    *Partial Differential Equations*  
+    AMS, 2nd ed., 2010  
+    https://bookstore.ams.org/gsm-19
+
+## Python, Reproducibility & Workflow
+
+13. **Langtangen, H. P.**  
+    *A Primer on Scientific Programming with Python*  
+    Springer, 2016  
+    https://link.springer.com/book/10.1007/978-3-662-49887-3
+
+14. **Wilson et al.**  
+    *Best Practices for Scientific Computing*  
+    PLOS Biology, 2014  
+    https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001745
+
+15. **Jupyter Book Documentation**  
+    https://jupyterbook.org
 
 - F. Moreno-Insertis (2018): Numerical simulation techniques for fluid dynamics, Universidad de La Laguna.
 - V. H. Hansteen (2018): AST 5110 Numerical modeling, University of Oslo.
