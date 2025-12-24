@@ -71,9 +71,37 @@ The course contains two repositories and a wiki. This repository is organized in
 - [Course library](https://github.com/AST-Course/nm_lib)
 
 
-## Further Reading
+## Further Reading and References 
 
 The course material is compiled from diverse resources, including:
+
+Core Numerical PDE & Scientific Computing Texts (Primary)
+LeVeque, R. J. Finite Volume Methods for Hyperbolic Problems Cambridge University Press, 2002
+  → Essential reference for:
+    - Riemann solvers
+    - Hyperbolic PDEs
+    - Conservation laws
+    - Operator splitting
+LeVeque, R. J.
+Numerical Methods for Conservation Laws
+Birkhäuser, 1992
+→ Classic theoretical foundation for stability, consistency, and convergence.
+Strikwerda, J. C.
+Finite Difference Schemes and Partial Differential Equations
+SIAM, 2nd ed., 2004
+→ Excellent for:
+Discretization
+Stability analysis
+Error analysis
+Implicit and explicit schemes
+Morton, K. W., & Mayers, D. F.
+Numerical Solution of Partial Differential Equations
+Cambridge University Press, 2005
+→ Broad, rigorous coverage of:
+PDE classifications
+Finite difference methods
+Stability and convergence
+
 
 - F. Moreno-Insertis (2018): Numerical simulation techniques for fluid dynamics, Universidad de La Laguna.
 - V. H. Hansteen (2018): AST 5110 Numerical modeling, University of Oslo.
