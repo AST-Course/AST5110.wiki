@@ -143,7 +143,7 @@ Equation (6) is usually, though not always, stable as a differencing scheme for 
 Operator splitting introduces an additional error because the full coupled operator is not evolved exactly.
 This **splitting error** depends on the commutator of the operators:
 
-$$[\mathcal{A},\mathcal{B}] = \mathcal{A}\mathcal{B} - \mathcal{B}\mathcal{A}.$$
+$$[F_1, F_2] = F_1 F_2 - F_2 F_1$$
 
 If the operators commute, splitting becomes more accurate.
 If they do not commute, the splitting error can be significant unless \(\Delta t\) is sufficiently small.
