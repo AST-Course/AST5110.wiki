@@ -162,40 +162,38 @@ The course material is compiled from diverse resources, including:
     A&A, 662, A42, 2022
     https://www.aanda.org/articles/aa/pdf/2022/06/aa41449-21.pdf
 
-18. [Furuseth, S. V., Cherry, G., Martinez-Sykora, J.](https://ui.adsabs.harvard.edu/abs/2024A%26A...691A..79F/abstract)
-
-19. **Barenblatt, G. I.**  
+18. **Barenblatt, G. I.**  
     *Scaling, Self-Similarity, and Intermediate Asymptotics*  
     Cambridge University Press, 1996  
     https://doi.org/10.1017/CBO9780511599149
 
-20. **Evans, L. C.**  
+19. **Evans, L. C.**  
     *Partial Differential Equations*  
     AMS, 2nd ed., 2010  
     https://bookstore.ams.org/gsm-19
 
 ## Python, Reproducibility & Workflow
 
-21. **Langtangen, H. P.**  
+20. **Langtangen, H. P.**  
     *A Primer on Scientific Programming with Python*  
     Springer, 2016  
     https://link.springer.com/book/10.1007/978-3-662-49887-3
 
-22. **Wilson et al.**  
+21. **Wilson et al.**  
     *Best Practices for Scientific Computing*  
     PLOS Biology, 2014  
     https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001745
 
-23. **Jupyter Book Documentation**  
+22. **Jupyter Book Documentation**  
     https://jupyterbook.org
 
 ## Other courses ##
 
-24. F. Moreno-Insertis 
+23. F. Moreno-Insertis 
     Numerical simulation techniques for fluid dynamics, Universidad de La Laguna.
     2018
 
-25. V. H. Hansteen 
+24. V. H. Hansteen 
     AST 5110 Numerical modeling, University of Oslo
     2018
 
