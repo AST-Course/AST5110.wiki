@@ -1,4 +1,40 @@
-# Self-similar solution for parabolic equations 
+# Self-Similar Solution for a Parabolic Equation
+
+In here we introduce the concept of **self-similar solutions** for parabolic partial differential equations (PDEs), with the diffusion equation as the primary example.
+
+Self-similar solutions are important both as analytical tools and as reference solutions for validating numerical methods, particularly in exercises involving diffusion and semi-explicit and implicit schemes in AST5110.
+
+---
+
+## Parabolic Equations and Diffusion
+
+A prototypical parabolic PDE is the diffusion equation:
+
+$$\frac{\partial u}{\partial t} = \eta \frac{\partial^2 u}{\partial x^2}  \tag{1}$$
+
+
+where:
+- $$u(x,t)$$ is the unknown field
+- $$\eta$$ is the diffusion coefficient (assumed constant)
+
+Diffusion equations exhibit smoothing behavior and spread information with a characteristic length scale that grows in time.
+
+---
+
+## What Is a Self-Similar Solution?
+
+A **self-similar solution** is a solution whose shape is preserved under a suitable rescaling of variables.
+Rather than depending on $$x$$ and $$t$$ independently, the solution depends on a combined similarity variable.
+
+The central idea is to seek a solution of the form:
+
+$$
+u(x,t) = t^{-\alpha} \, f(\nu), \qquad \nu = \frac{x}{t^{\beta}},
+$$
+
+where $$\alpha$$ and $$\beta$$ are scaling exponents and $$f$$ is a dimensionless profile function.
+
+---
 
 Let us consider the following parabolic Eq.
 
@@ -23,7 +59,59 @@ For the one-dimensional linear equation, the solution becomes
 $$u(x,t)=u_0(1+\chi t)^{-\frac{1}{2}} \exp\left(-\frac{x^2}{2R_{\sigma}^2(t)} \right)$$
 
 where $R_{\sigma}(t)=R_{\sigma 0}(1+\chi t)^{\frac{1}{2}}$, $\chi=\frac{2 \eta}{R_{\sigma 0}^2}$. Here 
-where $R_{\sigma}(t)$ is the standard deviation of the Gaussian distribution. The total quantity is $\phi_0=(2\pi)^{\frac{1}{2}}u_0R_{\sigma 0}$. The 1D solution can be used to test the implementation in [ex_5](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_5.ipynb). Note: here, $u_0 = \max[u(t = 0)]$ is the initial representative peak value.
+where $R_{\sigma}(t)$ is the standard deviation of the Gaussian distribution. The total quantity is $\phi_0=(2\pi)^{\frac{1}{2}}u_0R_{\sigma 0}$. 
+
+Key properties:
+- The solution remains Gaussian in shape
+- The width grows like \(\sqrt{t}\)
+- The amplitude decreases like \(t^{-1/2}\)
+- The total integral \(\int u\,dx\) is conserved
+
+---
+
+## General Interpretation
+
+Self-similar solutions provide insight into:
+
+- How solutions spread in time
+- Conservation properties
+- Scaling behavior of parabolic systems
+
+They also offer exact benchmark solutions that can be used to test:
+
+- Convergence rates
+- Implementation of diffusion operators
+- Boundary condition handling
+- Time integration accuracy
+
+---
+
+## Relation to Course Exercises
+
+The 1D solution can be used to test the implementation in [ex_5](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_5.ipynb). Note: here, $u_0 = \max[u(t = 0)]$ is the initial representative peak value.
+
+Self-similar diffusion solutions are relevant in exercises involving:
+
+- Diffusion and implicit schemes
+- Crank–Nicolson methods
+- Super time stepping
+- Error and convergence verification against analytical solutions
+
+See:
+https://github.com/AST-Course/AST5110/wiki/Notebooks-and-concepts
+
+---
+
+## Key Points
+
+- Parabolic (diffusion) equations have a natural scaling length $$\propto \sqrt{t}$$
+- Self-similar solutions depend on a combined variable $$x/\sqrt{t}$$
+- The fundamental diffusion solution is Gaussian
+- Self-similar solutions are useful for validation and error analysis
+
+---
+
+## References
 
 [1] [Pattle, R. E. 1959, Q. J. Mech. Appl. Math., 12, 407](https://academic.oup.com/qjmam/article/12/4/407/1851084)
 
