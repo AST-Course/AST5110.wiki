@@ -16,7 +16,7 @@ Optionally, students can enhance their skills by extending their code to 2D or 3
 Numerical simulations are a cornerstone of modern astrophysics. In this course, you will learn how to:
 
 **Mathematical and Numerical Foundations**
-- [Discretization](Discretization): Delve into discretizing continuous models.
+- [Discretization](Discretization): Basics of numerical discretization
 - [Introduction to PDEs and Classifications](Introduction-to-PDEs-and-classifications): Fundamentals of Partial Differential Equations and their classifications.
 - [Error analysis](Errors): Insight into various computational error types.
 - [Stability Concepts](Stability): Explore Von Neumann analysis, the CFL condition, and stability principles.
