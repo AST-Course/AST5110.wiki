@@ -187,8 +187,8 @@ After each presentation, students will receive immediate feedback and their prel
 
 The grading criteria are as follows:
 
-•	C/D grade: This is the very minimum to pass the course. Completion of required tasks and the basic mini-project (1D HD code fully validated).
+•	Master: C/D grade, PhD: Fail: This is the very minimum to pass the course. Completion of required tasks and the basic mini-project (1D HD code fully validated).
 
-•	B/A grade: Completion of optional tasks and/or an extended mini-project, demonstrating a deeper understanding and more advanced skills.
+•	Master: B/A grade, PhD: Pass: Completion of optional tasks and/or an extended mini-project, demonstrating a deeper understanding and more advanced skills.
 
-Evaluation will consider the tasks, final project, oral presentation, quality of code, validation efforts, and depth of analysis. Students will be assessed individually based on their unique project development and contributions. The tasks can contribute 30% to the score, and the project 70%. Consequently, having all tasks (optional included), but only the minimum for the project, is good enough for a B. The miniproject can do an A by itself, having proven to go beyond the minimum, understood the theory, and applied it to the project. Having both: some of the optionals and expanding on the mini-project will help reach grade A. 
+Evaluation will consider the tasks, final project, oral presentation, quality of code, validation efforts, and depth of analysis. Students will be assessed individually based on their unique project development and contributions. The tasks can contribute 35% to the score, and the project 65%. Consequently, having all tasks (optional included), but only the minimum for the project, is good enough for a B. The miniproject can do an A by itself, having proven to go beyond the minimum, understood the theory, and applied it to the project. Having both: some of the optionals and expanding on the mini-project will help reach grade A. 
