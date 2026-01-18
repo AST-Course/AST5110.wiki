@@ -82,13 +82,11 @@ The final presentation also serves as a platform for students to share their wor
 
 The course will primarily use Python for all tasks and projects. While students are permitted to use other programming languages, doing so may require additional effort and coordination.
 
-Two Git repositories will support the coursework:
+Two Git repositories and a wiki will support the coursework:
 
-•	nm_lib: A Python library where students will contribute their functions.
+    o	Notebooks/ – Contains Jupyter Notebooks organized into: Exercises, examples, and projects
 
-•	Notebooks Repository: Contains Jupyter Notebooks organized into:
-
-    o	Notebooks/ – Exercises, examples, and projects
+    o	nm_lib: A Python library where students will contribute their functions.
 
     o	AST5110.wiki/ – Comprehensive documentation on course topics
 
