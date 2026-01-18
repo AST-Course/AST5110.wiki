@@ -22,9 +22,9 @@ Given the nature of coding, errors and bugs are expected. Each task submission w
 
 In addition to the required tasks, there are “optional tasks”:
 
-•	PhD students (AST9110): Completion of optional tasks is mandatory. The course is evaluated on a pass/fail basis.
+•	PhD students: Completion of optional tasks is mandatory. The course is evaluated on a pass/fail basis.
 
-•	Master’s students (AST5110): Optional tasks are not required, but completing them can enhance final grades.
+•	Master’s students: Optional tasks are not required, but completing them can enhance final grades.
 
 This approach ensures all students meet a minimum standard, while offering opportunities for those seeking a deeper or broader understanding.
 
