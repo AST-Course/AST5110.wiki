@@ -8,7 +8,7 @@ The course is organized around two primary components:
 
 ## Format of Lectures and Tutorials
 
-As an adjunct professor based in the United States, I have adapted the course structure to accommodate the geographic distance. The lectures will be performed on-site intensively over a two-week period, with sessions lasting 3–4 hours each day, during which we will cover both theoretical material and practical tasks.
+As an adjunct professor based in the United States, I have adapted the course structure to accommodate the geographic distance. The lectures will be performed on-site intensively over a two-week period, with sessions lasting 3 hours each day, during which we will cover both theoretical material and practical tasks.
 
 Following this period, students will engage in weekly small-group meetings (30 minutes each), conducted remotely. A local assistant teacher will be available at the Institute of Theoretical Astrophysics, while I will remain accessible via email, Slack, Zoom, or other online platforms as needed. These weekly tutorials will support task revision, troubleshoot coding issues, and provide guidance for mini-project development.
 
