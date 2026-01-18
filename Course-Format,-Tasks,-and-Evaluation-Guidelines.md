@@ -12,7 +12,7 @@ As an adjunct professor based in the United States, I have adapted the course st
 
 Following this period, students will engage in weekly small-group meetings (30 minutes each), conducted remotely. A local assistant teacher will be available at the Institute of Theoretical Astrophysics, while I will remain accessible via email, Slack, Zoom, or other online platforms as needed. These weekly tutorials will support task revision, troubleshoot coding issues, and provide guidance for mini-project development.
 
-Students are not expected to complete the tasks during the initial two-week lecture period. Task completion may extend over several months. To support this process, I may organize an additional longer Zoom session midway through the semester to revisit and reinforce the second half of the tasks if requested.
+Students are not expected to complete the tasks during the initial two-week lecture period. Task completion may extend over a few months. To support this process, I may organize an additional longer Zoom session midway through the semester to revisit and reinforce the second half of the tasks if requested.
 
 # Tasks
 
