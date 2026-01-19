@@ -1,4 +1,4 @@
-# Exercise Instructions — AST5110 / AST9110
+# Exercise Instructions — AST5110
 
 This document describes the recommended workflow for completing exercises in **AST5110** using a private GitHub fork of the course repository. The goal of this workflow is to ensure that your work is reproducible, clearly structured, and easy to review.
 
