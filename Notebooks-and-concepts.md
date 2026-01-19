@@ -59,7 +59,7 @@ The notebooks are organized to reflect the progression of the course syllabus:
   Experiments with numerical stability, staggered meshes, and different derivative schemes (`ex_3.ipynb`, `ex_4.ipynb`).
 
 - **Implicit Methods:**  
-  Introduction of implicit schemes that allow larger time steps and improved stability (`ex_5.ipynb`).{index=5}
+  Introduction of implicit schemes that allow larger time steps and improved stability (`ex_5.ipynb`).
 
 - **Operator Splitting:**  
   Methods for combining numerical operators to treat complex PDEs (`ex_6.ipynb`). 
