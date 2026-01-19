@@ -47,7 +47,7 @@ To allow instructors to review your work, add them as collaborators to your priv
 2. Open **Settings → Manage access**.
 3. Invite the following users:
    - `jumasy`
-   - `a04051127` or "fanzhan" when you use your uio github account.
+   - `a04051127` or 'fanzhan' when you use your uio github account.
 
 ---
 
