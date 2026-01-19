@@ -61,7 +61,7 @@ Below an example is given for setting up private forks of these two repositories
    ```
 
 
- Note: (I) if you are using your uio github account, you need to add "https://github.uio.no/" before <yourusername>. (II) Without GitHub CLI you can still create a private repository, but may need a few more steps. However, you may not have GitHub CLI. To install it, you can use the command 
+ Note: (I) if you are using your uio github account, you need to add "https://github.uio.no/" before "\<yourusername\>". (II) Without GitHub CLI you can still create a private repository, but may need a few more steps. However, you may not have GitHub CLI. To install it, you can use the command 
    ```bash
    brew install gh
    ```
