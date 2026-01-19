@@ -98,6 +98,11 @@ and follow the prompt, installing GitHub CLI.
    ```bash
    git remote add upstream git@github.com:AST-Course/AST5110.git
    ```
+   when you use the `ssh` protocol, or
+   ```bash
+   git remote add origin https://github.com/AST-Course/AST5110.git
+   ```
+   when you use the `https` protocol.
 
 8. **Update Your Private Fork (Optional)**:  
    - Fetch updates: 
