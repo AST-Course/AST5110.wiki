@@ -33,7 +33,7 @@ For example, the forward difference approximation of a derivative:
 
 $$\frac{f_{i+1} - f_i}{\Delta x}$$
 
-approximates the exact derivative with an error proportional to $\Delta x$$.
+approximates the exact derivative with an error proportional to $\Delta x$.
 
 Truncation error determines the **order of accuracy** of a numerical scheme.
 
