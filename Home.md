@@ -1,6 +1,6 @@
 # AST5110: Numerical Modeling
 
-Welcome to AST5110, , a course on numerical modeling with applications to astrophysics. This wiki contains the **theoretical background, explanations, and practical guidance** needed to complete the course exercises and projects. The course focuses on understanding, implementing, and testing numerical methods for solving **partial differential equations (PDEs)** relevant to astrophysical problems.
+Welcome to AST5110, a course on numerical modeling with applications to astrophysics. This wiki contains the **theoretical background, explanations, and practical guidance** needed to complete the course exercises and projects. The course focuses on understanding, implementing, and testing numerical methods for solving **partial differential equations (PDEs)** relevant to astrophysical problems.
 
 
 The course begins with the discretization of functions and their convergence. Utilizing Burger's equation, we explore stability using different spatial derivatives. Key elements such as time advancement and initial validation tests are integral to this phase. These tests also facilitate the integration of a Continuous Integration (CI) pipeline, ensuring code reliability for each new commit in the _nm_lib_ library.
