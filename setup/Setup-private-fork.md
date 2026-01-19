@@ -82,6 +82,11 @@ and follow the prompt, installing GitHub CLI.
    ```bash
    git remote add origin git@github.com:<yourusername>/<yourrepositoryname>.git
    ```
+   when you use the `ssh` protocol, or
+   ```bash
+   git remote add origin https://github.com/<yourusername>/<yourrepositoryname>.git
+   ```
+   when you use the `https` protocol.
 
 6. **Push the Local Repository to Your New Private Repository**:  
    ```bash
