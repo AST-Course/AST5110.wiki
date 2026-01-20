@@ -119,9 +119,8 @@ of this equation via relaxation with a very long t since the system is uncondi
 
 Of course, solving the diffusion equation with a very long $\Delta t$ will not necessarily give a very _accurate_ time-dependent solution. If we want additional accuracy, we can combine the stability of an implicit method with a method that is second order in space and time by forming the average of the BTCS and FTCS schemes:
 
-```math
-\frac{u^{n+1}_j - u^n_j}{\Delta t} = \frac{D}{2} \left[ \frac{u^{n+1}_{j+1}-2u^{n+1}_j-u^{n+1}_{j-1} + u^n_{j+1} - 2u^n_j - u^n_{j-1}}{\Delta x^2} \right] \tag{3}
-```
+$$\frac{u^{n+1}_j - u^n_j}{\Delta t} = \frac{D}{2} \left[ \frac{u^{n+1}_{j+1}-2u^{n+1}_j-u^{n+1}_{j-1} + u^n_{j+1} - 2u^n_j - u^n_{j-1}}{\Delta x^2} \right] \tag{3}$$
+
 
 Both left and right-hand sides are centered at timestep $n+ 1/2$, so the method is second-order accurate in time. The amplification factor is
 
