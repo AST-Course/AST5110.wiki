@@ -14,8 +14,8 @@ $$\frac{\partial u}{\partial t} = \eta \frac{\partial^2 u}{\partial x^2}  \tag{1
 
 
 where:
-- $$u(x,t)$$ is the unknown field
-- $$\eta$$ is the diffusion coefficient (assumed constant)
+- $u(x,t)$ is the unknown field
+- $\eta$ is the diffusion coefficient (assumed constant)
 
 Diffusion equations exhibit smoothing behavior and spread information with a characteristic length scale that grows in time.
 
@@ -28,11 +28,9 @@ Rather than depending on $$x$$ and $$t$$ independently, the solution depends on 
 
 The central idea is to seek a solution of the form:
 
-$$
-u(x,t) = t^{-\alpha} \, f(\nu), \qquad \nu = \frac{x}{t^{\beta}},
-$$
+$$u(x,t) = t^{-\alpha} \, f(\nu), \qquad \nu = \frac{x}{t^{\beta}},$$
 
-where $$\alpha$$ and $$\beta$$ are scaling exponents and $$f$$ is a dimensionless profile function.
+where $\alpha$ and $\beta$ are scaling exponents and $$f$$ is a dimensionless profile function.
 
 ---
 
@@ -63,9 +61,9 @@ where $R_{\sigma}(t)$ is the standard deviation of the Gaussian distribution. Th
 
 Key properties:
 - The solution remains Gaussian in shape
-- The width grows like \(\sqrt{t}\)
-- The amplitude decreases like \(t^{-1/2}\)
-- The total integral \(\int u\,dx\) is conserved
+- The width grows like $\sqrt{t}$
+- The amplitude decreases like $t^{-1/2}$
+- The total integral $\int u\,dx$ is conserved
 
 ---
 
@@ -104,8 +102,8 @@ https://github.com/AST-Course/AST5110/wiki/Notebooks-and-concepts
 
 ## Key Points
 
-- Parabolic (diffusion) equations have a natural scaling length $$\propto \sqrt{t}$$
-- Self-similar solutions depend on a combined variable $$x/\sqrt{t}$$
+- Parabolic (diffusion) equations have a natural scaling length $\propto \sqrt{t}$
+- Self-similar solutions depend on a combined variable $x/\sqrt{t}$
 - The fundamental diffusion solution is Gaussian
 - Self-similar solutions are useful for validation and error analysis
 
