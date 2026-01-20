@@ -42,10 +42,10 @@ In a one-dimensional staggered mesh:
 - Scalar quantities (e.g. density, pressure) are defined at **cell centers**
 - Fluxes or velocities are defined at **cell interfaces**
 
-For a grid with spacing $$\Delta x$$:
+For a grid with spacing $\Delta x$:
 
-- Cell centers are located at $$x_i = i\,\Delta x$$
-- Cell interfaces are located at $$x_{i+1/2} = (i + 1/2)\,\Delta x$$
+- Cell centers are located at $x_i = i\,\Delta x$
+- Cell interfaces are located at $x_{i+1/2} = (i + 1/2)\,\Delta x$
 
 This arrangement naturally aligns fluxes with the locations where they are evaluated.
 
