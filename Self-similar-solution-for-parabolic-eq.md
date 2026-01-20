@@ -24,13 +24,13 @@ Diffusion equations exhibit smoothing behavior and spread information with a cha
 ## What Is a Self-Similar Solution?
 
 A **self-similar solution** is a solution whose shape is preserved under a suitable rescaling of variables.
-Rather than depending on $$x$$ and $$t$$ independently, the solution depends on a combined similarity variable.
+Rather than depending on $x$ and $t$ independently, the solution depends on a combined similarity variable.
 
 The central idea is to seek a solution of the form:
 
 $$u(x,t) = t^{-\alpha} \, f(\nu), \qquad \nu = \frac{x}{t^{\beta}},$$
 
-where $\alpha$ and $\beta$ are scaling exponents and $$f$$ is a dimensionless profile function.
+where $\alpha$ and $\beta$ are scaling exponents and $f$ is a dimensionless profile function.
 
 ---
 
