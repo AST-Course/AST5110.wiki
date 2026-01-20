@@ -106,9 +106,9 @@ The **Lax equivalence theorem** states that for linear initial-value problems, c
 
 Errors are often quantified using norms, such as:
 
-- $$L_1$$ norm
-- $$L_2$$ norm
-- $$L_\infty$$ norm
+- $L_1$ norm
+- $L_2$$ norm
+- $L_\infty$ norm
 
 These norms provide different measures of the magnitude and distribution of errors across the computational domain.
 
