@@ -48,9 +48,7 @@ approximates the exact derivative with an error proportional to $\Delta x$.
 
 Truncation error determines the **order of accuracy** of a numerical scheme.
 
----
-
-## Order of Accuracy
+### Order of Accuracy
 
 A numerical approximation is said to be of order $$p$$ if the leading truncation error scales as:
 
