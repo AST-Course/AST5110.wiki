@@ -58,7 +58,6 @@ Consider now a typical version of the __diffusion equation__
 
 $$\frac{\partial u}{\partial t} = \frac{\partial}{\partial x}\left[ D \frac{\partial u}{\partial x} \right] \tag{1}$$
 
-
 an explicit method requires:
 
 $$\Delta t \propto \Delta x^2$$
@@ -71,9 +70,7 @@ but as we shall see, the appearance of the second derivative makes a significant
 
 Let us first discretize equation 1 using the FTCS scheme and, for simplicity, that $D$ is constant. We then get
 
-```math
-\frac{u^{n+1}_j - u^n_j}{\Delta t} = D \left[ \frac{u^n_{j+1}-2u^n_j-u^n_{j-1}}{\Delta x^2} \right]
-```
+$$\frac{u^{n+1}_j - u^n_j}{\Delta t} = D \left[ \frac{u^n_{j+1}-2u^n_j-u^n_{j-1}}{\Delta x^2} \right]$$
 
 If we carry out von Neumann stability analysis on this equation, we find
 
