@@ -89,9 +89,8 @@ but since we have that $\lambda > \Delta x$, it follows that we will have to run
 So, let us reformulate the problem using a Backward time, centered space (BTCS) method. The
 equation 1 becomes
 
-```math
-\frac{u^{n+1}_j - u^n_j}{\Delta t} = D \left[ \frac{u^{n+1}_{j+1}-2u^{n+1}_j-u^{n+1}_{j-1}}{\Delta x^2} \right]\, \tag{2}
-```
+
+$$\frac{u^{n+1}_j - u^n_j}{\Delta t} = D \left[ \frac{u^{n+1}_{j+1}-2u^{n+1}_j-u^{n+1}_{j-1}}{\Delta x^2} \right]\, \tag{2}$$
 
 Ignoring for a moment the question of how to solve this equation, define
 
