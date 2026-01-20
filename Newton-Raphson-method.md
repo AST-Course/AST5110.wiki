@@ -85,8 +85,8 @@ The efficiency of the Newton–Raphson method depends strongly on the efficiency
 
 The iteration is typically terminated when one or more of the following conditions are met:
 
-- The norm of the residual \(\|\mathbf{F}\|\) falls below a tolerance
-- The update \(\|\delta \mathbf{u}\|\) becomes sufficiently small
+- The norm of the residual $|mathbf{F}|$ falls below a tolerance
+- The update $|\delta \mathbf{u}|$ becomes sufficiently small
 - A maximum number of iterations is reached
 
 Proper stopping criteria are essential to ensure both accuracy and efficiency.
@@ -99,7 +99,7 @@ To improve robustness, especially for difficult nonlinear problems, the Newton u
 
 $$\mathbf{u}^{(k+1)} = \mathbf{u}^{(k)} + \alpha \, \delta \mathbf{u}$$
 
-with \(0 < \alpha \le 1\).
+with $0 < \alpha \le 1$.
 
 Damping or line-search strategies can prevent divergence and improve convergence from poor initial guesses.
 
