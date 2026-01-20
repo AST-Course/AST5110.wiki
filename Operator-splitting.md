@@ -80,7 +80,7 @@ Properties:
 - Simple to implement
 - Splitting error is \(\mathcal{O}(\Delta t)\)
 
-The order of operators matters: $$F_1 F_2\neq F_2 F_1$$ in general.
+The order of operators matters: $F_1 F_2\neq F_2 F_1$ in general.
 
 --- 
 
@@ -99,7 +99,7 @@ where $t^{n+1/2} = t^n + \Delta t/2$, and the approximated split solution at the
 Properties:
 - Second-order accurate in time
 - Widely used in practice
-- Splitting error is \(\mathcal{O}(\Delta t^2)\)
+- Splitting error is $\mathcal{O}(\Delta t^2)$
 
 Strang splitting is often used when combining advection and diffusion or when mixing transport with source terms.
 
