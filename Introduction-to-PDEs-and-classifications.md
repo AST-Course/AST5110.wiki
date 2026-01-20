@@ -78,12 +78,12 @@ $$D = B^2 - 4AC$$
 
 ---
 
-### Elliptic Equations ($$D < 0$$)
+### Elliptic Equations ($D < 0$)
 
 Elliptic equations describe systems in equilibrium.
 
 Example:
-$$\nabla^2 u = 0$$
+$\nabla^2 u = 0$
 
 Properties:
 - No real characteristic curves
@@ -99,7 +99,7 @@ Where $\rho$ is the source term, if the source term equals zero, the equation is
 
 ---
 
-### Parabolic Equations ($$D = 0$$)
+### Parabolic Equations ($D = 0$)
 
 Parabolic equations describe diffusive or dissipative processes.
 
@@ -116,12 +116,12 @@ Parabolic PDEs place strong constraints on numerical stability.
 
 ---
 
-### Hyperbolic Equations ($$D > 0$$)
+### Hyperbolic Equations ($D > 0$)
 
 Hyperbolic equations describe wave propagation and transport.
 
 Example:
-$$\frac{\partial u}{\partial t} + c \frac{\partial u}{\partial x} = 0$$
+$\frac{\partial u}{\partial t} + c \frac{\partial u}{\partial x} = 0$
 
 Properties:
 - Real characteristic curves
