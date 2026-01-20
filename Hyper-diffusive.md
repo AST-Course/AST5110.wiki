@@ -66,22 +66,22 @@ A hyper-diffusion operator replaces the second derivative by a higher-order deri
 $$\frac{\partial u}{\partial t} = -\nu_{2m} \frac{\partial^{2m} u}{\partial x^{2m}}$$
 
 where:
-- $$m \ge 2$$ is an integer
-- $$\nu_{2m}$$ is the hyper-diffusion coefficient
+- $m \ge 2$ is an integer
+- $\nu_{2m}$ is the hyper-diffusion coefficient
 
 Common choices include:
-- Fourth-order diffusion ($$2m = 4$$)
-- Sixth-order diffusion ($$2m = 6$$)
+- Fourth-order diffusion ($2m = 4$)
+- Sixth-order diffusion ($2m = 6$)
 
-In Fourier space, the damping rate scales like $$k^{2m}$$, which concentrates damping much more strongly toward the highest wavenumbers.
+In Fourier space, the damping rate scales like $k^{2m}$, which concentrates damping much more strongly toward the highest wavenumbers.
 
 ---
 
 ## Spectral Interpretation
 
-Consider a Fourier mode $$u \propto e^{ikx}$$.
-For standard diffusion, the damping rate is proportional to $$k^2$$.
-For hyper-diffusion of order \(2m\), the damping rate is proportional to $$k^{2m}$$.
+Consider a Fourier mode $u \propto e^{ikx}$.
+For standard diffusion, the damping rate is proportional to $k^2$.
+For hyper-diffusion of order \(2m\), the damping rate is proportional to $k^{2m}$.
 
 This implies:
 
@@ -94,14 +94,14 @@ As a result, hyper-diffusion can stabilize numerical solutions while retaining l
 
 ## Discrete Hyper-diffusion Operators
 
-In finite difference form, hyper-diffusion is implemented using higher-order difference stencils that approximate $$\partial^{2m}/\partial x^{2m}$$.
+In finite difference form, hyper-diffusion is implemented using higher-order difference stencils that approximate $\partial^{2m}/\partial x^{2m}$.
 These stencils require additional grid points compared to second-order diffusion and require careful treatment at boundaries.
 
 Hyper-diffusion is often applied as an additional term in an evolution equation, for example:
 
 $$\frac{\partial u}{\partial t} + \mathcal{A}(u) = \mathcal{D}_{\mathrm{hyper}}(u)$$
 
-where $$\mathcal{A}$$ is an advection or transport operator and $$\mathcal{D}_{\mathrm{hyper}}$$ is a hyper-diffusive stabilization term.
+where $$\mathcal{A}$$ is an advection or transport operator and $\mathcal{D}_{\mathrm{hyper}}$ is a hyper-diffusive stabilization term.
 
 ---
 
