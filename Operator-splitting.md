@@ -113,9 +113,7 @@ $\frac{\partial u}{\partial t} = F_1 u(t)$ with $t \in [t^n,t^{n+1}]$ and $u(t^n
 
 $\frac{\partial v}{\partial t} = F_2 v(t)$ with $t \in [t^n,t^{n+1}]$ and $v(t^n)=u^n_{sp}$
 
-```math
-u^{n+1}_{sp} = u(t^{n+1}) + v(t^{n+1}) - u^n_{sp}
-```
+$$u^{n+1}_{sp} = u(t^{n+1}) + v(t^{n+1}) - u^n_{sp}$$
 
 which corresponds to an explicit treatment of each term in the same step.
 This approach is simple but may inherit the strongest stability restrictions among the operators.
