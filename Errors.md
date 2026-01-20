@@ -48,7 +48,7 @@ approximates the exact derivative with an error proportional to $\Delta x$.
 
 Truncation error determines the **order of accuracy** of a numerical scheme.
 
-### Order of Accuracy
+### - Order of Accuracy
 
 A numerical approximation is said to be of order $$p$$ if the leading truncation error scales as:
 
@@ -80,12 +80,12 @@ The behavior of error propagation depends on:
 - The type of PDE being solved
 - Stability properties of the method
 
-### * Stability or amplitude errors
+### 1) Stability or amplitude errors
 
 The methods can be unstable. In this case, the roundoff error is magnified exponentially. These are also known as amplitude errors.
 
 
-### * Conservation or Phase errors
+### 2) Conservation or Phase errors
 
 Other varieties of error are phase errors, which shift our concern to accuracy rather than stability.
 
