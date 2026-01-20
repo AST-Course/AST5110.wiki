@@ -14,12 +14,23 @@ Exercises [ex_1](https://github.com/AST-Course/AST5110/blob/main/notebooks/ex_1.
 Numerical errors arise because continuous mathematical problems must be approximated using finite numerical representations.
 The most important sources of error are:
 
+- **Discretization error**
 - **Truncation error**
 - **Round-off error**
-- **Discretization error**
 - **Accumulation and propagation of error**
 
 These error sources are present in all numerical simulations and must be analyzed explicitly.
+
+## Discretization Error
+
+Discretization error is the difference between the exact solution of the continuous problem and the exact solution of the discrete equations.
+
+It depends on:
+- Grid spacing ($$\Delta x, \Delta t$$)
+- Order of the numerical scheme
+- Smoothness of the solution
+
+Discretization error typically decreases as the grid is refined.
 
 ---
 
@@ -46,19 +57,6 @@ A numerical approximation is said to be of order $$p$$ if the leading truncation
 $$\mathcal{O}(\Delta x^p)$$
 
 Higher-order methods generally provide more accurate results for smooth solutions, but they may also be more sensitive to noise, boundaries, and discontinuities.
-
----
-
-## Discretization Error
-
-Discretization error is the difference between the exact solution of the continuous problem and the exact solution of the discrete equations.
-
-It depends on:
-- Grid spacing ($$\Delta x, \Delta t$$)
-- Order of the numerical scheme
-- Smoothness of the solution
-
-Discretization error typically decreases as the grid is refined.
 
 ---
 
