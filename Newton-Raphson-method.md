@@ -97,9 +97,7 @@ Proper stopping criteria are essential to ensure both accuracy and efficiency.
 
 To improve robustness, especially for difficult nonlinear problems, the Newton update may be damped:
 
-\[
-\mathbf{u}^{(k+1)} = \mathbf{u}^{(k)} + \alpha \, \delta \mathbf{u}
-\]
+$$\mathbf{u}^{(k+1)} = \mathbf{u}^{(k)} + \alpha \, \delta \mathbf{u}$$
 
 with \(0 < \alpha \le 1\).
 
