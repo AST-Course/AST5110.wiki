@@ -80,11 +80,14 @@ The behavior of error propagation depends on:
 - The type of PDE being solved
 - Stability properties of the method
 
-An unstable numerical scheme can amplify small errors exponentially.
+### * Stability or amplitude errors
 
-###  Conservation 
+The methods can be unstable. In this case, the roundoff error is magnified exponentially. These are also known as amplitude errors.
 
-Other varieties of error propagation are phase errors, which shift our concern to accuracy rather than stability.
+
+### * Conservation or Phase errors
+
+Other varieties of error are phase errors, which shift our concern to accuracy rather than stability.
 
 ---
 
@@ -97,15 +100,6 @@ Three key concepts are used to assess numerical methods:
 - **Convergence:** the numerical solution approaches the exact solution as the grid is refined.
 
 The **Lax equivalence theorem** states that for linear initial-value problems, consistency and stability imply convergence.
-
-### Stability or amplitude errors
-
-The methods can be unstable. In this case, the roundoff error is magnified exponentially. These are also known as amplitude errors.
-
-
-### Conservation or Phase errors
-
-Other varieties of error are phase errors, which shift our concern to accuracy rather than stability.
 
 ---
 
