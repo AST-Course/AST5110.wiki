@@ -13,8 +13,8 @@ Many hyperbolic PDEs of interest can be written in conservative form:
 $$\frac{\partial \mathbf{u}}{\partial t} + \frac{\partial \mathbf{F}(\mathbf{u})}{\partial x} = 0$$
 
 where:
-- $$\mathbf{u}$$ is the vector of conserved variables
-- $$\mathbf{F}(\mathbf{u})$$ is the flux vector
+- $\mathbf{u}$ is the vector of conserved variables
+- $\mathbf{F}(\mathbf{u})$ is the flux vector
 
 Examples include the Euler equations of hydrodynamics and the equations of magnetohydrodynamics (MHD).
 
@@ -85,15 +85,15 @@ $F(u) \approx a(u_L) (u-u_L) + F(u_L),$
 
 where $a(u) = f'(u)$. This solution is best near $u_L$ and gets progressively worse away from $u_L$. Similarly, the tangent line about $u_R$ is: 
 
-$F(u) \approx a(u_R) (u-u_R) + F(u_R),$
+$$F(u) \approx a(u_R) (u-u_R) + F(u_R),$$
 
 It is desired to find a linear approximation that clings to the function in the entire interval $u_L$ and $u_R$. In particular, 
 
-$F(u) \approx a(u_{RL}) (u-u_R) + F(u_R),$
+$$F(u) \approx a(u_{RL}) (u-u_R) + F(u_R),$$
 
 where 
 
-$a(u_{RL}) = \frac{F(u_R)-F(u_L)}{u_R-u_L}$
+$$a(u_{RL}) = \frac{F(u_R)-F(u_L)}{u_R-u_L}$$
 
 Roe's method finds a linear solution of the above in the Euler equations, which describe hydrodynamics problems.
 The **Roe solver** linearizes the flux Jacobian around an averaged state.
@@ -113,19 +113,19 @@ Entropy fixes are often required.
 Roe's may still be too expensive and complex.The **Rusanov solver** is one of the simplest approximate Riemann solvers.
 The numerical flux is given by:
 
-$\bf{ F(u)} = r_{RL} \bf{u} + \bf{b_{RL}}$
+$$\bf{ F(u)} = r_{RL} \bf{u} + \bf{b_{RL}}$$
 
 where $r_{RL}$ is any constant scalar and $b_{RL}$ is a any constant vector. Then an approximate linear Rieman problem is: 
 
-$\frac{\partial \bf{u}}{\partial t} + \frac{\partial}{\partial x}(r_{RL} \bf{u} + \bf{b_{RL}}) = \frac{\partial \bf{u}}{\partial t} + r_{RL} \frac{\partial \bf{u}}{\partial x} = 0$
+$$\frac{\partial \bf{u}}{\partial t} + \frac{\partial}{\partial x}(r_{RL} \bf{u} + \bf{b_{RL}}) = \frac{\partial \bf{u}}{\partial t} + r_{RL} \frac{\partial \bf{u}}{\partial x} = 0$$
 
 Rankine-Hugoniot relations says: 
 
-$\bf{f}(\bf{u_R}) - \bf{f}(\bf{u_L}) = S(\bf{u}_L-\bf{u}_R)$
+$$\bf{f}(\bf{u_R}) - \bf{f}(\bf{u_L}) = S(\bf{u}_L-\bf{u}_R)$$
 
 so, 
 
-$r_{RL} = S$
+$$r_{RL} = S$$
 
 Unfortunately, for a single right running shock, a single left running shock, and a single contact, S will follow: 
 
@@ -168,7 +168,7 @@ In a finite-volume scheme, the update equation is:
 
 $$\mathbf{u}_i^{n+1} = \mathbf{u}_i^n - \frac{\Delta t}{\Delta x} \left(\mathbf{F}_{i+1/2} - \mathbf{F}_{i-1/2}\right)$$
 
-The Riemann solver provides the interface fluxes $$\mathbf{F}_{i\pm1/2}$$.
+The Riemann solver provides the interface fluxes $\mathbf{F}_{i\pm1/2}$.
 
 ---
 
@@ -178,7 +178,7 @@ Riemann-solver-based schemes are subject to the CFL condition:
 
 $$\Delta t \le C \frac{\Delta x}{a_{\max}} $$
 
-where $$a_{\max}$$ is the maximum signal speed.
+where $a_{\max}$ is the maximum signal speed.
 
 
 ---
