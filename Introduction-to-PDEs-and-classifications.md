@@ -104,7 +104,7 @@ Where $\rho$ is the source term, if the source term equals zero, the equation is
 Parabolic equations describe diffusive or dissipative processes.
 
 Example:
-$$\frac{\partial u}{\partial t} = \kappa \frac{\partial^2 u}{\partial x^2}$$
+$\frac{\partial u}{\partial t} = \kappa \frac{\partial^2 u}{\partial x^2}$
 
 Properties:
 - One characteristic direction
