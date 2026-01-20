@@ -85,7 +85,7 @@ The efficiency of the Newton–Raphson method depends strongly on the efficiency
 
 The iteration is typically terminated when one or more of the following conditions are met:
 
-- The norm of the residual $|mathbf{F}|$ falls below a tolerance
+- The norm of the residual $|F|$ falls below a tolerance
 - The update $|\delta \mathbf{u}|$ becomes sufficiently small
 - A maximum number of iterations is reached
 
