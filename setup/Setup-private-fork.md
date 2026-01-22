@@ -100,7 +100,7 @@ and follow the prompt, installing GitHub CLI.
    ```
    when you use the `ssh` protocol, or
    ```bash
-   git remote add origin https://github.com/AST-Course/AST5110.git
+   git remote add upstream https://github.com/AST-Course/AST5110.git
    ```
    when you use the `https` protocol.
 
