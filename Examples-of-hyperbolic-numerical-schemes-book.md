@@ -14,7 +14,7 @@ A prototypical example is the linear advection equation:
 
 $$\frac{\partial u}{\partial t} + c \frac{\partial u}{\partial x} = 0$$
 
-where $$c$$ is the advection speed.
+where $c$ is the advection speed.
 
 Hyperbolic equations can develop steep gradients and discontinuities even when starting from smooth initial conditions.
 
